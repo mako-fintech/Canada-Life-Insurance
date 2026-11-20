@@ -1,0 +1,2456 @@
+- field_key: household_id
+  field_label: Policy Household id
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_account_number
+  field_label: Policy Bank account number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_account_type
+  field_label: Policy Bank account type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_code
+  field_label: Policy Bank code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_holder
+  field_label: Policy Bank holder
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_holder_email
+  field_label: Policy Bank holder email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_holder_name.first_name
+  field_label: Policy Bank holder name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_holder_name.last_name
+  field_label: Policy Bank holder name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_institution_address
+  field_label: Policy Bank institution address
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_institution_name
+  field_label: Policy Bank institution name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_scotiabank_transit
+  field_label: Policy Bank scotiabank transit
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-bank_transit
+  field_label: Policy Bank transit
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-beneficiary_option
+  field_label: Policy Beneficiary option
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_birth_country
+  field_label: Policy Child 1 birth country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_birthdate
+  field_label: Policy Child 1 birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_middle_name
+  field_label: Policy Child 1 middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_name.first_name
+  field_label: Policy Child 1 name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_name.last_name
+  field_label: Policy Child 1 name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_relationship
+  field_label: Policy Child 1 relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_residence
+  field_label: Policy Child 1 residence
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_sex
+  field_label: Policy Child 1 sex
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_birth_country
+  field_label: Policy Child 2 birth country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_birthdate
+  field_label: Policy Child 2 birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_middle_name
+  field_label: Policy Child 2 middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_name.first_name
+  field_label: Policy Child 2 name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_name.last_name
+  field_label: Policy Child 2 name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_relationship
+  field_label: Policy Child 2 relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_residence
+  field_label: Policy Child 2 residence
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_sex
+  field_label: Policy Child 2 sex
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_birth_country
+  field_label: Policy Child 3 birth country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_birthdate
+  field_label: Policy Child 3 birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_middle_name
+  field_label: Policy Child 3 middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_name.first_name
+  field_label: Policy Child 3 name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_name.last_name
+  field_label: Policy Child 3 name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_relationship
+  field_label: Policy Child 3 relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_residence
+  field_label: Policy Child 3 residence
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_sex
+  field_label: Policy Child 3 sex
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_birth_country
+  field_label: Policy Child 4 birth country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_birthdate
+  field_label: Policy Child 4 birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_middle_name
+  field_label: Policy Child 4 middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_name.first_name
+  field_label: Policy Child 4 name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_name.last_name
+  field_label: Policy Child 4 name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_relationship
+  field_label: Policy Child 4 relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_residence
+  field_label: Policy Child 4 residence
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_sex
+  field_label: Policy Child 4 sex
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_birthdate
+  field_label: Policy Child rider beneficiaries birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::DateArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_designation
+  field_label: Policy Child rider beneficiaries designation
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_email
+  field_label: Policy Child rider beneficiaries email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_entity_name
+  field_label: Policy Child rider beneficiaries entity name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_middle_name
+  field_label: Policy Child rider beneficiaries middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_name.first_name
+  field_label: Policy Child rider beneficiaries name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_name.last_name
+  field_label: Policy Child rider beneficiaries name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_percentage
+  field_label: Policy Child rider beneficiaries percentage
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_relationship
+  field_label: Policy Child rider beneficiaries relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_rider_beneficiaries_type
+  field_label: Policy Child rider beneficiaries type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-children_added
+  field_label: Policy Children added
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-children_count
+  field_label: Policy Children count
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-collateral_assignee_email
+  field_label: Policy Collateral assignee email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-collateral_assignee_name.first_name
+  field_label: Policy Collateral assignee name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-collateral_assignee_name.last_name
+  field_label: Policy Collateral assignee name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-collateral_assignee_title
+  field_label: Policy Collateral assignee title
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_birthdate
+  field_label: Policy Contingent beneficiaries birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::DateArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_email
+  field_label: Policy Contingent beneficiaries email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_entity_name
+  field_label: Policy Contingent beneficiaries entity name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_middle_name
+  field_label: Policy Contingent beneficiaries middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_name.first_name
+  field_label: Policy Contingent beneficiaries name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_name.last_name
+  field_label: Policy Contingent beneficiaries name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_percentage
+  field_label: Policy Contingent beneficiaries percentage
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_relationship
+  field_label: Policy Contingent beneficiaries relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_beneficiaries_type
+  field_label: Policy Contingent beneficiaries type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_option
+  field_label: Policy Contingent option
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_owner
+  field_label: Policy Contingent owner
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_owner_age
+  field_label: Policy Contingent owner age
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_owner_email
+  field_label: Policy Contingent owner email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_owner_middle_name
+  field_label: Policy Contingent owner middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_owner_name.first_name
+  field_label: Policy Contingent owner name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_owner_name.last_name
+  field_label: Policy Contingent owner name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-contingent_owner_relationship
+  field_label: Policy Contingent owner relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-correspondence_language
+  field_label: Policy Correspondence language
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-debit_amount.formatted
+  field_label: Policy Debit amount formatted
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-debit_amount.raw
+  field_label: Policy Debit amount raw
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-debit_day
+  field_label: Policy Debit day
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-debit_day_number
+  field_label: Policy Debit day number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_business_number
+  field_label: Policy Entity owner business number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_charity_number
+  field_label: Policy Entity owner charity number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_jurisdiction
+  field_label: Policy Entity owner jurisdiction
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_legal_name
+  field_label: Policy Entity owner legal name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_mailing_address.building_number
+  field_label: Policy Entity owner mailing address building number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_mailing_address.city
+  field_label: Policy Entity owner mailing address city
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_mailing_address.country
+  field_label: Policy Entity owner mailing address country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_mailing_address.postal_code
+  field_label: Policy Entity owner mailing address postal code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_mailing_address.state_province_code
+  field_label: Policy Entity owner mailing address state province code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_mailing_address.street_name
+  field_label: Policy Entity owner mailing address street name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_mailing_address.unit_number
+  field_label: Policy Entity owner mailing address unit number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_neq_or_ein
+  field_label: Policy Entity owner neq or ein
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_physical_location
+  field_label: Policy Entity owner physical location
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_registration_number
+  field_label: Policy Entity owner registration number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_type
+  field_label: Policy Entity owner type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_owner_type_other
+  field_label: Policy Entity owner type other
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_signer_name.first_name
+  field_label: Policy Entity signer name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_signer_name.last_name
+  field_label: Policy Entity signer name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-entity_signer_title
+  field_label: Policy Entity signer title
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-initial_payment_method
+  field_label: Policy Initial payment method
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-insurance_type
+  field_label: Policy Insurance type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-irrevocable_beneficiary_email
+  field_label: Policy Irrevocable beneficiary email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-irrevocable_beneficiary_name.first_name
+  field_label: Policy Irrevocable beneficiary name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-irrevocable_beneficiary_name.last_name
+  field_label: Policy Irrevocable beneficiary name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-joint_bank_holder
+  field_label: Policy Joint bank holder
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-joint_bank_holder_email
+  field_label: Policy Joint bank holder email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-joint_bank_holder_name.first_name
+  field_label: Policy Joint bank holder name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-joint_bank_holder_name.last_name
+  field_label: Policy Joint bank holder name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-joint_owner
+  field_label: Policy Joint owner
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-joint_ul_beneficiary_option
+  field_label: Policy Joint ul beneficiary option
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-joint_ul_beneficiary_revocable
+  field_label: Policy Joint ul beneficiary revocable
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-minor_trustee
+  field_label: Policy Minor trustee
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-minor_trustee_middle_name
+  field_label: Policy Minor trustee middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-minor_trustee_name.first_name
+  field_label: Policy Minor trustee name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-minor_trustee_name.last_name
+  field_label: Policy Minor trustee name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-minor_trustee_relationship
+  field_label: Policy Minor trustee relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-monthly_pad_source
+  field_label: Policy Monthly pad source
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-mpg_donor_name
+  field_label: Policy Mpg donor name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-mpg_payment_method
+  field_label: Policy Mpg payment method
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_annual_income.formatted
+  field_label: Policy Owner 1 annual income formatted
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_annual_income.raw
+  field_label: Policy Owner 1 annual income raw
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_best_phone
+  field_label: Policy Owner 1 best phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_best_time
+  field_label: Policy Owner 1 best time
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_birthdate
+  field_label: Policy Owner 1 birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_cell_phone
+  field_label: Policy Owner 1 cell phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_email
+  field_label: Policy Owner 1 email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_employer
+  field_label: Policy Owner 1 employer
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_employer_business
+  field_label: Policy Owner 1 employer business
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_employment_bucket
+  field_label: Policy Owner 1 employment bucket
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_home_phone
+  field_label: Policy Owner 1 home phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_id_expiry_date
+  field_label: Policy Owner 1 id expiry date
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_id_issue_date
+  field_label: Policy Owner 1 id issue date
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_id_jurisdiction
+  field_label: Policy Owner 1 id jurisdiction
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_id_number
+  field_label: Policy Owner 1 id number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_id_type
+  field_label: Policy Owner 1 id type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_id_type_other
+  field_label: Policy Owner 1 id type other
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_mailing_address.building_number
+  field_label: Policy Owner 1 mailing address building number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_mailing_address.city
+  field_label: Policy Owner 1 mailing address city
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_mailing_address.country
+  field_label: Policy Owner 1 mailing address country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_mailing_address.postal_code
+  field_label: Policy Owner 1 mailing address postal code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_mailing_address.state_province_code
+  field_label: Policy Owner 1 mailing address state province code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_mailing_address.street_name
+  field_label: Policy Owner 1 mailing address street name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_mailing_address.unit_number
+  field_label: Policy Owner 1 mailing address unit number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_middle_name
+  field_label: Policy Owner 1 middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_name.first_name
+  field_label: Policy Owner 1 name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_name.last_name
+  field_label: Policy Owner 1 name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_net_worth.formatted
+  field_label: Policy Owner 1 net worth formatted
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_net_worth.raw
+  field_label: Policy Owner 1 net worth raw
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_no_tin_reason
+  field_label: Policy Owner 1 no tin reason
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_no_tin_reason_other
+  field_label: Policy Owner 1 no tin reason other
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_occupation_title
+  field_label: Policy Owner 1 occupation title
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_other_income_employed
+  field_label: Policy Owner 1 other income employed
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_other_income_home
+  field_label: Policy Owner 1 other income home
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_other_income_retired
+  field_label: Policy Owner 1 other income retired
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_other_tax_jurisdictions
+  field_label: Policy Owner 1 other tax jurisdictions
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_other_tax_residence
+  field_label: Policy Owner 1 other tax residence
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_other_tin
+  field_label: Policy Owner 1 other tin
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_proprietorship_name
+  field_label: Policy Owner 1 proprietorship name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_recent_employer
+  field_label: Policy Owner 1 recent employer
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_recent_employer_business
+  field_label: Policy Owner 1 recent employer business
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_recent_occupation
+  field_label: Policy Owner 1 recent occupation
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_relationship
+  field_label: Policy Owner 1 relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_residence_location
+  field_label: Policy Owner 1 residence location
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_sex
+  field_label: Policy Owner 1 sex
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_sin
+  field_label: Policy Owner 1 sin
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_tax_resident_canada
+  field_label: Policy Owner 1 tax resident canada
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_type
+  field_label: Policy Owner 1 type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_us_tax_person
+  field_label: Policy Owner 1 us tax person
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_us_tin
+  field_label: Policy Owner 1 us tin
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_1_work_phone
+  field_label: Policy Owner 1 work phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_annual_income.formatted
+  field_label: Policy Owner 2 annual income formatted
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_annual_income.raw
+  field_label: Policy Owner 2 annual income raw
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_best_phone
+  field_label: Policy Owner 2 best phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_best_time
+  field_label: Policy Owner 2 best time
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_birthdate
+  field_label: Policy Owner 2 birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_cell_phone
+  field_label: Policy Owner 2 cell phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_email
+  field_label: Policy Owner 2 email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_employer
+  field_label: Policy Owner 2 employer
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_employer_business
+  field_label: Policy Owner 2 employer business
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_employment_bucket
+  field_label: Policy Owner 2 employment bucket
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_home_phone
+  field_label: Policy Owner 2 home phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_id_expiry_date
+  field_label: Policy Owner 2 id expiry date
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_id_issue_date
+  field_label: Policy Owner 2 id issue date
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_id_jurisdiction
+  field_label: Policy Owner 2 id jurisdiction
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_id_number
+  field_label: Policy Owner 2 id number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_id_type
+  field_label: Policy Owner 2 id type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_id_type_other
+  field_label: Policy Owner 2 id type other
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_mailing_address.building_number
+  field_label: Policy Owner 2 mailing address building number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_mailing_address.city
+  field_label: Policy Owner 2 mailing address city
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_mailing_address.country
+  field_label: Policy Owner 2 mailing address country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_mailing_address.postal_code
+  field_label: Policy Owner 2 mailing address postal code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_mailing_address.state_province_code
+  field_label: Policy Owner 2 mailing address state province code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_mailing_address.street_name
+  field_label: Policy Owner 2 mailing address street name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_mailing_address.unit_number
+  field_label: Policy Owner 2 mailing address unit number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_middle_name
+  field_label: Policy Owner 2 middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_name.first_name
+  field_label: Policy Owner 2 name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_name.last_name
+  field_label: Policy Owner 2 name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_net_worth.formatted
+  field_label: Policy Owner 2 net worth formatted
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_net_worth.raw
+  field_label: Policy Owner 2 net worth raw
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_no_tin_reason
+  field_label: Policy Owner 2 no tin reason
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_no_tin_reason_other
+  field_label: Policy Owner 2 no tin reason other
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_occupation_title
+  field_label: Policy Owner 2 occupation title
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_other_income_employed
+  field_label: Policy Owner 2 other income employed
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_other_income_home
+  field_label: Policy Owner 2 other income home
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_other_income_retired
+  field_label: Policy Owner 2 other income retired
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_other_tax_jurisdictions
+  field_label: Policy Owner 2 other tax jurisdictions
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_other_tax_residence
+  field_label: Policy Owner 2 other tax residence
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_other_tin
+  field_label: Policy Owner 2 other tin
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_recent_employer
+  field_label: Policy Owner 2 recent employer
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_recent_employer_business
+  field_label: Policy Owner 2 recent employer business
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_recent_occupation
+  field_label: Policy Owner 2 recent occupation
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_relationship
+  field_label: Policy Owner 2 relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_residence_location
+  field_label: Policy Owner 2 residence location
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_sex
+  field_label: Policy Owner 2 sex
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_sin
+  field_label: Policy Owner 2 sin
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_tax_resident_canada
+  field_label: Policy Owner 2 tax resident canada
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_type
+  field_label: Policy Owner 2 type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_us_tax_person
+  field_label: Policy Owner 2 us tax person
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_us_tin
+  field_label: Policy Owner 2 us tin
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_2_work_phone
+  field_label: Policy Owner 2 work phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_kind
+  field_label: Policy Owner kind
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-owner_survivorship_option
+  field_label: Policy Owner survivorship option
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parent_1_net_worth.formatted
+  field_label: Policy Parent 1 net worth formatted
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parent_1_net_worth.raw
+  field_label: Policy Parent 1 net worth raw
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parent_2_net_worth.formatted
+  field_label: Policy Parent 2 net worth formatted
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parent_2_net_worth.raw
+  field_label: Policy Parent 2 net worth raw
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parent_email
+  field_label: Policy Parent email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parent_name.first_name
+  field_label: Policy Parent name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parent_name.last_name
+  field_label: Policy Parent name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parents_combined_net_worth.formatted
+  field_label: Policy Parents combined net worth formatted
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-parents_combined_net_worth.raw
+  field_label: Policy Parents combined net worth raw
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-plan_type
+  field_label: Policy Plan type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-poa_id_expiry_date
+  field_label: Policy Poa id expiry date
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-poa_id_issue_date
+  field_label: Policy Poa id issue date
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-poa_id_jurisdiction
+  field_label: Policy Poa id jurisdiction
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-poa_id_number
+  field_label: Policy Poa id number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-poa_id_type
+  field_label: Policy Poa id type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-premium_frequency
+  field_label: Policy Premium frequency
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_birthdate
+  field_label: Policy Primary beneficiaries birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::DateArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_designation
+  field_label: Policy Primary beneficiaries designation
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_email
+  field_label: Policy Primary beneficiaries email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_entity_name
+  field_label: Policy Primary beneficiaries entity name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_middle_name
+  field_label: Policy Primary beneficiaries middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_name.first_name
+  field_label: Policy Primary beneficiaries name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_name.last_name
+  field_label: Policy Primary beneficiaries name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_percentage
+  field_label: Policy Primary beneficiaries percentage
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_relationship
+  field_label: Policy Primary beneficiaries relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-primary_beneficiaries_type
+  field_label: Policy Primary beneficiaries type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-province_signed
+  field_label: Policy Province signed
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-quebec_spouse_revocable
+  field_label: Policy Quebec spouse revocable
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-replacing
+  field_label: Policy Replacing
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-source_of_funds
+  field_label: Policy Source of funds
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-survivorship_non_quebec
+  field_label: Policy Survivorship non quebec
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-survivorship_quebec
+  field_label: Policy Survivorship quebec
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party
+  field_label: Policy Third party
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_address.building_number
+  field_label: Policy Third party address building number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_address.city
+  field_label: Policy Third party address city
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_address.country
+  field_label: Policy Third party address country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_address.postal_code
+  field_label: Policy Third party address postal code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_address.state_province_code
+  field_label: Policy Third party address state province code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_address.street_name
+  field_label: Policy Third party address street name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_address.unit_number
+  field_label: Policy Third party address unit number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_birthdate
+  field_label: Policy Third party birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_business
+  field_label: Policy Third party business
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_employer
+  field_label: Policy Third party employer
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_entity_name
+  field_label: Policy Third party entity name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_funds
+  field_label: Policy Third party funds
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_jurisdiction
+  field_label: Policy Third party jurisdiction
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_kind
+  field_label: Policy Third party kind
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_middle_name
+  field_label: Policy Third party middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_name.first_name
+  field_label: Policy Third party name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_name.last_name
+  field_label: Policy Third party name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_occupation
+  field_label: Policy Third party occupation
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_phone
+  field_label: Policy Third party phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_registration_number
+  field_label: Policy Third party registration number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_relationship
+  field_label: Policy Third party relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_role
+  field_label: Policy Third party role
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-third_party_role_other
+  field_label: Policy Third party role other
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-type
+  field_label: Policy Type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-ul_deduction_account
+  field_label: Policy Ul deduction account
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-ul_deduction_method
+  field_label: Policy Ul deduction method
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_best_phone
+  field_label: Policy Waiver person best phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_best_time
+  field_label: Policy Waiver person best time
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_birthdate
+  field_label: Policy Waiver person birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_cell_phone
+  field_label: Policy Waiver person cell phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_email
+  field_label: Policy Waiver person email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_home_phone
+  field_label: Policy Waiver person home phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_mailing_address.building_number
+  field_label: Policy Waiver person mailing address building number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_mailing_address.city
+  field_label: Policy Waiver person mailing address city
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_mailing_address.country
+  field_label: Policy Waiver person mailing address country
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_mailing_address.postal_code
+  field_label: Policy Waiver person mailing address postal code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_mailing_address.state_province_code
+  field_label: Policy Waiver person mailing address state province code
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_mailing_address.street_name
+  field_label: Policy Waiver person mailing address street name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_mailing_address.unit_number
+  field_label: Policy Waiver person mailing address unit number
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_middle_name
+  field_label: Policy Waiver person middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_name.first_name
+  field_label: Policy Waiver person name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_name.last_name
+  field_label: Policy Waiver person name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_relationship
+  field_label: Policy Waiver person relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_residence_location
+  field_label: Policy Waiver person residence location
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_sex
+  field_label: Policy Waiver person sex
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_sin
+  field_label: Policy Waiver person sin
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-waiver_person_work_phone
+  field_label: Policy Waiver person work phone
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy_id
+  field_label: Policy Policy id
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: true
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: related_investor_ids
+  field_label: Policy Related investor ids
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false

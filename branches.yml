@@ -1,0 +1,4 @@
+branches:
+  dev: alpha
+  rc: sandbox
+  main: production

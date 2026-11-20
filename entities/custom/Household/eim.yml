@@ -1,0 +1,24 @@
+- field_key: household-name
+  field_label: Household Name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: true
+- field_key: household_id
+  field_label: Household Household id
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: true
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: related_investor_ids
+  field_label: Household Related investor ids
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false

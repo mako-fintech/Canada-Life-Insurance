@@ -1,0 +1,121 @@
+[
+  {
+    "id": "bank_holder_signature_page",
+    "type": "page",
+    "title": "Canada Life",
+    "subtitle": "Application for life insurance (17-8921)",
+    "sidebar_section": "Bank Account Holder Review",
+    "fullsize": true,
+    "fields": [
+      {
+        "id": "review",
+        "type": "data_injector",
+        "value": "External Signer"
+      },
+      {
+        "id": "bank_holder-signing_heading",
+        "type": "form_paragraph",
+        "value": "Where are you signing?"
+      },
+      {
+        "id": "bank_holder-signed_at_city",
+        "type": "free_text_field",
+        "label": "Signed at (city or town)",
+        "required": true,
+        "errors": {
+          "field_required": "Required"
+        }
+      },
+      {
+        "id": "bank_holder-signed_at_province",
+        "type": "dropdown",
+        "label": "Province",
+        "options": [
+          {
+            "value": "Alberta",
+            "label": "Alberta"
+          },
+          {
+            "value": "British Columbia",
+            "label": "British Columbia"
+          },
+          {
+            "value": "Manitoba",
+            "label": "Manitoba"
+          },
+          {
+            "value": "New Brunswick",
+            "label": "New Brunswick"
+          },
+          {
+            "value": "Newfoundland and Labrador",
+            "label": "Newfoundland and Labrador"
+          },
+          {
+            "value": "Northwest Territories",
+            "label": "Northwest Territories"
+          },
+          {
+            "value": "Nova Scotia",
+            "label": "Nova Scotia"
+          },
+          {
+            "value": "Nunavut",
+            "label": "Nunavut"
+          },
+          {
+            "value": "Ontario",
+            "label": "Ontario"
+          },
+          {
+            "value": "Prince Edward Island",
+            "label": "Prince Edward Island"
+          },
+          {
+            "value": "Quebec",
+            "label": "Quebec"
+          },
+          {
+            "value": "Saskatchewan",
+            "label": "Saskatchewan"
+          },
+          {
+            "value": "Yukon",
+            "label": "Yukon"
+          }
+        ],
+        "required": true,
+        "errors": {
+          "field_required": "Required"
+        }
+      },
+      {
+        "id": "bank_holder-sig",
+        "type": "reviewable_e_signature",
+        "apply_all": false,
+        "display_if": {
+          "review": "External Signer"
+        },
+        "date_format": {
+          "day": "D",
+          "month": "M",
+          "year": "YYYY",
+          "year_2_digits": "YY",
+          "month_word": "MMMM",
+          "day_mmm_year": "DD/MMM/YYYY",
+          "day_month_year": "DD/MM/YYYY",
+          "month_day_year": "MM/DD/YYYY",
+          "year_month_day": "YYYY/MM/DD",
+          "year_month_day_time": "YYYY/MM/DD h:mm",
+          "date_formatter": "YYYY-MM-DD",
+          "month-day-year": "MM-DD-YYYY",
+          "month_word_day_year": "MMMM/D/YYYY"
+        },
+        "required": true,
+        "errors": {
+          "field_required": "Required"
+        }
+      }
+    ]
+  }
+]

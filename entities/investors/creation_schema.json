@@ -1,0 +1,84 @@
+[
+  {
+    "id": "create_investor",
+    "type": "page",
+    "title": "Create Investor",
+    "sidebar_section": "Create Investor",
+    "fields": [
+      {
+        "id": "investor-name",
+        "type": "name_field",
+        "label": {
+          "first_name": "First name",
+          "last_name": "Last name"
+        },
+        "required": true,
+        "errors": {
+          "field_required": "Required",
+          "first_name_required": "Required",
+          "last_name_required": "Required"
+        },
+        "eim": {
+          "field_key": "investor-name",
+          "entity_key": "new_investor"
+        }
+      },
+      {
+        "id": "investor-birthdate",
+        "type": "date_field",
+        "label": "Date of birth",
+        "required": true,
+        "validation": {
+          "age_gte": 0
+        },
+        "errors": {
+          "field_required": "Required",
+          "invalid_value": "Enter a valid date"
+        },
+        "eim": {
+          "field_key": "investor-birthdate",
+          "entity_key": "new_investor"
+        }
+      },
+      {
+        "id": "investor-email",
+        "type": "free_text_field",
+        "label": "Email address",
+        "validation": "email",
+        "required": true,
+        "errors": {
+          "field_required": "Required",
+          "invalid_value": "Enter a valid email"
+        },
+        "eim": {
+          "field_key": "investor-email",
+          "entity_key": "new_investor"
+        }
+      },
+      {
+        "id": "investor_id_generator",
+        "type": "iframe_loader",
+        "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+        "height": "0px",
+        "required": true,
+        "input_mapping": {},
+        "errors": {
+          "field_required": "Investor ID generation error"
+        },
+        "meta_data": {
+          "onUpdated": "if (value) { return value; } let result = (Date.now().toString(36)); return {code: result};",
+          "onRegistered": "if (value) { return value; } let result = (Date.now().toString(36)); return {code: result};"
+        },
+        "eim": {
+          "entity_key": "new_investor",
+          "field_keys": {
+            "code": {
+              "field_key": "investor_id",
+              "primitive_type": "EIM::String"
+            }
+          }
+        }
+      }
+    ]
+  }
+]

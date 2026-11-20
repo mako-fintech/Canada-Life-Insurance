@@ -1,0 +1,40 @@
+- field_key: employee-advisor_code
+  field_label: Employee Advisor code
+  entity_type: Employee
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: employee-email
+  field_label: Employee Email
+  entity_type: Employee
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: employee-licensed_provinces
+  field_label: Employee Licensed provinces
+  entity_type: Employee
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: employee-name.first_name
+  field_label: Employee Name first name
+  entity_type: Employee
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: employee-name.last_name
+  field_label: Employee Name last name
+  entity_type: Employee
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false

@@ -1,0 +1,20 @@
+[
+    {
+        "id": "additional_sig_2_signature_page",
+        "type": "page",
+        "title": "Mako Fintech",
+        "subtitle": "Review & Sign",
+        "fields": [
+            {
+                "id": "additional_signatory_2-sig",
+                "type": "reviewable_e_signature",
+                "required": true,
+                "errors": {
+                    "field_required": "All signature fields must be signed. Please press the 'Next Field' button to navigate to the next signature line."
+                }
+            }
+        ],
+        "navigation": false,
+        "fullsize": true
+    }
+]

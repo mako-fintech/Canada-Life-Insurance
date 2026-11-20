@@ -1,0 +1,600 @@
+- field_key: investor-annual_bonus.formatted
+  field_label: Investor Annual bonus formatted
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-annual_bonus.raw
+  field_label: Investor Annual bonus raw
+  entity_type: Investor
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-annual_earned_income.formatted
+  field_label: Investor Annual earned income formatted
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-annual_earned_income.raw
+  field_label: Investor Annual earned income raw
+  entity_type: Investor
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-annual_income.formatted
+  field_label: Investor Annual income formatted
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-annual_income.raw
+  field_label: Investor Annual income raw
+  entity_type: Investor
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-annual_unearned_income.formatted
+  field_label: Investor Annual unearned income formatted
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-annual_unearned_income.raw
+  field_label: Investor Annual unearned income raw
+  entity_type: Investor
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-bank_account_number
+  field_label: Investor Bank account number
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-bank_code
+  field_label: Investor Bank code
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-bank_institution_address
+  field_label: Investor Bank institution address
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-bank_institution_name
+  field_label: Investor Bank institution name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-bank_scotiabank_transit
+  field_label: Investor Bank scotiabank transit
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-bank_transit
+  field_label: Investor Bank transit
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-best_phone
+  field_label: Investor Best phone
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-best_time
+  field_label: Investor Best time
+  entity_type: Investor
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-birth_country.value
+  field_label: Investor Birth country value
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-birth_jurisdiction
+  field_label: Investor Birth jurisdiction
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-birth_province
+  field_label: Investor Birth province
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-birth_state
+  field_label: Investor Birth state
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-birthdate
+  field_label: Investor Birthdate
+  entity_type: Investor
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-birthplace
+  field_label: Investor Birthplace
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-cell_phone
+  field_label: Investor Cell phone
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-citizen_or_pr
+  field_label: Investor Citizen or pr
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-email
+  field_label: Investor Email
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_address.building_number
+  field_label: Investor Employer address building number
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_address.city
+  field_label: Investor Employer address city
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_address.country
+  field_label: Investor Employer address country
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_address.postal_code
+  field_label: Investor Employer address postal code
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_address.state_province_code
+  field_label: Investor Employer address state province code
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_address.street_name
+  field_label: Investor Employer address street name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_address.unit_number
+  field_label: Investor Employer address unit number
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_business
+  field_label: Investor Employer business
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employer_name
+  field_label: Investor Employer name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-employment_status
+  field_label: Investor Employment status
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-home_phone
+  field_label: Investor Home phone
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-in_canada_since_birth
+  field_label: Investor In canada since birth
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-mailing_address.building_number
+  field_label: Investor Mailing address building number
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-mailing_address.city
+  field_label: Investor Mailing address city
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-mailing_address.country
+  field_label: Investor Mailing address country
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-mailing_address.postal_code
+  field_label: Investor Mailing address postal code
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-mailing_address.state_province_code
+  field_label: Investor Mailing address state province code
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-mailing_address.street_name
+  field_label: Investor Mailing address street name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-mailing_address.unit_number
+  field_label: Investor Mailing address unit number
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-marital_status
+  field_label: Investor Marital status
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-middle_name
+  field_label: Investor Middle name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-months_in_canada
+  field_label: Investor Months in canada
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-name.first_name
+  field_label: Investor Name first name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: true
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-name.last_name
+  field_label: Investor Name last name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: true
+  entity_name_field: false
+- field_key: investor-net_worth.formatted
+  field_label: Investor Net worth formatted
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-net_worth.raw
+  field_label: Investor Net worth raw
+  entity_type: Investor
+  primitive_type: EIM::Number
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-no_tin_reason
+  field_label: Investor No tin reason
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-no_tin_reason_other
+  field_label: Investor No tin reason other
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-occupation
+  field_label: Investor Occupation
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-other_language
+  field_label: Investor Other language
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-other_tax_jurisdictions
+  field_label: Investor Other tax jurisdictions
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-other_tax_residence
+  field_label: Investor Other tax residence
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-other_tin
+  field_label: Investor Other tin
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-pr_details
+  field_label: Investor Pr details
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-pr_status
+  field_label: Investor Pr status
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-residence_jurisdiction
+  field_label: Investor Residence jurisdiction
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-residence_location
+  field_label: Investor Residence location
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-sex
+  field_label: Investor Sex
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-sin
+  field_label: Investor Sin
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-tax_residency_details
+  field_label: Investor Tax residency details
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-tax_resident_canada
+  field_label: Investor Tax resident canada
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-understands_english
+  field_label: Investor Understands english
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-unearned_income_source
+  field_label: Investor Unearned income source
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-us_tax_person
+  field_label: Investor Us tax person
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-us_tin
+  field_label: Investor Us tin
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-work_phone
+  field_label: Investor Work phone
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-years_employed
+  field_label: Investor Years employed
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-years_in_canada
+  field_label: Investor Years in canada
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor_id
+  field_label: Investor Investor id
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: true
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: related_policy_ids
+  field_label: Investor Related policy ids
+  entity_type: Investor
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false

@@ -1,0 +1,3679 @@
+{
+ "file": "Canada Life 17-8921 Children.pdf",
+ "reusable_pdf_name": "Canada Life 17-8921 Children",
+ "pages": 7,
+ "page_sizes": [
+  [
+   612.0,
+   792.0
+  ],
+  [
+   612.0,
+   792.0
+  ],
+  [
+   612.0,
+   792.0
+  ],
+  [
+   612.0,
+   792.0
+  ],
+  [
+   612.0,
+   792.0
+  ],
+  [
+   612.0,
+   792.0
+  ],
+  [
+   612.0,
+   792.0
+  ]
+ ],
+ "widgets": [
+  {
+   "page": 1,
+   "name": "child_1_first_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    195.5,
+    255.8,
+    213.5
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "First name"
+  },
+  {
+   "page": 1,
+   "name": "child_1_middle_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    237.0,
+    255.8,
+    255.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Middle name"
+  },
+  {
+   "page": 1,
+   "name": "child_1_last_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    278.4,
+    255.8,
+    296.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Last name"
+  },
+  {
+   "page": 1,
+   "name": "fdp://formatter/date_formatter?field_key=child_1_birthdate&date_format=%25d%2F%25m%2F%25Y",
+   "type": "Text",
+   "rect": [
+    264.8,
+    195.5,
+    374.6,
+    213.5
+   ],
+   "decoded": {
+    "formatter": "date_formatter",
+    "field_key": "child_1_birthdate",
+    "date_format": "%d/%m/%Y"
+   },
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Date of birth"
+  },
+  {
+   "page": 1,
+   "name": "child_1_sex",
+   "type": "RadioButton",
+   "rect": [
+    264.8,
+    258.8,
+    278.2,
+    272.3
+   ],
+   "on": "male",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Male"
+  },
+  {
+   "page": 1,
+   "name": "child_1_sex",
+   "type": "RadioButton",
+   "rect": [
+    264.8,
+    280.8,
+    278.2,
+    294.3
+   ],
+   "on": "female",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Female"
+  },
+  {
+   "page": 1,
+   "name": "child_1_relationship",
+   "type": "Text",
+   "rect": [
+    383.2,
+    195.5,
+    576.0,
+    213.5
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Relationship to the first insured person"
+  },
+  {
+   "page": 1,
+   "name": "child_1_birth_country",
+   "type": "Text",
+   "rect": [
+    383.2,
+    237.0,
+    576.0,
+    255.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Check one:"
+  },
+  {
+   "page": 1,
+   "name": "child_1_residence",
+   "type": "Text",
+   "rect": [
+    383.2,
+    278.4,
+    576.0,
+    296.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Female"
+  },
+  {
+   "page": 1,
+   "name": "child_2_first_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    348.0,
+    255.8,
+    366.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "First name"
+  },
+  {
+   "page": 1,
+   "name": "child_2_middle_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    389.4,
+    255.8,
+    407.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Middle name"
+  },
+  {
+   "page": 1,
+   "name": "child_2_last_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    430.9,
+    255.8,
+    448.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Last name"
+  },
+  {
+   "page": 1,
+   "name": "fdp://formatter/date_formatter?field_key=child_2_birthdate&date_format=%25d%2F%25m%2F%25Y",
+   "type": "Text",
+   "rect": [
+    264.8,
+    348.0,
+    374.6,
+    366.0
+   ],
+   "decoded": {
+    "formatter": "date_formatter",
+    "field_key": "child_2_birthdate",
+    "date_format": "%d/%m/%Y"
+   },
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Date of birth"
+  },
+  {
+   "page": 1,
+   "name": "child_2_sex",
+   "type": "RadioButton",
+   "rect": [
+    264.8,
+    411.3,
+    278.2,
+    424.8
+   ],
+   "on": "male",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Male"
+  },
+  {
+   "page": 1,
+   "name": "child_2_sex",
+   "type": "RadioButton",
+   "rect": [
+    264.8,
+    433.3,
+    278.2,
+    446.8
+   ],
+   "on": "female",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Female"
+  },
+  {
+   "page": 1,
+   "name": "child_2_relationship",
+   "type": "Text",
+   "rect": [
+    383.2,
+    348.0,
+    576.0,
+    366.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Relationship to the first insured person"
+  },
+  {
+   "page": 1,
+   "name": "child_2_birth_country",
+   "type": "Text",
+   "rect": [
+    383.2,
+    389.4,
+    576.0,
+    407.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Check one:"
+  },
+  {
+   "page": 1,
+   "name": "child_2_residence",
+   "type": "Text",
+   "rect": [
+    383.2,
+    430.9,
+    576.0,
+    448.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Female"
+  },
+  {
+   "page": 1,
+   "name": "child_3_first_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    500.4,
+    255.8,
+    518.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "First name"
+  },
+  {
+   "page": 1,
+   "name": "child_3_middle_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    541.9,
+    255.8,
+    559.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Middle name"
+  },
+  {
+   "page": 1,
+   "name": "child_3_last_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    583.4,
+    255.8,
+    601.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Last name"
+  },
+  {
+   "page": 1,
+   "name": "fdp://formatter/date_formatter?field_key=child_3_birthdate&date_format=%25d%2F%25m%2F%25Y",
+   "type": "Text",
+   "rect": [
+    264.8,
+    500.4,
+    374.6,
+    518.4
+   ],
+   "decoded": {
+    "formatter": "date_formatter",
+    "field_key": "child_3_birthdate",
+    "date_format": "%d/%m/%Y"
+   },
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Date of birth"
+  },
+  {
+   "page": 1,
+   "name": "child_3_sex",
+   "type": "RadioButton",
+   "rect": [
+    264.8,
+    563.7,
+    278.2,
+    577.2
+   ],
+   "on": "male",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Male"
+  },
+  {
+   "page": 1,
+   "name": "child_3_sex",
+   "type": "RadioButton",
+   "rect": [
+    264.8,
+    585.7,
+    278.2,
+    599.2
+   ],
+   "on": "female",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Female"
+  },
+  {
+   "page": 1,
+   "name": "child_3_relationship",
+   "type": "Text",
+   "rect": [
+    383.2,
+    500.4,
+    576.0,
+    518.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Relationship to the first insured person"
+  },
+  {
+   "page": 1,
+   "name": "child_3_birth_country",
+   "type": "Text",
+   "rect": [
+    383.2,
+    541.9,
+    576.0,
+    559.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Check one:"
+  },
+  {
+   "page": 1,
+   "name": "child_3_residence",
+   "type": "Text",
+   "rect": [
+    383.2,
+    583.4,
+    576.0,
+    601.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Female"
+  },
+  {
+   "page": 1,
+   "name": "child_4_first_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    652.9,
+    255.8,
+    670.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "First name"
+  },
+  {
+   "page": 1,
+   "name": "child_4_middle_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    694.4,
+    255.8,
+    712.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Middle name"
+  },
+  {
+   "page": 1,
+   "name": "child_4_last_name",
+   "type": "Text",
+   "rect": [
+    36.0,
+    735.9,
+    255.8,
+    753.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Last name"
+  },
+  {
+   "page": 1,
+   "name": "fdp://formatter/date_formatter?field_key=child_4_birthdate&date_format=%25d%2F%25m%2F%25Y",
+   "type": "Text",
+   "rect": [
+    264.8,
+    652.9,
+    374.6,
+    670.9
+   ],
+   "decoded": {
+    "formatter": "date_formatter",
+    "field_key": "child_4_birthdate",
+    "date_format": "%d/%m/%Y"
+   },
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Date of birth"
+  },
+  {
+   "page": 1,
+   "name": "child_4_sex",
+   "type": "RadioButton",
+   "rect": [
+    264.8,
+    716.2,
+    278.2,
+    729.7
+   ],
+   "on": "male",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Male"
+  },
+  {
+   "page": 1,
+   "name": "child_4_sex",
+   "type": "RadioButton",
+   "rect": [
+    264.8,
+    738.2,
+    278.2,
+    751.7
+   ],
+   "on": "female",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Female"
+  },
+  {
+   "page": 1,
+   "name": "child_4_relationship",
+   "type": "Text",
+   "rect": [
+    383.2,
+    652.9,
+    576.0,
+    670.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Relationship to the first insured person"
+  },
+  {
+   "page": 1,
+   "name": "child_4_birth_country",
+   "type": "Text",
+   "rect": [
+    383.2,
+    694.4,
+    576.0,
+    712.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Check one:"
+  },
+  {
+   "page": 1,
+   "name": "child_4_residence",
+   "type": "Text",
+   "rect": [
+    383.2,
+    735.9,
+    576.0,
+    753.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Female"
+  },
+  {
+   "page": 2,
+   "name": "child_1_first_name",
+   "type": "Text",
+   "rect": [
+    63.0,
+    294.4,
+    223.5,
+    312.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "First name"
+  },
+  {
+   "page": 2,
+   "name": "child_1_middle_name",
+   "type": "Text",
+   "rect": [
+    232.5,
+    294.4,
+    393.0,
+    312.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Middle name"
+  },
+  {
+   "page": 2,
+   "name": "child_1_last_name",
+   "type": "Text",
+   "rect": [
+    402.0,
+    294.4,
+    576.0,
+    312.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Last name"
+  },
+  {
+   "page": 2,
+   "name": "fdp://formatter/concatenator?fields=%5B%22child_1_provider_first_name%22%2C%22child_1_provider_last_name%22%5D&separator=%20",
+   "type": "Text",
+   "rect": [
+    63.0,
+    350.9,
+    301.5,
+    400.4
+   ],
+   "decoded": {
+    "formatter": "concatenator",
+    "fields": "[\"child_1_provider_first_name\",\"child_1_provider_last_name\"]",
+    "separator": " "
+   },
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "the child visits:"
+  },
+  {
+   "page": 2,
+   "name": "child_1_provider_clinic_name",
+   "type": "Text",
+   "rect": [
+    63.0,
+    350.9,
+    301.5,
+    400.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "the child visits:"
+  },
+  {
+   "page": 2,
+   "name": "child_1_provider_type",
+   "type": "RadioButton",
+   "rect": [
+    310.5,
+    341.7,
+    324.0,
+    355.2
+   ],
+   "on": "physician",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Physician"
+  },
+  {
+   "page": 2,
+   "name": "child_1_provider_type",
+   "type": "RadioButton",
+   "rect": [
+    310.5,
+    361.2,
+    324.0,
+    374.7
+   ],
+   "on": "other",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 2,
+   "name": "child_1_provider_type_other",
+   "type": "Text",
+   "rect": [
+    310.5,
+    381.4,
+    576.0,
+    399.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 2,
+   "name": "child_1_provider_address_line",
+   "type": "Text",
+   "rect": [
+    63.0,
+    429.9,
+    301.5,
+    447.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Address (street number and name)"
+  },
+  {
+   "page": 2,
+   "name": "child_1_provider_city",
+   "type": "Text",
+   "rect": [
+    310.5,
+    429.9,
+    576.0,
+    447.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "City"
+  },
+  {
+   "page": 2,
+   "name": "child_1_provider_province",
+   "type": "Text",
+   "rect": [
+    63.0,
+    472.9,
+    301.5,
+    490.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Province"
+  },
+  {
+   "page": 2,
+   "name": "child_1_provider_phone",
+   "type": "Text",
+   "rect": [
+    310.5,
+    472.9,
+    576.0,
+    490.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Phone number"
+  },
+  {
+   "page": 2,
+   "name": "child_2_first_name",
+   "type": "Text",
+   "rect": [
+    63.0,
+    546.4,
+    223.5,
+    564.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "First name"
+  },
+  {
+   "page": 2,
+   "name": "child_2_middle_name",
+   "type": "Text",
+   "rect": [
+    232.5,
+    546.4,
+    393.0,
+    564.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Middle name"
+  },
+  {
+   "page": 2,
+   "name": "child_2_last_name",
+   "type": "Text",
+   "rect": [
+    402.0,
+    546.4,
+    576.0,
+    564.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Last name"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_same",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    602.2,
+    76.5,
+    615.7
+   ],
+   "on": "same_as_child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Same as child 1, skip to 6.2"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_same",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    621.7,
+    76.5,
+    635.2
+   ],
+   "on": "as_named",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 2,
+   "name": "fdp://formatter/concatenator?fields=%5B%22child_2_provider_first_name%22%2C%22child_2_provider_last_name%22%5D&separator=%20",
+   "type": "Text",
+   "rect": [
+    63.0,
+    641.8,
+    301.5,
+    674.2
+   ],
+   "decoded": {
+    "formatter": "concatenator",
+    "fields": "[\"child_2_provider_first_name\",\"child_2_provider_last_name\"]",
+    "separator": " "
+   },
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_clinic_name",
+   "type": "Text",
+   "rect": [
+    63.0,
+    641.8,
+    301.5,
+    674.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_type",
+   "type": "RadioButton",
+   "rect": [
+    310.5,
+    613.7,
+    324.0,
+    627.2
+   ],
+   "on": "physician",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Physician"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_type",
+   "type": "RadioButton",
+   "rect": [
+    310.5,
+    635.7,
+    324.0,
+    649.2
+   ],
+   "on": "other",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_type_other",
+   "type": "Text",
+   "rect": [
+    310.5,
+    657.9,
+    576.0,
+    675.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_address_line",
+   "type": "Text",
+   "rect": [
+    63.0,
+    701.2,
+    301.5,
+    719.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Address (street number and name)"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_city",
+   "type": "Text",
+   "rect": [
+    310.5,
+    701.2,
+    576.0,
+    719.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "City"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_province",
+   "type": "Text",
+   "rect": [
+    63.0,
+    739.7,
+    301.5,
+    757.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Province"
+  },
+  {
+   "page": 2,
+   "name": "child_2_provider_phone",
+   "type": "Text",
+   "rect": [
+    310.5,
+    739.7,
+    576.0,
+    757.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Phone number"
+  },
+  {
+   "page": 3,
+   "name": "child_3_first_name",
+   "type": "Text",
+   "rect": [
+    63.0,
+    151.5,
+    223.5,
+    169.5
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "First name"
+  },
+  {
+   "page": 3,
+   "name": "child_3_middle_name",
+   "type": "Text",
+   "rect": [
+    232.5,
+    151.5,
+    393.0,
+    169.5
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Middle name"
+  },
+  {
+   "page": 3,
+   "name": "child_3_last_name",
+   "type": "Text",
+   "rect": [
+    402.0,
+    151.5,
+    576.0,
+    169.5
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Last name"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_same",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    211.2,
+    76.5,
+    224.7
+   ],
+   "on": "same_as_child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Same as child 1, skip to 6.2"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_same",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    230.7,
+    76.5,
+    244.2
+   ],
+   "on": "as_named",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 3,
+   "name": "fdp://formatter/concatenator?fields=%5B%22child_3_provider_first_name%22%2C%22child_3_provider_last_name%22%5D&separator=%20",
+   "type": "Text",
+   "rect": [
+    63.0,
+    250.9,
+    301.5,
+    283.3
+   ],
+   "decoded": {
+    "formatter": "concatenator",
+    "fields": "[\"child_3_provider_first_name\",\"child_3_provider_last_name\"]",
+    "separator": " "
+   },
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_clinic_name",
+   "type": "Text",
+   "rect": [
+    63.0,
+    250.9,
+    301.5,
+    283.3
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_type",
+   "type": "RadioButton",
+   "rect": [
+    310.5,
+    220.8,
+    324.0,
+    234.3
+   ],
+   "on": "physician",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Physician"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_type",
+   "type": "RadioButton",
+   "rect": [
+    310.5,
+    242.8,
+    324.0,
+    256.3
+   ],
+   "on": "other",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_type_other",
+   "type": "Text",
+   "rect": [
+    310.5,
+    265.0,
+    576.0,
+    283.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_address_line",
+   "type": "Text",
+   "rect": [
+    63.0,
+    310.3,
+    301.5,
+    328.3
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Address (street number and name)"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_city",
+   "type": "Text",
+   "rect": [
+    310.5,
+    310.3,
+    576.0,
+    328.3
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "City"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_province",
+   "type": "Text",
+   "rect": [
+    63.0,
+    348.7,
+    301.5,
+    366.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Province"
+  },
+  {
+   "page": 3,
+   "name": "child_3_provider_phone",
+   "type": "Text",
+   "rect": [
+    310.5,
+    348.7,
+    576.0,
+    366.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Phone number"
+  },
+  {
+   "page": 3,
+   "name": "child_4_first_name",
+   "type": "Text",
+   "rect": [
+    63.0,
+    422.2,
+    223.5,
+    440.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "First name"
+  },
+  {
+   "page": 3,
+   "name": "child_4_middle_name",
+   "type": "Text",
+   "rect": [
+    232.5,
+    422.2,
+    393.0,
+    440.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Middle name"
+  },
+  {
+   "page": 3,
+   "name": "child_4_last_name",
+   "type": "Text",
+   "rect": [
+    402.0,
+    422.2,
+    576.0,
+    440.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Last name"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_same",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    482.0,
+    76.5,
+    495.5
+   ],
+   "on": "same_as_child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Same as child 1, skip to 6.2"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_same",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    501.5,
+    76.5,
+    515.0
+   ],
+   "on": "as_named",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 3,
+   "name": "fdp://formatter/concatenator?fields=%5B%22child_4_provider_first_name%22%2C%22child_4_provider_last_name%22%5D&separator=%20",
+   "type": "Text",
+   "rect": [
+    63.0,
+    521.6,
+    301.5,
+    554.0
+   ],
+   "decoded": {
+    "formatter": "concatenator",
+    "fields": "[\"child_4_provider_first_name\",\"child_4_provider_last_name\"]",
+    "separator": " "
+   },
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_clinic_name",
+   "type": "Text",
+   "rect": [
+    63.0,
+    521.6,
+    301.5,
+    554.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As named below:"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_type",
+   "type": "RadioButton",
+   "rect": [
+    310.5,
+    491.5,
+    324.0,
+    505.0
+   ],
+   "on": "physician",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Physician"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_type",
+   "type": "RadioButton",
+   "rect": [
+    310.5,
+    513.5,
+    324.0,
+    527.0
+   ],
+   "on": "other",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_type_other",
+   "type": "Text",
+   "rect": [
+    310.5,
+    535.7,
+    576.0,
+    553.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_address_line",
+   "type": "Text",
+   "rect": [
+    63.0,
+    581.0,
+    301.5,
+    599.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Address (street number and name)"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_city",
+   "type": "Text",
+   "rect": [
+    310.5,
+    581.0,
+    576.0,
+    599.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "City"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_province",
+   "type": "Text",
+   "rect": [
+    63.0,
+    619.5,
+    301.5,
+    637.5
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Province"
+  },
+  {
+   "page": 3,
+   "name": "child_4_provider_phone",
+   "type": "Text",
+   "rect": [
+    310.5,
+    619.5,
+    576.0,
+    637.5
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Phone number"
+  },
+  {
+   "page": 4,
+   "name": "children_6_2",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    316.3,
+    76.5,
+    329.8
+   ],
+   "on": "yes",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Yes"
+  },
+  {
+   "page": 4,
+   "name": "children_6_2",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    338.3,
+    76.5,
+    351.8
+   ],
+   "on": "no",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "No"
+  },
+  {
+   "page": 4,
+   "name": "children_6_3",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    410.8,
+    76.5,
+    424.3
+   ],
+   "on": "yes",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Yes"
+  },
+  {
+   "page": 4,
+   "name": "children_6_3",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    432.8,
+    76.5,
+    446.3
+   ],
+   "on": "no",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "No"
+  },
+  {
+   "page": 4,
+   "name": "children_6_4",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    505.3,
+    76.5,
+    518.8
+   ],
+   "on": "yes",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Yes"
+  },
+  {
+   "page": 4,
+   "name": "children_6_4",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    527.3,
+    76.5,
+    540.8
+   ],
+   "on": "no",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "No"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_question",
+   "type": "Text",
+   "rect": [
+    63.0,
+    170.0,
+    99.0,
+    188.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "yes to"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    169.3,
+    141.0,
+    182.8
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    188.8,
+    141.0,
+    202.3
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    208.3,
+    141.0,
+    221.8
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    227.7,
+    141.0,
+    241.2
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_description",
+   "type": "Text",
+   "rect": [
+    173.2,
+    170.0,
+    347.2,
+    239.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    169.3,
+    369.8,
+    182.8
+   ],
+   "on": "same_as_6_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Same as 6.1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    188.8,
+    369.8,
+    202.3
+   ],
+   "on": "as_indicated",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_1_provider_details",
+   "type": "Text",
+   "rect": [
+    356.2,
+    207.0,
+    576.0,
+    239.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_question",
+   "type": "Text",
+   "rect": [
+    63.0,
+    267.4,
+    99.0,
+    285.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    266.7,
+    141.0,
+    280.2
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    286.2,
+    141.0,
+    299.7
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    305.7,
+    141.0,
+    319.2
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    325.2,
+    141.0,
+    338.7
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_description",
+   "type": "Text",
+   "rect": [
+    173.2,
+    267.4,
+    347.2,
+    336.8
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    266.7,
+    369.8,
+    280.2
+   ],
+   "on": "same_as_6_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Same as 6.1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    286.2,
+    369.8,
+    299.7
+   ],
+   "on": "as_indicated",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_2_provider_details",
+   "type": "Text",
+   "rect": [
+    356.2,
+    304.4,
+    576.0,
+    336.8
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_question",
+   "type": "Text",
+   "rect": [
+    63.0,
+    364.8,
+    99.0,
+    382.8
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    364.1,
+    141.0,
+    377.6
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    383.6,
+    141.0,
+    397.1
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    403.1,
+    141.0,
+    416.6
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    422.6,
+    141.0,
+    436.1
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_description",
+   "type": "Text",
+   "rect": [
+    173.2,
+    364.8,
+    347.2,
+    434.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    364.1,
+    369.8,
+    377.6
+   ],
+   "on": "same_as_6_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Same as 6.1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    383.6,
+    369.8,
+    397.1
+   ],
+   "on": "as_indicated",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_3_provider_details",
+   "type": "Text",
+   "rect": [
+    356.2,
+    401.8,
+    576.0,
+    434.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_question",
+   "type": "Text",
+   "rect": [
+    63.0,
+    462.3,
+    99.0,
+    480.3
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    461.6,
+    141.0,
+    475.1
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    481.0,
+    141.0,
+    494.5
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    500.5,
+    141.0,
+    514.0
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    520.0,
+    141.0,
+    533.5
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_description",
+   "type": "Text",
+   "rect": [
+    173.2,
+    462.3,
+    347.2,
+    531.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    461.6,
+    369.8,
+    475.1
+   ],
+   "on": "same_as_6_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Same as 6.1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    481.0,
+    369.8,
+    494.5
+   ],
+   "on": "as_indicated",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_4_provider_details",
+   "type": "Text",
+   "rect": [
+    356.2,
+    499.2,
+    576.0,
+    531.6
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_question",
+   "type": "Text",
+   "rect": [
+    63.0,
+    559.7,
+    99.0,
+    577.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    559.0,
+    141.0,
+    572.5
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    578.5,
+    141.0,
+    592.0
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    597.9,
+    141.0,
+    611.4
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    127.5,
+    617.4,
+    141.0,
+    630.9
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_description",
+   "type": "Text",
+   "rect": [
+    173.2,
+    559.7,
+    347.2,
+    629.1
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4"
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    559.0,
+    369.8,
+    572.5
+   ],
+   "on": "same_as_6_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Same as 6.1"
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_provider",
+   "type": "RadioButton",
+   "rect": [
+    356.2,
+    578.5,
+    369.8,
+    592.0
+   ],
+   "on": "as_indicated",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_health_5_provider_details",
+   "type": "Text",
+   "rect": [
+    356.2,
+    596.7,
+    576.0,
+    629.1
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "As indicated below:"
+  },
+  {
+   "page": 5,
+   "name": "children_6_6",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    721.7,
+    76.5,
+    735.2
+   ],
+   "on": "yes",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Yes, provide details in 6.7"
+  },
+  {
+   "page": 5,
+   "name": "children_6_6",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    741.2,
+    76.5,
+    754.7
+   ],
+   "on": "no",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "No, skip to 6.8"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    158.3,
+    76.5,
+    171.8
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    177.8,
+    76.5,
+    191.3
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    197.3,
+    76.5,
+    210.8
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    216.7,
+    76.5,
+    230.2
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    158.3,
+    141.0,
+    171.8
+   ],
+   "on": "father",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Father"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    177.8,
+    141.0,
+    191.3
+   ],
+   "on": "mother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Mother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    197.3,
+    141.0,
+    210.8
+   ],
+   "on": "brother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Brother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    216.7,
+    141.0,
+    230.2
+   ],
+   "on": "sister",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_condition",
+   "type": "Text",
+   "rect": [
+    219.0,
+    159.0,
+    347.2,
+    228.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4 Brother Father Mother Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_age_diagnosed",
+   "type": "Text",
+   "rect": [
+    356.2,
+    174.0,
+    393.0,
+    192.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Age when"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_current_age",
+   "type": "Text",
+   "rect": [
+    356.2,
+    210.9,
+    393.0,
+    228.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Currrent age,"
+  },
+  {
+   "page": 6,
+   "name": "children_family_1_death_details",
+   "type": "Text",
+   "rect": [
+    447.8,
+    159.0,
+    576.0,
+    228.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "Age Currrent when age, diagnosed if living"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    253.7,
+    76.5,
+    267.2
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    273.2,
+    76.5,
+    286.7
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    292.7,
+    76.5,
+    306.2
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    312.2,
+    76.5,
+    325.7
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    253.7,
+    141.0,
+    267.2
+   ],
+   "on": "father",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Father"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    273.2,
+    141.0,
+    286.7
+   ],
+   "on": "mother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Mother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    292.7,
+    141.0,
+    306.2
+   ],
+   "on": "brother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Brother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    312.2,
+    141.0,
+    325.7
+   ],
+   "on": "sister",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_condition",
+   "type": "Text",
+   "rect": [
+    219.0,
+    254.4,
+    347.2,
+    323.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4 Brother Father Mother Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_age_diagnosed",
+   "type": "Text",
+   "rect": [
+    356.2,
+    269.4,
+    393.0,
+    287.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Age when"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_current_age",
+   "type": "Text",
+   "rect": [
+    356.2,
+    306.4,
+    393.0,
+    324.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Currrent age,"
+  },
+  {
+   "page": 6,
+   "name": "children_family_2_death_details",
+   "type": "Text",
+   "rect": [
+    447.8,
+    254.4,
+    576.0,
+    323.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "Age Currrent when age, diagnosed if living"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    349.2,
+    76.5,
+    362.7
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    368.7,
+    76.5,
+    382.2
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    388.1,
+    76.5,
+    401.6
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    407.6,
+    76.5,
+    421.1
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    349.2,
+    141.0,
+    362.7
+   ],
+   "on": "father",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Father"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    368.7,
+    141.0,
+    382.2
+   ],
+   "on": "mother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Mother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    388.1,
+    141.0,
+    401.6
+   ],
+   "on": "brother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Brother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    407.6,
+    141.0,
+    421.1
+   ],
+   "on": "sister",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_condition",
+   "type": "Text",
+   "rect": [
+    219.0,
+    349.9,
+    347.2,
+    419.3
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4 Brother Father Mother Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_age_diagnosed",
+   "type": "Text",
+   "rect": [
+    356.2,
+    364.9,
+    393.0,
+    382.9
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Age when"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_current_age",
+   "type": "Text",
+   "rect": [
+    356.2,
+    401.8,
+    393.0,
+    419.8
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Currrent age,"
+  },
+  {
+   "page": 6,
+   "name": "children_family_3_death_details",
+   "type": "Text",
+   "rect": [
+    447.8,
+    349.9,
+    576.0,
+    419.3
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "Age Currrent when age, diagnosed if living"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    444.6,
+    76.5,
+    458.1
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    464.1,
+    76.5,
+    477.6
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    483.6,
+    76.5,
+    497.1
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    503.1,
+    76.5,
+    516.6
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    444.6,
+    141.0,
+    458.1
+   ],
+   "on": "father",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Father"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    464.1,
+    141.0,
+    477.6
+   ],
+   "on": "mother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Mother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    483.6,
+    141.0,
+    497.1
+   ],
+   "on": "brother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Brother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    503.1,
+    141.0,
+    516.6
+   ],
+   "on": "sister",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_condition",
+   "type": "Text",
+   "rect": [
+    219.0,
+    445.3,
+    347.2,
+    514.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4 Brother Father Mother Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_age_diagnosed",
+   "type": "Text",
+   "rect": [
+    356.2,
+    460.3,
+    393.0,
+    478.3
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Age when"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_current_age",
+   "type": "Text",
+   "rect": [
+    356.2,
+    497.3,
+    393.0,
+    515.3
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Currrent age,"
+  },
+  {
+   "page": 6,
+   "name": "children_family_4_death_details",
+   "type": "Text",
+   "rect": [
+    447.8,
+    445.3,
+    576.0,
+    514.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "Age Currrent when age, diagnosed if living"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    540.1,
+    76.5,
+    553.6
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    559.5,
+    76.5,
+    573.0
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    579.0,
+    76.5,
+    592.5
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    598.5,
+    76.5,
+    612.0
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    540.1,
+    141.0,
+    553.6
+   ],
+   "on": "father",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Father"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    559.5,
+    141.0,
+    573.0
+   ],
+   "on": "mother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Mother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    579.0,
+    141.0,
+    592.5
+   ],
+   "on": "brother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Brother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    598.5,
+    141.0,
+    612.0
+   ],
+   "on": "sister",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_condition",
+   "type": "Text",
+   "rect": [
+    219.0,
+    540.8,
+    347.2,
+    610.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4 Brother Father Mother Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_age_diagnosed",
+   "type": "Text",
+   "rect": [
+    356.2,
+    555.7,
+    393.0,
+    573.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Age when"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_current_age",
+   "type": "Text",
+   "rect": [
+    356.2,
+    592.7,
+    393.0,
+    610.7
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Currrent age,"
+  },
+  {
+   "page": 6,
+   "name": "children_family_5_death_details",
+   "type": "Text",
+   "rect": [
+    447.8,
+    540.8,
+    576.0,
+    610.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "Age Currrent when age, diagnosed if living"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_children.child_1",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    635.5,
+    76.5,
+    649.0
+   ],
+   "on": "child_1",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "1"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_children.child_2",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    655.0,
+    76.5,
+    668.5
+   ],
+   "on": "child_2",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "2"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_children.child_3",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    674.5,
+    76.5,
+    688.0
+   ],
+   "on": "child_3",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "3"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_children.child_4",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    693.9,
+    76.5,
+    707.4
+   ],
+   "on": "child_4",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "4"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    635.5,
+    141.0,
+    649.0
+   ],
+   "on": "father",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Father"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    655.0,
+    141.0,
+    668.5
+   ],
+   "on": "mother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Mother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    674.5,
+    141.0,
+    688.0
+   ],
+   "on": "brother",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Brother"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_relative",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    693.9,
+    141.0,
+    707.4
+   ],
+   "on": "sister",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_condition",
+   "type": "Text",
+   "rect": [
+    219.0,
+    636.2,
+    347.2,
+    705.6
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "1 2 3 4 Brother Father Mother Sister"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_age_diagnosed",
+   "type": "Text",
+   "rect": [
+    356.2,
+    651.2,
+    393.0,
+    669.2
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Age when"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_current_age",
+   "type": "Text",
+   "rect": [
+    356.2,
+    688.1,
+    393.0,
+    706.1
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Currrent age,"
+  },
+  {
+   "page": 6,
+   "name": "children_family_6_death_details",
+   "type": "Text",
+   "rect": [
+    447.8,
+    636.2,
+    576.0,
+    705.6
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "flags": [
+    "multiline"
+   ],
+   "border_width": 1,
+   "label_hint": "Age Currrent when age, diagnosed if living"
+  },
+  {
+   "page": 7,
+   "name": "children_purposes.financial_plan",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    143.8,
+    76.5,
+    157.3
+   ],
+   "on": "financial_plan",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "As part of an overall financial plan"
+  },
+  {
+   "page": 7,
+   "name": "children_purposes.insurability",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    165.8,
+    76.5,
+    179.3
+   ],
+   "on": "insurability",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Preserve the children\u2019s insurability"
+  },
+  {
+   "page": 7,
+   "name": "children_purposes.family_protection",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    187.8,
+    76.5,
+    201.3
+   ],
+   "on": "family_protection",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Family protection"
+  },
+  {
+   "page": 7,
+   "name": "children_purposes.other",
+   "type": "CheckBox",
+   "rect": [
+    63.0,
+    209.8,
+    76.5,
+    223.3
+   ],
+   "on": "other",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 7,
+   "name": "children_purposes_other",
+   "type": "Text",
+   "rect": [
+    144.2,
+    208.0,
+    576.0,
+    226.0
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Other (specify):"
+  },
+  {
+   "page": 7,
+   "name": "children_6_9",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    389.2,
+    76.5,
+    402.7
+   ],
+   "on": "yes",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Yes"
+  },
+  {
+   "page": 7,
+   "name": "children_6_9",
+   "type": "RadioButton",
+   "rect": [
+    63.0,
+    411.2,
+    76.5,
+    424.7
+   ],
+   "on": "no",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "No"
+  },
+  {
+   "page": 7,
+   "name": "children_6_9_company",
+   "type": "Text",
+   "rect": [
+    127.5,
+    424.4,
+    438.8,
+    442.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Insurance company"
+  },
+  {
+   "page": 7,
+   "name": "children_6_9_status",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    472.2,
+    141.0,
+    485.7
+   ],
+   "on": "in_force",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "In force since (year):"
+  },
+  {
+   "page": 7,
+   "name": "children_6_9_year",
+   "type": "Text",
+   "rect": [
+    228.0,
+    470.4,
+    271.4,
+    488.4
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "In force since (year):"
+  },
+  {
+   "page": 7,
+   "name": "children_6_9_status",
+   "type": "RadioButton",
+   "rect": [
+    127.5,
+    491.7,
+    141.0,
+    505.2
+   ],
+   "on": "awaiting_approval",
+   "style": "check",
+   "border_width": 1,
+   "label_hint": "Awaiting approval"
+  },
+  {
+   "page": 7,
+   "name": "children_6_9_amount",
+   "type": "Text",
+   "rect": [
+    127.5,
+    535.8,
+    271.5,
+    553.8
+   ],
+   "font": "Arial",
+   "size": 10.0,
+   "align": "left",
+   "border_width": 1,
+   "label_hint": "Amount of insurance ($)"
+  }
+ ]
+}

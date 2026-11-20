@@ -1,0 +1,9 @@
+.DS_Store
+
+.mako/local
+.mako/config.json
+
+/.vscode
+/node_modules
+/yarn-error.log
+yarn-debug.log*

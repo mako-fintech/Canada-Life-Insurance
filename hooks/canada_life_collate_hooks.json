@@ -1,0 +1,696 @@
+[
+  {
+    "attach_to_role": "Advisor Data Entry",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_advisor_data_entry_collate",
+      "should_run": {
+        "$and": [
+          {
+            "application_form": "17-8921"
+          },
+          {
+            "advisor_or_client_driven": {
+              "$ne": "advisor_first"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "attach_to_role": "Investor 1",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_investor_1_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Investor 2",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_investor_2_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Owner",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_owner_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Joint Owner",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_joint_owner_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Parent or Legal Guardian",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_parent_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Waiver Payor",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_waiver_payor_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Bank Account Holder",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_bank_holder_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Joint Bank Account Holder",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_joint_bank_holder_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Irrevocable Beneficiary",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_irrevocable_beneficiary_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Collateral Assignee",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_collateral_assignee_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Witness",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_witness_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Advisor",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_order": [
+        "cl_8921_core",
+        "cl_8921_child",
+        "cl_8921_ownerid"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8921",
+      "hook_identifier": "cl_8921_application_advisor_collate",
+      "should_run": {
+        "application_form": "17-8921"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Advisor Data Entry",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_advisor_data_entry_collate",
+      "should_run": {
+        "$and": [
+          {
+            "application_form": "17-8908"
+          },
+          {
+            "advisor_or_client_driven": {
+              "$ne": "advisor_first"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "attach_to_role": "Investor 1",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_investor_1_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Investor 2",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_investor_2_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Owner",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_owner_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Joint Owner",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_joint_owner_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Parent or Legal Guardian",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_parent_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Waiver Payor",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_waiver_payor_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Bank Account Holder",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_bank_holder_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Joint Bank Account Holder",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_joint_bank_holder_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Irrevocable Beneficiary",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_irrevocable_beneficiary_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Collateral Assignee",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_collateral_assignee_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Witness",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_witness_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  },
+  {
+    "attach_to_role": "Advisor",
+    "type": "CollateDocumentsHook",
+    "context": {
+      "sync": true,
+      "position": 1,
+      "exclude_pin": true,
+      "fillable_pdf_ids": [],
+      "file_upload_keys": [],
+      "fillable_pdf_names": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_order": [
+        "cl_8908_core",
+        "cl_8908_temp",
+        "cl_8908_client"
+      ],
+      "document_name": "{form_data.investor_1-name.first_name} {form_data.investor_1-name.last_name} - Canada Life Application 17-8908",
+      "hook_identifier": "cl_8908_application_advisor_collate",
+      "should_run": {
+        "application_form": "17-8908"
+      }
+    }
+  }
+]

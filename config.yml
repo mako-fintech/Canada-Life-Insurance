@@ -1,0 +1,365 @@
+environments:
+  alpha:
+    org_name: Canada Life POC
+    subdomain: canada-life-poc-alpha
+    ta_subdomain: testenv
+assets_path: mako-public/Clients/${{ org_name }}
+organization:
+  name: ${{ org_name }}
+  subdomain_name: ${{ subdomain }}
+  ta_subdomain: ${{ ta_subdomain }}
+  whitelabel:
+    domain_name: ${{ subdomain }}.makoforms.com
+  feature_flags:
+  - FEAT_HIDE_SKIPPED_SIGNATORIES_DEFAULT_ON
+  - FEAT_PDF_STATIC_TEXT
+  - FEAT_WORKFLOW_DRAFTS
+  - EXP_FILTER_OPTIONAL_SIGNATORIES
+  - FEAT_REVIEW_MODE
+  - FEAT_HIDE_SKIPPED_SIGNATORIES
+  - FEAT_CUSTOM_FORM_UPLOADS
+  - EXP_EIM_ARRAY_WORD_LIST
+  - FEAT_STATE_DATA_REFERENCE_TOOL
+  - EXP_STATUS_UI_V2
+  - FEAT_SORTABLE_DOCUMENT_COLUMNS
+  - FEAT_SIGNATORY_REMINDERS
+  - FEAT_HIDE_PRODUCTS
+  - FEAT_HIDE_DOCUMENTS
+  - FEAT_TEMPLATE_EMAIL
+  - FEAT_HTML_EMAIL_TEMPLATES
+  - FEAT_INVESTOR_CREATION_SCHEMA
+  - FEAT_INVESTOR_SAVED_FILTERS
+  - FEAT_BULK_ENTITY_IMPORTS
+  - FEAT_CUSTOM_PDF_VIEWER
+  - FEAT_REVIEWABLE_ESIGN
+  - FEAT_CUSTOM_ENTITY
+  - FEAT_FANCY_MERGE
+  - FEAT_WHITE_LABEL_ISSUER
+  - FEAT_CUSTOM_ENTITY_RELATIONSHIPS
+  - EXP_ADD_CUSTOM_ENTITY_RELATIONSHIPS
+  - EXP_SUB_CUSTOM_ENTITY_RELATIONSHIPS
+  - FEAT_FPA_FIELD
+  - EXP_AUTO_GEN_SIDEBAR
+  - FEAT_TEMPLATED_PDF_NAME
+  - FEAT_EMPLOYEE_EIM
+  - FEAT_DYNAMIC_SIGNATORIES
+  - FEAT_PROPAGATE_UPDATED_DYNAMIC_SIGNATORY_EMAILS
+  - FEAT_SAVED_FILTERS_CUSTOM_ENTITIES
+  entities:
+    Investor:
+      name: Investor
+      settings:
+        plural_name: Investors
+      entity_identity_mappings:
+        entity_identity_fields: ${{ %expand ./entities/investors/eim.yml }}
+    Employee:
+      name: Employee
+      settings:
+        plural_name: Employees
+      entity_identity_mappings:
+        entity_identity_fields: ${{ %expand ./entities/custom/Employee/eim.yml }}
+    Policy:
+      name: Policy
+      nav_display: true
+      settings:
+        plural_name: Policies
+      entity_identity_mappings:
+        entity_identity_fields: ${{ %expand ./entities/custom/Policy/eim.yml }}
+    Household:
+      name: Household
+      nav_display: true
+      settings:
+        plural_name: Households
+      entity_identity_mappings:
+        entity_identity_fields: ${{ %expand ./entities/custom/Household/eim.yml }}
+  form_pipelines:
+    individual_joint_onboarding:
+      name: Individual and Joint Onboarding
+      position: 1
+      advisor_only: false
+      form_pipeline_associations:
+        investor_1:
+          entity_type: Investor
+          label: Investor 1
+          required: false
+          optional: false
+          primary: true
+          upsertable: true
+          selectable: true
+          automatic: false
+          hidden: {}
+        investor_2:
+          entity_type: Investor
+          label: Investor 2
+          required: false
+          optional: true
+          primary: false
+          upsertable: true
+          selectable: true
+          automatic: false
+          hidden: {}
+        policy:
+          entity_type: CustomEntityInstance
+          custom_entity_type: Policy
+          label: Policy
+          required: false
+          optional: true
+          primary: false
+          upsertable: true
+          selectable: false
+          automatic: false
+          hidden: {}
+        household:
+          entity_type: CustomEntityInstance
+          custom_entity_type: Household
+          label: Household
+          required: false
+          optional: true
+          primary: false
+          upsertable: true
+          selectable: true
+          automatic: false
+          hidden: {}
+        advisor:
+          entity_type: Employee
+          label: Advisor
+          required: false
+          optional: false
+          primary: false
+          upsertable: false
+          selectable: true
+          automatic: false
+          hidden: {}
+      form_bundles:
+        new_client_onboarding:
+          bundle_name: Canada Life New Client Onboarding (POC)
+          lang: en
+          bypass_advisor_approval: true
+          bypass_admin_approval: false
+          dynamic_language_support: false
+          state_schema: form_bundles/New Client Onboarding/Form Role 0 - State.json
+          fillable_pdf_mappings: mapping_layers/New Client Onboarding/canada_life_mapping_layer.json
+          form_roles:
+          - role_name: Advisor Data Entry
+            signatory: advisor
+            display_name: Advisor (data entry)
+            entry_point: advisor_entry_jump
+            form_schema: form_bundles/New Client Onboarding/Form Role 1 - Advisor Data Entry.json
+            default_email: '{context.advisor-employee_record.email}'
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: false
+            ignore_validation: false
+            min: 0
+            send_if:
+              advisor_or_client_driven:
+                $in:
+                - advisor_led
+                - advisor_first
+          - role_name: Investor 1
+            signatory: investor_1
+            display_name: Investor 1
+            entry_point: investor_1_entry_jump
+            form_schema: form_bundles/New Client Onboarding/Form Role 2 - Investor 1.json
+            default_email: EIM::Investor 1::investor-email
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: false
+            ignore_validation: false
+            min: 1
+            send_if: {}
+          - role_name: Investor 2
+            signatory: investor_2
+            display_name: Investor 2
+            entry_point: investor_2_entry_jump
+            form_schema: form_bundles/New Client Onboarding/Form Role 3 - Investor 2.json
+            default_email: EIM::Investor 2::investor-email
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: false
+            ignore_validation: false
+            min: 0
+            send_if:
+              second_insured: 'yes'
+          - role_name: Owner
+            signatory: owner
+            display_name: Owner
+            entry_point: owner_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 4 - Owner.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              owner-email:
+                $truthy: true
+            email_field_key: owner-email
+          - role_name: Joint Owner
+            signatory: joint_owner
+            display_name: Joint Owner
+            entry_point: joint_owner_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 5 - Joint Owner.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              joint_owner-email:
+                $truthy: true
+            email_field_key: joint_owner-email
+          - role_name: Parent or Legal Guardian
+            signatory: parent
+            display_name: Parent or Legal Guardian
+            entry_point: parent_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 6 - Parent or Legal Guardian.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              parent-email:
+                $truthy: true
+            email_field_key: parent-email
+          - role_name: Waiver Payor
+            signatory: waiver_payor
+            display_name: Waiver Payor
+            entry_point: waiver_payor_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 7 - Waiver Payor.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              waiver_payor-email:
+                $truthy: true
+            email_field_key: waiver_payor-email
+          - role_name: Bank Account Holder
+            signatory: bank_holder
+            display_name: Bank Account Holder
+            entry_point: bank_holder_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 8 - Bank Account Holder.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              bank_holder-email:
+                $truthy: true
+            email_field_key: bank_holder-email
+          - role_name: Joint Bank Account Holder
+            signatory: joint_bank_holder
+            display_name: Joint Bank Account Holder
+            entry_point: joint_bank_holder_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 9 - Joint Bank Account Holder.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              joint_bank_holder-email:
+                $truthy: true
+            email_field_key: joint_bank_holder-email
+          - role_name: Irrevocable Beneficiary
+            signatory: irrevocable_beneficiary
+            display_name: Irrevocable Beneficiary
+            entry_point: irrevocable_beneficiary_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 10 - Irrevocable Beneficiary.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              irrevocable_beneficiary-email:
+                $truthy: true
+            email_field_key: irrevocable_beneficiary-email
+          - role_name: Collateral Assignee
+            signatory: collateral_assignee
+            display_name: Collateral Assignee
+            entry_point: collateral_assignee_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 11 - Collateral Assignee.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              collateral_assignee-email:
+                $truthy: true
+            email_field_key: collateral_assignee-email
+          - role_name: Witness
+            signatory: witness
+            display_name: Witness
+            entry_point: witness_signature_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 12 - Witness.json
+            default_email: ''
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if:
+              witness-email:
+                $truthy: true
+            email_field_key: witness-email
+          - role_name: Advisor
+            signatory: advisor
+            display_name: Advisor
+            entry_point: advisor_questions_page
+            form_schema: form_bundles/New Client Onboarding/Form Role 13 - Advisor.json
+            default_email: '{context.advisor-employee_record.email}'
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: false
+            ignore_validation: false
+            min: 1
+            send_if: {}

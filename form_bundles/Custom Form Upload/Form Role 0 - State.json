@@ -1,0 +1,316 @@
+[
+    {
+        "id": "state",
+        "type": "page",
+        "title": "Custom Form Upload Workflow",
+        "subtitle": "Workflow Setup",
+        "fields": [
+            {
+                "id": "pipeline_association_entity_names",
+                "type": "eim_sync_field"
+            },
+            {
+                "id": "signatory_info_note",
+                "type": "form_paragraph",
+                "value": "Number of Signatories",
+                "style": "font-weight: bold; font-size: 16px;"
+            },
+            {
+                "id": "signatory_num",
+                "type": "dropdown",
+                "label": "How many authorized signatories would you like to add?",
+                "options": [
+                    {
+                        "value": "1",
+                        "label": "1"
+                    },
+                    {
+                        "value": "2",
+                        "label": "2"
+                    },
+                    {
+                        "value": "3",
+                        "label": "3"
+                    },
+                    {
+                        "value": "4",
+                        "label": "4"
+                    },
+                    {
+                        "value": "5",
+                        "label": "5"
+                    },
+                    {
+                        "value": "6",
+                        "label": "6"
+                    }
+                ],
+                "pre_fill_required": true,
+                "errors": {
+                    "field_required": "Required."
+                }
+            },
+            {
+                "id": "additional_signatory_1-name",
+                "type": "name_field",
+                "title": "Additional Signatory 1's Name",
+                "pre_fill_required": true,
+                "errors": {
+                    "first_name_required": "First Name is Required",
+                    "last_name_required": "Last Name is Required",
+                    "invalid_name": "Name Input is invalid. Please make sure you don't have any numbers of special characters in the name field."
+                },
+                "display_if": {
+                    "signatory_num": {
+                        "$in": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6"
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_2-name",
+                "type": "name_field",
+                "title": "Additional Signatory 2's Name",
+                "pre_fill_required": true,
+                "errors": {
+                    "first_name_required": "First Name is Required",
+                    "last_name_required": "Last Name is Required",
+                    "invalid_name": "Name Input is invalid. Please make sure you don't have any numbers of special characters in the name field."
+                },
+                "display_if": {
+                    "signatory_num": {
+                        "$in": [
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6"
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_3-name",
+                "type": "name_field",
+                "title": "Additional Signatory 3's Name",
+                "pre_fill_required": true,
+                "errors": {
+                    "first_name_required": "First Name is Required",
+                    "last_name_required": "Last Name is Required",
+                    "invalid_name": "Name Input is invalid. Please make sure you don't have any numbers of special characters in the name field."
+                },
+                "display_if": {
+                    "signatory_num": {
+                        "$in": [
+                            "3",
+                            "4",
+                            "5",
+                            "6"
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_4-name",
+                "type": "name_field",
+                "title": "Additional Signatory 4's Name",
+                "pre_fill_required": true,
+                "errors": {
+                    "first_name_required": "First Name is Required",
+                    "last_name_required": "Last Name is Required",
+                    "invalid_name": "Name Input is invalid. Please make sure you don't have any numbers of special characters in the name field."
+                },
+                "display_if": {
+                    "signatory_num": {
+                        "$in": [
+                            "4",
+                            "5",
+                            "6"
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_5-name",
+                "type": "name_field",
+                "title": "Additional Signatory 5's Name",
+                "pre_fill_required": true,
+                "errors": {
+                    "first_name_required": "First Name is Required",
+                    "last_name_required": "Last Name is Required",
+                    "invalid_name": "Name Input is invalid. Please make sure you don't have any numbers of special characters in the name field."
+                },
+                "display_if": {
+                    "signatory_num": {
+                        "$in": [
+                            "5",
+                            "6"
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_6-name",
+                "type": "name_field",
+                "title": "Additional Signatory 6's Name",
+                "pre_fill_required": true,
+                "errors": {
+                    "first_name_required": "First Name is Required",
+                    "last_name_required": "Last Name is Required",
+                    "invalid_name": "Name Input is invalid. Please make sure you don't have any numbers of special characters in the name field."
+                },
+                "display_if": {
+                    "signatory_num": {
+                        "$in": [
+                            "6"
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "internal_end_user_form_role",
+                "type": "data_injector",
+                "value": "Internal End User"
+            },
+            {
+                "id": "additional_signatory_1_form_role",
+                "type": "iframe_loader",
+                "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+                "height": "0px",
+                "input_mapping": {
+                    "signatory_name": "additional_signatory_1-name"
+                },
+                "meta_data": {
+                    "onUpdated": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';",
+                    "onRegistered": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';"
+                },
+                "errors": {
+                    "field_required": "Error extracting additional signatory 1's name."
+                },
+                "pre_fill_required": true,
+                "display_if": {
+                    "additional_signatory_1-name": {
+                        "$truthy": true
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_2_form_role",
+                "type": "iframe_loader",
+                "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+                "height": "0px",
+                "input_mapping": {
+                    "signatory_name": "additional_signatory_2-name"
+                },
+                "meta_data": {
+                    "onUpdated": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';",
+                    "onRegistered": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';"
+                },
+                "errors": {
+                    "field_required": "Error extracting additional signatory 2's name."
+                },
+                "pre_fill_required": true,
+                "display_if": {
+                    "additional_signatory_2-name": {
+                        "$truthy": true
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_3_form_role",
+                "type": "iframe_loader",
+                "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+                "height": "0px",
+                "input_mapping": {
+                    "signatory_name": "additional_signatory_3-name"
+                },
+                "meta_data": {
+                    "onUpdated": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';",
+                    "onRegistered": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';"
+                },
+                "errors": {
+                    "field_required": "Error extracting additional signatory 3's name."
+                },
+                "pre_fill_required": true,
+                "display_if": {
+                    "additional_signatory_3-name": {
+                        "$truthy": true
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_4_form_role",
+                "type": "iframe_loader",
+                "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+                "height": "0px",
+                "input_mapping": {
+                    "signatory_name": "additional_signatory_4-name"
+                },
+                "meta_data": {
+                    "onUpdated": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';",
+                    "onRegistered": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';"
+                },
+                "errors": {
+                    "field_required": "Error extracting additional signatory 4's name."
+                },
+                "pre_fill_required": true,
+                "display_if": {
+                    "additional_signatory_4-name": {
+                        "$truthy": true
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_5_form_role",
+                "type": "iframe_loader",
+                "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+                "height": "0px",
+                "input_mapping": {
+                    "signatory_name": "additional_signatory_5-name"
+                },
+                "meta_data": {
+                    "onUpdated": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';",
+                    "onRegistered": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';"
+                },
+                "errors": {
+                    "field_required": "Error extracting additional signatory 5's name."
+                },
+                "pre_fill_required": true,
+                "display_if": {
+                    "additional_signatory_5-name": {
+                        "$truthy": true
+                    }
+                }
+            },
+            {
+                "id": "additional_signatory_6_form_role",
+                "type": "iframe_loader",
+                "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+                "height": "0px",
+                "input_mapping": {
+                    "signatory_name": "additional_signatory_6-name"
+                },
+                "meta_data": {
+                    "onUpdated": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';",
+                    "onRegistered": "return (inputData.signatory_name.first_name && inputData.signatory_name.last_name) ? (inputData.signatory_name.first_name + ' ' + inputData.signatory_name.last_name).trim() : '';"
+                },
+                "errors": {
+                    "field_required": "Error extracting additional signatory 6's name."
+                },
+                "pre_fill_required": true,
+                "display_if": {
+                    "additional_signatory_6-name": {
+                        "$truthy": true
+                    }
+                }
+            }
+        ],
+        "submit": false
+    }
+]

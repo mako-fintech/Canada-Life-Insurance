@@ -1,0 +1,47 @@
+[
+  {
+    "id": "create_household",
+    "type": "page",
+    "title": "Create Household",
+    "sidebar_section": "Create Household",
+    "fields": [
+      {
+        "id": "household-name",
+        "type": "free_text_field",
+        "label": "Household name",
+        "required": true,
+        "errors": {
+          "field_required": "Required"
+        },
+        "eim": {
+          "field_key": "household-name",
+          "entity_key": "new_entity"
+        }
+      },
+      {
+        "id": "household_id_generator",
+        "eim": {
+          "entity_key": "new_entity",
+          "field_keys": {
+            "code": {
+              "field_key": "household_id",
+              "primitive_type": "EIM::String"
+            }
+          }
+        },
+        "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+        "type": "iframe_loader",
+        "errors": {
+          "field_required": "Household ID generation error"
+        },
+        "height": "0px",
+        "required": true,
+        "meta_data": {
+          "onUpdated": "if (value) { return value; } let result = (Date.now().toString(36)); return {code: result};",
+          "onRegistered": "if (value) { return value; } let result = (Date.now().toString(36)); return {code: result};"
+        },
+        "input_mapping": {}
+      }
+    ]
+  }
+]

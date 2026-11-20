@@ -1,0 +1,73 @@
+[
+    {
+        "id": "instructions_page",
+        "title": "Follow the steps below to add documents to this workflow",
+        "type": "page",
+        "fields": [
+            {
+                "id": "sub_title",
+                "type": "form_paragraph",
+                "value": "If there are no documents in this workflow yet or you want to add more documents, please follow these steps:",
+                "style": "font-size: 20px; color: #61666B"
+            },
+            {
+                "id": "inline_notification",
+                "type": "form_paragraph",
+                "value": "Note - These instructions will only be visible in the first form role.",
+                "style": "color: #2F343B; background: #DEF8F7; padding: 8px; border-radius: 4px; border-left: 3px solid #1E8280; margin-bottom: 12px; display: inline-block"
+            },
+            {
+                "id": "first_instruction",
+                "type": "form_paragraph",
+                "value": "1. Add Custom Documents",
+                "style": "font-weight: 600; color: #2F343B; font-size: 24px; display: block; margin-bottom: 12px"
+            },
+            {
+                "id": "first_sub_instruction",
+                "type": "form_paragraph",
+                "value": "Upload all documents that are required to be signed or reviewed in this workflow",
+                "style": "font-size: 20px; color: #61666B; display: inline-block; margin-bottom 24px"
+            },
+            {
+                "id": "instruction_1_image",
+                "type": "image_display",
+                "src": "https://mako-public.s3.ca-central-1.amazonaws.com/CFUAssets/Step_1.png"
+            },
+            {
+                "id": "second_instruction",
+                "type": "form_paragraph",
+                "value": "2. Approve to send to the next signatory",
+                "style": "font-weight: 600; color: #2F343B; font-size: 24px; display: block; margin: 48px 0 12px 0"
+            },
+            {
+                "id": "second_sub_instruction",
+                "type": "form_paragraph",
+                "value": "After you’ve added all the required documents, you can send the workflow to the next signatory",
+                "style": "font-size: 20px; color: #61666B; display: inline-block; margin-bottom 24px"
+            },
+            {
+                "id": "instruction_2_image",
+                "type": "image_display",
+                "src": "https://mako-public.s3.ca-central-1.amazonaws.com/CFUAssets/Step_2.png"
+            }
+        ],
+        "next": "pm_review_page"
+    },
+    {
+        "id": "pm_review_page",
+        "type": "page",
+        "title": "Review & Sign",
+        "fields": [
+            {
+                "id": "pm_signature",
+                "type": "reviewable_e_signature",
+                "required": false,
+                "errors": {
+                    "field_required": "All signature fields must be signed. Please press the 'Next Field' button to navigate to the next signature line."
+                }
+            }
+        ],
+        "navigation": false,
+        "fullsize": true
+    }
+]
