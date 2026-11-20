@@ -1,1 +1,17 @@
-{}
+{
+  "form-fragments": {
+    "version": "dd/devops_mapping_layers",
+    "src": "https://github.com/mako-fintech/form-fragments.git",
+    "mainBranch": "main"
+  },
+  "iframe-library": {
+    "version": "main",
+    "src": "https://github.com/mako-fintech/iframe-library.git",
+    "mainBranch": "main"
+  },
+  "devops-fragments": {
+    "version": "dd/SR-116_RC518_W9_fragments",
+    "src": "https://github.com/mako-fintech/devops-fragments.git",
+    "mainBranch": "main"
+  }
+}

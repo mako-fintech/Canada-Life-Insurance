@@ -41,12 +41,14 @@
         "entity_label": "Investor 1",
         "headers": [
           {
-            "id": "investor-name.first_name",
-            "label": "First name"
+            "id": "first_name",
+            "label": "First name",
+            "translation_mapping_key": "investor-name.first_name"
           },
           {
-            "id": "investor-name.last_name",
-            "label": "Last name"
+            "id": "last_name",
+            "label": "Last name",
+            "translation_mapping_key": "investor-name.last_name"
           },
           {
             "id": "investor-birthdate",
@@ -72,12 +74,14 @@
         "entity_label": "Investor 2",
         "headers": [
           {
-            "id": "investor-name.first_name",
-            "label": "First name"
+            "id": "first_name",
+            "label": "First name",
+            "translation_mapping_key": "investor-name.first_name"
           },
           {
-            "id": "investor-name.last_name",
-            "label": "Last name"
+            "id": "last_name",
+            "label": "Last name",
+            "translation_mapping_key": "investor-name.last_name"
           },
           {
             "id": "investor-birthdate",
@@ -127,27 +131,8 @@
       },
       {
         "id": "advisor_or_client_driven",
-        "type": "radio_group",
-        "title": "Who completes the application?",
-        "options": [
-          {
-            "value": "advisor_led",
-            "label": "Advisor-led: the advisor completes the application, then the client reviews and signs"
-          },
-          {
-            "value": "advisor_first",
-            "label": "Advisor-first: the advisor completes the application, then the client goes through every page and can change answers before signing"
-          },
-          {
-            "value": "client_led",
-            "label": "Client-led: the client completes the application"
-          }
-        ],
-        "pre_fill_required": true,
-        "required": true,
-        "errors": {
-          "field_required": "Required"
-        }
+        "type": "data_injector",
+        "value": "advisor_led"
       },
       {
         "id": "coverage",
