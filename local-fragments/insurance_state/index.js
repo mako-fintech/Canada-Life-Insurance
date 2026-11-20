@@ -82,7 +82,7 @@ export default ({ fragment_params }) => {
         {
           id: "investor_2",
           type: "fpa_field",
-          label: "Investor 2 (the second person to be insured, if any)",
+          label: "Investor 2 (Optional)",
           entity_type: "Investor",
           entity_label: "Investor 2",
           headers: [

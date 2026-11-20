@@ -205,7 +205,7 @@ organization:
             require_pin: false
             dynamic_language_support: false
             claimable: false
-            disable_prefill: false
+            disable_prefill: true
             ignore_validation: false
             min: 0
             send_if:
@@ -223,7 +223,7 @@ organization:
             require_pin: false
             dynamic_language_support: false
             claimable: false
-            disable_prefill: false
+            disable_prefill: true
             ignore_validation: false
             min: 1
             send_if: {}
@@ -237,7 +237,7 @@ organization:
             require_pin: false
             dynamic_language_support: false
             claimable: false
-            disable_prefill: false
+            disable_prefill: true
             ignore_validation: false
             min: 0
             send_if:
@@ -247,162 +247,144 @@ organization:
             display_name: Owner
             entry_point: owner_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 4 - Owner.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              owner-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"owner-email": {"$truthy": true}}, {"$or": [{"$and": [{"policy-owner_kind": "person"}, {"owner-type": "as_named"}]}, {"policy-owner_kind": "entity"}]}]}
             email_field_key: owner-email
           - role_name: Joint Owner
             signatory: joint_owner
             display_name: Joint Owner
             entry_point: joint_owner_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 5 - Joint Owner.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              joint_owner-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"joint_owner-email": {"$truthy": true}}, {"$and": [{"$and": [{"policy-owner_kind": "person"}, {"policy-joint_owner": "yes"}]}, {"joint_owner-type": "as_named"}]}]}
             email_field_key: joint_owner-email
           - role_name: Parent or Legal Guardian
             signatory: parent
             display_name: Parent or Legal Guardian
             entry_point: parent_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 6 - Parent or Legal Guardian.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              parent-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"parent-email": {"$truthy": true}}, {"$and": [{"policy-children_added": "yes"}, {"policy-parent_signing": "no"}]}, {"$or": [{"$and": [{"policy-plan_type": {"$ne": "my_par_gift"}}, {"application_form": "17-8921"}]}, {"$and": [{"application_form": "17-8908"}, {"$or": [{"coverage.life": "life"}, {"coverage.critical_illness": "critical_illness"}]}]}]}]}
             email_field_key: parent-email
           - role_name: Waiver Payor
             signatory: waiver_payor
             display_name: Waiver Payor
             entry_point: waiver_payor_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 7 - Waiver Payor.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              waiver_payor-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"waiver_payor-email": {"$truthy": true}}, {"policy-waiver_insured": "named_person"}, {"policy-plan_type": {"$ne": "my_par_gift"}}]}
             email_field_key: waiver_payor-email
           - role_name: Bank Account Holder
             signatory: bank_holder
             display_name: Bank Account Holder
             entry_point: bank_holder_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 8 - Bank Account Holder.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              bank_holder-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"bank_holder-email": {"$truthy": true}}, {"policy-bank_holder": "someone_else"}, {"policy-uses_bank_account": "yes"}]}
             email_field_key: bank_holder-email
           - role_name: Joint Bank Account Holder
             signatory: joint_bank_holder
             display_name: Joint Bank Account Holder
             entry_point: joint_bank_holder_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 9 - Joint Bank Account Holder.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              joint_bank_holder-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"joint_bank_holder-email": {"$truthy": true}}, {"policy-joint_bank_holder": "yes"}, {"policy-uses_bank_account": "yes"}]}
             email_field_key: joint_bank_holder-email
           - role_name: Irrevocable Beneficiary
             signatory: irrevocable_beneficiary
             display_name: Irrevocable Beneficiary
             entry_point: irrevocable_beneficiary_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 10 - Irrevocable Beneficiary.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              irrevocable_beneficiary-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"irrevocable_beneficiary-email": {"$truthy": true}}, {"$and": [{"policy-replacing": "yes"}, {"policy-replacement_irrevocable": "yes"}]}]}
             email_field_key: irrevocable_beneficiary-email
           - role_name: Collateral Assignee
             signatory: collateral_assignee
             display_name: Collateral Assignee
             entry_point: collateral_assignee_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 11 - Collateral Assignee.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              collateral_assignee-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"collateral_assignee-email": {"$truthy": true}}, {"$and": [{"policy-replacing": "yes"}, {"policy-replacement_assigned": "yes"}]}]}
             email_field_key: collateral_assignee-email
           - role_name: Witness
             signatory: witness
             display_name: Witness
             entry_point: witness_signature_page
             form_schema: form_bundles/New Client Onboarding/Form Role 12 - Witness.json
-            default_email: ''
-            email_editable: true
+            default_email: skip@example.com
+            email_editable: false
             require_pin: false
             dynamic_language_support: false
             claimable: false
             disable_prefill: true
             ignore_validation: false
-            min: 0
+            min: 1
             send_if: {}
-            dynamic_send_if:
-              witness-email:
-                $truthy: true
+            dynamic_send_if: {"$and": [{"witness-email": {"$truthy": true}}, {"policy-advisor_is_witness": "no"}]}
             email_field_key: witness-email
           - role_name: Advisor
             signatory: advisor
@@ -414,7 +396,7 @@ organization:
             require_pin: false
             dynamic_language_support: false
             claimable: false
-            disable_prefill: false
+            disable_prefill: true
             ignore_validation: false
             min: 1
             send_if: {}

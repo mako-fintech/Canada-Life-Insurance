@@ -12,14 +12,24 @@
  * @param {Boolean} is_client - the client's role: answers start from the advisor's draft
  * @param {Boolean} is_joint_insured - true for Investor 2 (the second insured): leaves out what only the first insured's pages ask
  * @param {String} party - investor (default), owner, joint_owner, payor, trustee or child_policy_owner: which party's questions compile
- * @param {String} key - which list or block this inclusion is for, where the fragment has several
  */
 import { applyDisplayIf } from "fragment-utils/applyDisplayIf/index.js";
 import { hasEim } from "fragment-utils/hasEim/index.js";
 import { removeShouldCompile } from "fragment-utils/removeShouldCompile/index.js";
 
-export default ({ fragment_params, display_if }) => {
-  const { prefix, required, has_eim, draft = false, is_client = false, is_joint_insured = false, party = "investor", key = "" } = fragment_params;
+export default function personIdentity({ fragment_params, display_if }) {
+  const { prefix, required, has_eim, draft = false, is_client = false, is_joint_insured = false, party = "investor" } = fragment_params;
+
+  // The draft copy starts from the picked record; a client role starts from the advisor's draft
+  const recordOrDraftBinding = (field) => {
+    if (draft) {
+      return [{ copy_value: `context.${prefix.replace("draft-", "")}-record_${field}` }];
+    }
+    if (is_client) {
+      return [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-${field}` }];
+    }
+    return undefined;
+  };
 
   let fields = [
     {
@@ -47,7 +57,7 @@ export default ({ fragment_params, display_if }) => {
       },
       should_compile: (party === "investor") && (!is_joint_insured),
       eim: hasEim("name", fragment_params),
-      binding: draft ? [{ copy_value: `context.${prefix.replace("draft-", "")}-record_name` }] : is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-name` }] : undefined,
+      binding: recordOrDraftBinding("name"),
       editable: draft || is_client ? true : undefined
     },
     {
@@ -74,7 +84,7 @@ export default ({ fragment_params, display_if }) => {
       },
       should_compile: (party === "investor") && (!is_joint_insured),
       eim: hasEim("birthdate", fragment_params),
-      binding: draft ? [{ copy_value: `context.${prefix.replace("draft-", "")}-record_birthdate` }] : is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-birthdate` }] : undefined,
+      binding: recordOrDraftBinding("birthdate"),
       editable: draft || is_client ? true : undefined
     },
     {
@@ -107,7 +117,7 @@ export default ({ fragment_params, display_if }) => {
         }
       ],
       required: required,
-      title: "Sex",
+      title: "Gender",
       type: "radio_group",
       should_compile: (party === "investor") && (is_joint_insured),
       eim: has_eim ? {
@@ -120,7 +130,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
@@ -1147,7 +1157,7 @@ export default ({ fragment_params, display_if }) => {
         field_key: "investor-name",
         pipeline_association_label: "Investor 2"
       } : undefined,
-      binding: draft ? [{ copy_value: `context.${prefix.replace("draft-", "")}-record_name` }] : is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-name` }] : undefined,
+      binding: recordOrDraftBinding("name"),
       editable: draft || is_client ? true : undefined
     },
     {
@@ -1180,7 +1190,7 @@ export default ({ fragment_params, display_if }) => {
         field_key: "investor-birthdate",
         pipeline_association_label: "Investor 2"
       } : undefined,
-      binding: draft ? [{ copy_value: `context.${prefix.replace("draft-", "")}-record_birthdate` }] : is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-birthdate` }] : undefined,
+      binding: recordOrDraftBinding("birthdate"),
       editable: draft || is_client ? true : undefined
     },
     {
@@ -1271,7 +1281,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
@@ -1468,7 +1478,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
@@ -1644,7 +1654,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
@@ -2164,7 +2174,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
@@ -2532,4 +2542,4 @@ export default ({ fragment_params, display_if }) => {
 
   removeShouldCompile(fields);
   return applyDisplayIf(fields, display_if);
-};
+}

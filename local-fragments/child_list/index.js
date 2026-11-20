@@ -342,7 +342,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
@@ -1451,7 +1451,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
@@ -2633,7 +2633,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
@@ -3787,7 +3787,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-sex`,
       type: "radio_group",
-      title: "Sex",
+      title: "Gender",
       options: [
         {
           value: "male",
