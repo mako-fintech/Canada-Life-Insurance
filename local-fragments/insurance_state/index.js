@@ -80,34 +80,6 @@ export default ({ fragment_params }) => {
           }
         },
         {
-          id: "investor_2",
-          type: "fpa_field",
-          label: "Investor 2 (Optional)",
-          entity_type: "Investor",
-          entity_label: "Investor 2",
-          headers: [
-            {
-              id: "first_name",
-              label: "First name",
-              translation_mapping_key: "investor-name.first_name"
-            },
-            {
-              id: "last_name",
-              label: "Last name",
-              translation_mapping_key: "investor-name.last_name"
-            },
-            {
-              id: "investor-birthdate",
-              label: "Date of birth"
-            },
-            {
-              id: "investor_id",
-              label: "Investor ID"
-            }
-          ],
-          eager_loading: true
-        },
-        {
           id: "household",
           type: "fpa_field",
           label: "Household (optional)",
@@ -193,6 +165,42 @@ export default ({ fragment_params }) => {
           required: true,
           display_if: {
             "coverage.life": "life"
+          },
+          errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "investor_2",
+          type: "fpa_field",
+          label: "Investor 2",
+          entity_type: "Investor",
+          entity_label: "Investor 2",
+          headers: [
+            {
+              id: "first_name",
+              label: "First name",
+              translation_mapping_key: "investor-name.first_name"
+            },
+            {
+              id: "last_name",
+              label: "Last name",
+              translation_mapping_key: "investor-name.last_name"
+            },
+            {
+              id: "investor-birthdate",
+              label: "Date of birth"
+            },
+            {
+              id: "investor_id",
+              label: "Investor ID"
+            }
+          ],
+          eager_loading: true,
+          required: true,
+          pre_fill_required: true,
+          display_if: {
+            second_insured: "yes"
           },
           errors: {
             field_required: "Required"

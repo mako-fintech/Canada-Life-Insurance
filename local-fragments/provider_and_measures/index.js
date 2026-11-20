@@ -254,7 +254,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "yes",
-          label: "Yes, skip to section 9"
+          label: "Yes"
         },
         {
           value: "no",

@@ -33,7 +33,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "no",
-          label: "No, skip to 9.8"
+          label: "No"
         }
       ],
       required: required,

@@ -108,7 +108,7 @@ export default ({ fragment_params }) => {
           }
         }
       ],
-      next: "advisor_signature_page",
+      next: "advisor_signing_location_page",
       should_compile: role_key === "advisor"
     },
     {
@@ -155,7 +155,7 @@ export default ({ fragment_params }) => {
           next: "investor_2_identity_page"
         },
         {
-          next: "investor_2_signature_page"
+          next: "investor_2_signing_location_page"
         }
       ],
       should_compile: role_key === "investor_2"
@@ -176,7 +176,7 @@ export default ({ fragment_params }) => {
           next: "general_information_page"
         },
         {
-          next: "investor_1_signature_page"
+          next: "investor_1_signing_location_page"
         }
       ],
       should_compile: role_key === "investor_1"
@@ -3380,7 +3380,7 @@ export default ({ fragment_params }) => {
           }
         }
       ],
-      next: "investor_1_signature_page",
+      next: "investor_1_signing_location_page",
       should_compile: role_key === "investor_1"
     },
     {

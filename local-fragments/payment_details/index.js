@@ -116,7 +116,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "no",
-          label: "No, pay on contract delivery (TIA not available), skip to 12.4 or, for My Par Gift, skip to 12.6"
+          label: "No, pay on contract delivery (TIA not available)"
         }
       ],
       required: required,

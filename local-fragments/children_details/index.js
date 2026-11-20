@@ -262,7 +262,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "no",
-          label: "No, skip to 6.8"
+          label: "No"
         }
       ],
       required: required,
@@ -4793,7 +4793,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_7_1`,
       type: "radio_group",
-      title: "Does the child have any siblings? Yes, provide details below No, skip to 15.8 Do the siblings have any critical illness or life insurance in force or pending?",
+      title: "15.7 Does the child have any siblings?",
       options: [
         {
           value: "yes",
@@ -4801,7 +4801,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "no",
-          label: "No, skip to 15.8"
+          label: "No"
         }
       ],
       required: required,

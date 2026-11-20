@@ -51,7 +51,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "same_as_insured",
-          label: "Same as the first insured person, skip to 3.2"
+          label: "Same as the first insured person"
         },
         {
           value: "as_named",
@@ -165,7 +165,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "same_as_joint_insured",
-          label: "Same as the joint insured person, skip to 3.3",
+          label: "Same as the joint insured person",
           display_if: {
             $and: [
               {

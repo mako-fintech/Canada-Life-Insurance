@@ -245,7 +245,7 @@ organization:
           - role_name: Owner
             signatory: owner
             display_name: Owner
-            entry_point: owner_signature_page
+            entry_point: owner_signing_location_page
             form_schema: form_bundles/New Client Onboarding/Form Role 4 - Owner.json
             default_email: skip@example.com
             email_editable: false
@@ -309,7 +309,7 @@ organization:
           - role_name: Bank Account Holder
             signatory: bank_holder
             display_name: Bank Account Holder
-            entry_point: bank_holder_signature_page
+            entry_point: bank_holder_signing_location_page
             form_schema: form_bundles/New Client Onboarding/Form Role 8 - Bank Account Holder.json
             default_email: skip@example.com
             email_editable: false
@@ -373,7 +373,7 @@ organization:
           - role_name: Witness
             signatory: witness
             display_name: Witness
-            entry_point: witness_signature_page
+            entry_point: witness_details_page
             form_schema: form_bundles/New Client Onboarding/Form Role 12 - Witness.json
             default_email: skip@example.com
             email_editable: false

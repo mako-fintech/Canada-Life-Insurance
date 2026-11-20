@@ -2105,7 +2105,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "same_as_child_1",
-          label: "Same as child 1, skip to 6.2"
+          label: "Same as child 1"
         },
         {
           value: "as_named",
@@ -3272,7 +3272,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "same_as_child_1",
-          label: "Same as child 1, skip to 6.2"
+          label: "Same as child 1"
         },
         {
           value: "as_named",
@@ -5754,7 +5754,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "same_as_child_1",
-          label: "Same as child 1, skip to 6.2"
+          label: "Same as child 1"
         },
         {
           value: "as_named",

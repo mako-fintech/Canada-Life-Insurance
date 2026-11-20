@@ -91,7 +91,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "option_2",
-          label: "Option 2: You’re providing other instructions on a separate sheet, skip to 4.3."
+          label: "Option 2: You’re providing other instructions on a separate sheet."
         }
       ],
       eim: hasEim("contingent_option", fragment_params),

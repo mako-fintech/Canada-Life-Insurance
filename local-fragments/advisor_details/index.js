@@ -70,7 +70,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "yes",
-          label: "Yes, skip to section 9"
+          label: "Yes"
         },
         {
           value: "no",
@@ -384,9 +384,34 @@ export default ({ fragment_params, display_if }) => {
       editable: is_client ? true : undefined
     },
     {
+      id: "advisor-other_advisors_added",
+      type: "radio_group",
+      title: "Are any other advisors sharing the commission?",
+      options: [
+        {
+          value: "yes",
+          label: "Yes"
+        },
+        {
+          value: "no",
+          label: "No"
+        }
+      ],
+      required: required,
+      errors: {
+        field_required: "Required"
+      },
+      should_compile: key === "information",
+      binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-advisor-other_advisors_added` }] : undefined,
+      editable: is_client ? true : undefined
+    },
+    {
       id: "advisor-other_advisors",
       type: "multi_sub_form",
       title: "Other advisors sharing the commission",
+      display_if: {
+        "advisor-other_advisors_added": "yes"
+      },
       max: 2,
       button_text: "Add an advisor",
       remove_text: "Remove",
@@ -453,11 +478,12 @@ export default ({ fragment_params, display_if }) => {
       height: "0px",
       input_mapping: {
         servicing: "advisor-servicing_commission_pct",
+        others_added: "advisor-other_advisors_added",
         others: "advisor-other_advisors"
       },
       meta_data: {
-        onRegistered: "inputData = inputData || {}; function n(v) { return v === undefined || v === null || String(v).trim() === '' ? 0 : parseFloat(String(v)); } var rows = Array.isArray(inputData.others) ? inputData.others : []; var total = n(inputData.servicing); rows.forEach(function (r) { total += n(r && r.commission_pct); }); return Math.abs(total - 100) < 0.001;",
-        onUpdated: "inputData = inputData || {}; function n(v) { return v === undefined || v === null || String(v).trim() === '' ? 0 : parseFloat(String(v)); } var rows = Array.isArray(inputData.others) ? inputData.others : []; var total = n(inputData.servicing); rows.forEach(function (r) { total += n(r && r.commission_pct); }); return Math.abs(total - 100) < 0.001;"
+        onRegistered: "inputData = inputData || {}; function n(v) { return v === undefined || v === null || String(v).trim() === '' ? 0 : parseFloat(String(v)); } var rows = inputData.others_added === 'yes' && Array.isArray(inputData.others) ? inputData.others : []; var total = n(inputData.servicing); rows.forEach(function (r) { total += n(r && r.commission_pct); }); return Math.abs(total - 100) < 0.001;",
+        onUpdated: "inputData = inputData || {}; function n(v) { return v === undefined || v === null || String(v).trim() === '' ? 0 : parseFloat(String(v)); } var rows = inputData.others_added === 'yes' && Array.isArray(inputData.others) ? inputData.others : []; var total = n(inputData.servicing); rows.forEach(function (r) { total += n(r && r.commission_pct); }); return Math.abs(total - 100) < 0.001;"
       },
       required: required,
       errors: {
@@ -466,9 +492,34 @@ export default ({ fragment_params, display_if }) => {
       should_compile: key === "information"
     },
     {
+      id: "advisor-email_recipients_added",
+      type: "radio_group",
+      title: "16.8 Are any additional individuals authorized by the advisor to receive emails relating to this application, not already identified in your New Business advisor preferences?",
+      options: [
+        {
+          value: "yes",
+          label: "Yes"
+        },
+        {
+          value: "no",
+          label: "No"
+        }
+      ],
+      required: required,
+      errors: {
+        field_required: "Required"
+      },
+      should_compile: key === "information",
+      binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-advisor-email_recipients_added` }] : undefined,
+      editable: is_client ? true : undefined
+    },
+    {
       id: "advisor-email_recipients",
       type: "multi_sub_form",
-      title: "16.8 Additional individuals authorized by the advisor to receive emails relating to this application, not already identified in your New Business advisor preferences",
+      title: "Individuals authorized to receive emails",
+      display_if: {
+        "advisor-email_recipients_added": "yes"
+      },
       max: 3,
       button_text: "Add a person",
       remove_text: "Remove",

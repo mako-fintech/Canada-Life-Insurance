@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-in_canada_since_birth`,
       type: "radio_group",
-      title: "How long have you lived in Canada? Have you lived in Canada since you were born?",
+      title: "Have you lived in Canada since you were born?",
       options: [
         {
           value: "yes",
@@ -44,6 +44,15 @@ export default ({ fragment_params, display_if }) => {
       eim: hasEim("in_canada_since_birth", fragment_params),
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-in_canada_since_birth` }] : undefined,
       editable: is_client ? true : undefined
+    },
+    {
+      id: `${prefix}-time_in_canada_heading`,
+      type: "form_paragraph",
+      value: "How long have you lived in Canada?",
+      display_if: {
+        [`${prefix}-in_canada_since_birth`]: "no"
+      },
+      should_compile: !is_joint_insured
     },
     {
       id: `${prefix}-years_in_canada`,
@@ -798,7 +807,7 @@ export default ({ fragment_params, display_if }) => {
         }
       ],
       required: required,
-      title: "How long have you lived in Canada? Have you lived in Canada since you were born?",
+      title: "Have you lived in Canada since you were born?",
       type: "radio_group",
       should_compile: is_joint_insured,
       eim: has_eim ? {
@@ -807,6 +816,15 @@ export default ({ fragment_params, display_if }) => {
       } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-in_canada_since_birth` }] : undefined,
       editable: is_client ? true : undefined
+    },
+    {
+      id: `${prefix}-time_in_canada_heading`,
+      type: "form_paragraph",
+      value: "How long have you lived in Canada?",
+      display_if: {
+        [`${prefix}-in_canada_since_birth`]: "no"
+      },
+      should_compile: is_joint_insured
     },
     {
       display_if: {

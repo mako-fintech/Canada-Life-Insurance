@@ -29,7 +29,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "first_owner",
-          label: "The first owner, skip to section 3",
+          label: "The first owner",
           display_if: {
             $or: [
               {
@@ -73,7 +73,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "joint_owner",
-          label: "The joint owner, skip to section 3",
+          label: "The joint owner",
           display_if: {
             $or: [
               {

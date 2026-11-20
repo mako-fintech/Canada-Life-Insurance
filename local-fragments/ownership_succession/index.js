@@ -33,7 +33,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "contingent_owner",
-          label: "You’d like a contingent owner to own the policy, skip to 3.4"
+          label: "You’d like a contingent owner to own the policy"
         }
       ],
       required: required,

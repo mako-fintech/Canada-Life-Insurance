@@ -13,18 +13,13 @@ export default ({ fragment_params }) => {
 
   let pages = [
     {
-      id: "witness_signature_page",
+      id: "witness_details_page",
       type: "page",
       title: "Canada Life",
       subtitle: "Application for life insurance (17-8921)",
       sidebar_section: "Witness Review",
-      fullsize: true,
+      sidebar_title: "Witness details",
       fields: [
-        {
-          id: "review",
-          type: "data_injector",
-          value: "Witness"
-        },
         {
           id: "witness-intro",
           type: "form_paragraph",
@@ -50,6 +45,24 @@ export default ({ fragment_params }) => {
           type: "free_text_field",
           label: "Middle initial",
           max_length: 1
+        }
+      ],
+      next: "witness_signature_page",
+      should_compile: role_key === "witness"
+    },
+    {
+      id: "witness_signature_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Application for life insurance (17-8921)",
+      sidebar_section: "Witness Review",
+      sidebar_title: "Review and sign",
+      fullsize: true,
+      fields: [
+        {
+          id: "review",
+          type: "data_injector",
+          value: "Witness"
         },
         {
           id: "witness-sig",
@@ -211,18 +224,13 @@ export default ({ fragment_params }) => {
       should_compile: role_key === "joint_bank_account_holder"
     },
     {
-      id: "bank_holder_signature_page",
+      id: "bank_holder_signing_location_page",
       type: "page",
       title: "Canada Life",
       subtitle: "Application for life insurance (17-8921)",
       sidebar_section: "Bank Account Holder Review",
-      fullsize: true,
+      sidebar_title: "Where you’re signing",
       fields: [
-        {
-          id: "review",
-          type: "data_injector",
-          value: "External Signer"
-        },
         {
           id: "bank_holder-signing_heading",
           type: "form_paragraph",
@@ -299,6 +307,24 @@ export default ({ fragment_params }) => {
           errors: {
             field_required: "Required"
           }
+        }
+      ],
+      next: "bank_holder_signature_page",
+      should_compile: role_key === "bank_account_holder"
+    },
+    {
+      id: "bank_holder_signature_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Application for life insurance (17-8921)",
+      sidebar_section: "Bank Account Holder Review",
+      sidebar_title: "Review and sign",
+      fullsize: true,
+      fields: [
+        {
+          id: "review",
+          type: "data_injector",
+          value: "External Signer"
         },
         {
           id: "bank_holder-sig",
@@ -460,18 +486,13 @@ export default ({ fragment_params }) => {
       should_compile: role_key === "joint_owner"
     },
     {
-      id: "owner_signature_page",
+      id: "owner_signing_location_page",
       type: "page",
       title: "Canada Life",
       subtitle: "Application for life insurance (17-8921)",
       sidebar_section: "Owner Review",
-      fullsize: true,
+      sidebar_title: "Where you’re signing",
       fields: [
-        {
-          id: "review",
-          type: "data_injector",
-          value: "Owner"
-        },
         {
           id: "owner-signing_heading",
           type: "form_paragraph",
@@ -548,6 +569,24 @@ export default ({ fragment_params }) => {
           errors: {
             field_required: "Required"
           }
+        }
+      ],
+      next: "owner_signature_page",
+      should_compile: role_key === "owner"
+    },
+    {
+      id: "owner_signature_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Application for life insurance (17-8921)",
+      sidebar_section: "Owner Review",
+      sidebar_title: "Review and sign",
+      fullsize: true,
+      fields: [
+        {
+          id: "review",
+          type: "data_injector",
+          value: "Owner"
         },
         {
           id: "owner-sig",
@@ -580,22 +619,17 @@ export default ({ fragment_params }) => {
       should_compile: role_key === "owner"
     },
     {
-      id: "advisor_signature_page",
+      id: "advisor_signing_location_page",
       type: "page",
       title: "Canada Life",
       subtitle: "Application for life insurance (17-8921)",
       sidebar_section: "Advisor Review",
-      fullsize: true,
+      sidebar_title: "Where you’re signing",
       fields: [
         {
-          id: "review",
-          type: "data_injector",
-          value: "Internal"
-        },
-        {
-          id: "advisor-signing_heading",
+          id: "advisor-signing_location_heading",
           type: "form_paragraph",
-          value: "By signing, you confirm that you’ve asked all the questions in this application and fully recorded the answers, that you know nothing else that would change Canada Life’s decision other than what you’ve told us in this report, and that you’ve given the owner a copy of the booklet What you need to know about your life insurance application (form 17-8942) and gone through the Life insurance terms and conditions."
+          value: "Where are you signing?"
         },
         {
           id: "advisor-signed_at_city",
@@ -669,6 +703,29 @@ export default ({ fragment_params }) => {
           errors: {
             field_required: "Required"
           }
+        }
+      ],
+      next: "advisor_signature_page",
+      should_compile: role_key === "advisor"
+    },
+    {
+      id: "advisor_signature_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Application for life insurance (17-8921)",
+      sidebar_section: "Advisor Review",
+      sidebar_title: "Review and sign",
+      fullsize: true,
+      fields: [
+        {
+          id: "review",
+          type: "data_injector",
+          value: "Internal"
+        },
+        {
+          id: "advisor-signing_heading",
+          type: "form_paragraph",
+          value: "By signing, you confirm that you’ve asked all the questions in this application and fully recorded the answers, that you know nothing else that would change Canada Life’s decision other than what you’ve told us in this report, and that you’ve given the owner a copy of the booklet What you need to know about your life insurance application (form 17-8942) and gone through the Life insurance terms and conditions."
         },
         {
           id: "advisor-sig",
@@ -762,23 +819,18 @@ export default ({ fragment_params }) => {
           }
         }
       ],
-      next: "investor_2_signature_page",
+      next: "investor_2_signing_location_page",
       sidebar_title: "Consent",
       should_compile: role_key === "investor_2"
     },
     {
-      id: "investor_2_signature_page",
+      id: "investor_2_signing_location_page",
       type: "page",
       title: "Canada Life",
       subtitle: "Application for life insurance (17-8921)",
       sidebar_section: "Investor 2 Review",
-      fullsize: true,
+      sidebar_title: "Where you’re signing",
       fields: [
-        {
-          id: "review",
-          type: "data_injector",
-          value: "Investor 2"
-        },
         {
           id: "investor_2-signing_heading",
           type: "form_paragraph",
@@ -855,6 +907,24 @@ export default ({ fragment_params }) => {
           errors: {
             field_required: "Required"
           }
+        }
+      ],
+      next: "investor_2_signature_page",
+      should_compile: role_key === "investor_2"
+    },
+    {
+      id: "investor_2_signature_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Application for life insurance (17-8921)",
+      sidebar_section: "Investor 2 Review",
+      sidebar_title: "Review and sign",
+      fullsize: true,
+      fields: [
+        {
+          id: "review",
+          type: "data_injector",
+          value: "Investor 2"
         },
         {
           id: "investor_2-sig",
@@ -887,18 +957,13 @@ export default ({ fragment_params }) => {
       should_compile: role_key === "investor_2"
     },
     {
-      id: "investor_1_signature_page",
+      id: "investor_1_signing_location_page",
       type: "page",
       title: "Canada Life",
       subtitle: "Application for life insurance (17-8921)",
       sidebar_section: "Investor 1 Review",
-      fullsize: true,
+      sidebar_title: "Where you’re signing",
       fields: [
-        {
-          id: "review",
-          type: "data_injector",
-          value: "Investor 1"
-        },
         {
           id: "investor_1-signing_heading",
           type: "form_paragraph",
@@ -975,6 +1040,24 @@ export default ({ fragment_params }) => {
           errors: {
             field_required: "Required"
           }
+        }
+      ],
+      next: "investor_1_signature_page",
+      should_compile: role_key === "investor_1"
+    },
+    {
+      id: "investor_1_signature_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Application for life insurance (17-8921)",
+      sidebar_section: "Investor 1 Review",
+      sidebar_title: "Review and sign",
+      fullsize: true,
+      fields: [
+        {
+          id: "review",
+          type: "data_injector",
+          value: "Investor 1"
         },
         {
           id: "investor_1-sig",
