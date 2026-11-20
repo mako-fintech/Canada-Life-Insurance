@@ -1,4 +1,7 @@
 {
   "type": "module",
-  "mako_type": "project"
+  "mako_type": "project",
+  "dependencies": {
+    "fragment-utils": "github:mako-fintech/fragment-utils"
+  }
 }

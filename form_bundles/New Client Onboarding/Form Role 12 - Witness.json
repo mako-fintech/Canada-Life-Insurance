@@ -1,70 +1,10 @@
 [
   {
-    "id": "witness_signature_page",
-    "type": "page",
-    "title": "Canada Life",
-    "subtitle": "Application for life insurance (17-8921)",
-    "sidebar_section": "Witness Review",
-    "fullsize": true,
-    "fields": [
-      {
-        "id": "review",
-        "type": "data_injector",
-        "value": "Witness"
-      },
-      {
-        "id": "witness-intro",
-        "type": "form_paragraph",
-        "value": "You’re signing as the witness to the signatures on this application."
-      },
-      {
-        "id": "witness-name",
-        "type": "name_field",
-        "title": "Name of witness",
-        "label": {
-          "first_name": "First name",
-          "last_name": "Last name"
-        },
-        "required": true,
-        "errors": {
-          "first_name_required": "Required",
-          "last_name_required": "Required",
-          "field_required": "Required"
-        }
-      },
-      {
-        "id": "witness-middle_initial",
-        "type": "free_text_field",
-        "label": "Middle initial",
-        "max_length": 1
-      },
-      {
-        "id": "witness-sig",
-        "type": "reviewable_e_signature",
-        "apply_all": false,
-        "display_if": {
-          "review": "Witness"
-        },
-        "date_format": {
-          "day": "D",
-          "month": "M",
-          "year": "YYYY",
-          "year_2_digits": "YY",
-          "month_word": "MMMM",
-          "day_mmm_year": "DD/MMM/YYYY",
-          "day_month_year": "DD/MM/YYYY",
-          "month_day_year": "MM/DD/YYYY",
-          "year_month_day": "YYYY/MM/DD",
-          "year_month_day_time": "YYYY/MM/DD h:mm",
-          "date_formatter": "YYYY-MM-DD",
-          "month-day-year": "MM-DD-YYYY",
-          "month_word_day_year": "MMMM/D/YYYY"
-        },
-        "required": true,
-        "errors": {
-          "field_required": "Required"
-        }
-      }
-    ]
+    "id": "witness_fragment",
+    "type": "fragment_inclusion",
+    "fragment_name": "local-fragments/review_and_sign",
+    "fragment_params": {
+      "role_key": "witness"
+    }
   }
 ]

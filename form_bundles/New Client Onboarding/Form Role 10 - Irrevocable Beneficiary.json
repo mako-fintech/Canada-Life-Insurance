@@ -1,44 +1,10 @@
 [
   {
-    "id": "irrevocable_beneficiary_signature_page",
-    "type": "page",
-    "title": "Canada Life",
-    "subtitle": "Application for life insurance (17-8921)",
-    "sidebar_section": "Irrevocable Beneficiary Review",
-    "fullsize": true,
-    "fields": [
-      {
-        "id": "review",
-        "type": "data_injector",
-        "value": "External Signer"
-      },
-      {
-        "id": "irrevocable_beneficiary-sig",
-        "type": "reviewable_e_signature",
-        "apply_all": false,
-        "display_if": {
-          "review": "External Signer"
-        },
-        "date_format": {
-          "day": "D",
-          "month": "M",
-          "year": "YYYY",
-          "year_2_digits": "YY",
-          "month_word": "MMMM",
-          "day_mmm_year": "DD/MMM/YYYY",
-          "day_month_year": "DD/MM/YYYY",
-          "month_day_year": "MM/DD/YYYY",
-          "year_month_day": "YYYY/MM/DD",
-          "year_month_day_time": "YYYY/MM/DD h:mm",
-          "date_formatter": "YYYY-MM-DD",
-          "month-day-year": "MM-DD-YYYY",
-          "month_word_day_year": "MMMM/D/YYYY"
-        },
-        "required": true,
-        "errors": {
-          "field_required": "Required"
-        }
-      }
-    ]
+    "id": "irrevocable_beneficiary_fragment",
+    "type": "fragment_inclusion",
+    "fragment_name": "local-fragments/review_and_sign",
+    "fragment_params": {
+      "role_key": "irrevocable_beneficiary"
+    }
   }
 ]

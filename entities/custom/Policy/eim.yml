@@ -6,6 +6,158 @@
   first_name_field: false
   last_name_field: false
   entity_name_field: false
+- field_key: policy-a8908_add_primary_birthdate
+  field_label: Policy A8908 add primary birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::DateArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_designation
+  field_label: Policy A8908 add primary designation
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_email
+  field_label: Policy A8908 add primary email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_entity_name
+  field_label: Policy A8908 add primary entity name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_middle_name
+  field_label: Policy A8908 add primary middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_name.first_name
+  field_label: Policy A8908 add primary name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_name.last_name
+  field_label: Policy A8908 add primary name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_percentage
+  field_label: Policy A8908 add primary percentage
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_relationship
+  field_label: Policy A8908 add primary relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_primary_type
+  field_label: Policy A8908 add primary type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_birthdate
+  field_label: Policy A8908 add secondary birthdate
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::DateArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_email
+  field_label: Policy A8908 add secondary email
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_entity_name
+  field_label: Policy A8908 add secondary entity name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_middle_name
+  field_label: Policy A8908 add secondary middle name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_name.first_name
+  field_label: Policy A8908 add secondary name first name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_name.last_name
+  field_label: Policy A8908 add secondary name last name
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_percentage
+  field_label: Policy A8908 add secondary percentage
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_relationship
+  field_label: Policy A8908 add secondary relationship
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-a8908_add_secondary_type
+  field_label: Policy A8908 add secondary type
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::StringArray
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
 - field_key: policy-bank_account_number
   field_label: Policy Bank account number
   entity_type: CustomEntityInstance
