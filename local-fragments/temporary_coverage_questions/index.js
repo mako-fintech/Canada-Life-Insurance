@@ -25,12 +25,12 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-temporary_heading`,
       type: "form_paragraph",
-      value: "11. Temporary life insurance questions. To be eligible for temporary insurance, the people being insured must answer no to all the questions in section 11 and we must receive a payment with this application."
+      value: "Temporary life insurance questions. To be eligible for temporary insurance, the people being insured must answer no to all the questions in this section and we must receive a payment with this application."
     },
     {
       id: `${draft ? "draft-" : ""}investor_1-temporary_questions`,
       type: "form_paragraph",
-      value: "11.1 Are you age 71 or older, or are any children to be insured under 15 days old? 11.2 Is the application on your life for more than $5 million? 11.3 Within the past 12 months, has an application for insurance on your life been declined or postponed? 11.4 Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)? 11.5 Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?"
+      value: "• Are you age 71 or older, or are any children to be insured under 15 days old? • Is the application on your life for more than $5 million? • Within the past 12 months, has an application for insurance on your life been declined or postponed? • Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)? • Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?"
     },
     {
       id: `${draft ? "draft-" : ""}investor_1-temporary_insurance_answer`,
@@ -226,7 +226,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_di_conditional_heading`,
       type: "form_paragraph",
-      value: "13. Conditions to qualify for conditional disability insurance",
+      value: "Conditions to qualify for conditional disability insurance",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -241,7 +242,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_1`,
       type: "radio_group",
-      title: "13.1 Within the past 60 days, have you been admitted or been advised to be admitted to a hospital or other healthcare facility for any reason, other than pregnancy?",
+      title: "Within the past 60 days, have you been admitted or been advised to be admitted to a hospital or other healthcare facility for any reason, other than pregnancy?",
       options: [
         {
           value: "yes",
@@ -427,7 +428,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_12_1`,
       type: "radio_group",
-      title: "12.1 Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
+      title: "Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
           value: "yes",
@@ -549,7 +550,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_12_2`,
       type: "radio_group",
-      title: "12.2 Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
+      title: "Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
       options: [
         {
           value: "yes",
@@ -671,7 +672,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_12_3`,
       type: "radio_group",
-      title: "12.3 Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
+      title: "Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
       options: [
         {
           value: "yes",
@@ -793,7 +794,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_12_3_details`,
       type: "free_text_field",
-      label: "If yes to any question in 12.1 through 12.3, provide name(s) of proposed insured(s) concerned",
+      label: "If yes to any question above, provide name(s) of proposed insured(s) concerned",
       required: required,
       display_if: {
         $and: [
@@ -913,7 +914,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_13_7`,
       type: "radio_group",
-      title: "13.7 Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
+      title: "Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
       options: [
         {
           value: "yes",
@@ -965,7 +966,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_13_8`,
       type: "radio_group",
-      title: "13.8 Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
+      title: "Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
           value: "yes",
@@ -1017,7 +1018,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_13_9`,
       type: "radio_group",
-      title: "13.9 Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
+      title: "Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
       options: [
         {
           value: "yes",
@@ -1069,7 +1070,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_13_10`,
       type: "radio_group",
-      title: "13.10 Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
+      title: "Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
           value: "yes",
@@ -1121,7 +1122,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_13_7`,
       type: "radio_group",
-      title: "13.7 Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
+      title: "Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
       options: [
         {
           value: "yes",
@@ -1172,7 +1173,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_13_8`,
       type: "radio_group",
-      title: "13.8 Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
+      title: "Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
           value: "yes",
@@ -1223,7 +1224,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_13_9`,
       type: "radio_group",
-      title: "13.9 Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
+      title: "Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
       options: [
         {
           value: "yes",
@@ -1274,7 +1275,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_13_10`,
       type: "radio_group",
-      title: "13.10 Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
+      title: "Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
           value: "yes",
@@ -1325,7 +1326,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_13_7`,
       type: "radio_group",
-      title: "13.7 Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
+      title: "Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
       options: [
         {
           value: "yes",
@@ -1375,7 +1376,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_13_8`,
       type: "radio_group",
-      title: "13.8 Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
+      title: "Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
           value: "yes",
@@ -1425,7 +1426,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_13_9`,
       type: "radio_group",
-      title: "13.9 Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
+      title: "Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
       options: [
         {
           value: "yes",
@@ -1475,7 +1476,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_13_10`,
       type: "radio_group",
-      title: "13.10 Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
+      title: "Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
           value: "yes",
@@ -1525,7 +1526,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_13_7`,
       type: "radio_group",
-      title: "13.7 Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
+      title: "Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
       options: [
         {
           value: "yes",
@@ -1574,7 +1575,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_13_8`,
       type: "radio_group",
-      title: "13.8 Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
+      title: "Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
           value: "yes",
@@ -1623,7 +1624,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_13_9`,
       type: "radio_group",
-      title: "13.9 Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
+      title: "Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
       options: [
         {
           value: "yes",
@@ -1672,7 +1673,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_13_10`,
       type: "radio_group",
-      title: "13.10 Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
+      title: "Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
           value: "yes",
@@ -1721,7 +1722,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_temp_heading`,
       type: "form_paragraph",
-      value: "12. Conditions to qualify for temporary life insurance",
+      value: "Conditions to qualify for temporary life insurance",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8908"
       }
@@ -1729,7 +1731,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-a8908_12_1`,
       type: "radio_group",
-      title: "12.1 Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
+      title: "Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
           value: "yes",
@@ -1753,7 +1755,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-a8908_12_2`,
       type: "radio_group",
-      title: "12.2 Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
+      title: "Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
       options: [
         {
           value: "yes",
@@ -1777,7 +1779,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-a8908_12_3`,
       type: "radio_group",
-      title: "12.3 Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
+      title: "Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
       options: [
         {
           value: "yes",
@@ -1801,7 +1803,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_2-a8908_12_1`,
       type: "radio_group",
-      title: "12.1 Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
+      title: "Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
           value: "yes",
@@ -1832,7 +1834,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_2-a8908_12_2`,
       type: "radio_group",
-      title: "12.2 Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
+      title: "Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
       options: [
         {
           value: "yes",
@@ -1863,7 +1865,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_2-a8908_12_3`,
       type: "radio_group",
-      title: "12.3 Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
+      title: "Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
       options: [
         {
           value: "yes",
@@ -1894,7 +1896,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_temp_insureds_concerned`,
       type: "free_text_field",
-      label: "If yes to any question in 12.1 through 12.3: name(s) of the proposed insured(s) concerned",
+      label: "If yes to any question above: name(s) of the proposed insured(s) concerned",
       required: required,
       display_if: {
         $and: [
@@ -1935,7 +1937,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_conditional_heading`,
       type: "form_paragraph",
-      value: "13. Conditions to qualify for conditional critical illness insurance (adult)",
+      value: "Conditions to qualify for conditional critical illness insurance (adult)",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -1950,7 +1953,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_3`,
       type: "radio_group",
-      title: "13.3 Within the past 60 days, have you been admitted or been advised to be admitted to a hospital or other healthcare facility for any reason, other than pregnancy?",
+      title: "Within the past 60 days, have you been admitted or been advised to be admitted to a hospital or other healthcare facility for any reason, other than pregnancy?",
       options: [
         {
           value: "yes",
@@ -1981,7 +1984,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_4`,
       type: "radio_group",
-      title: "13.4 Have you ever been treated for or had any indication of angina, abnormal ECG, transient ischemic attack (TIA), multiple sclerosis, Parkinson’s disease, Alzheimer’s disease, amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease) or motor neuron disease?",
+      title: "Have you ever been treated for or had any indication of angina, abnormal ECG, transient ischemic attack (TIA), multiple sclerosis, Parkinson’s disease, Alzheimer’s disease, amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease) or motor neuron disease?",
       options: [
         {
           value: "yes",
@@ -2012,7 +2015,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_5`,
       type: "radio_group",
-      title: "13.5 Have you ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: heart or circulatory disease, heart attack, chest pain, stroke, paralysis, blindness, diabetes, elevated blood pressure, chronic kidney disease, liver or lung disease, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
+      title: "Have you ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: heart or circulatory disease, heart attack, chest pain, stroke, paralysis, blindness, diabetes, elevated blood pressure, chronic kidney disease, liver or lung disease, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
           value: "yes",
@@ -2043,7 +2046,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_6`,
       type: "radio_group",
-      title: "13.6 Have you ever been a proposed insured under any application for life, disability, critical illness or long-term care insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
+      title: "Have you ever been a proposed insured under any application for life, disability, critical illness or long-term care insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
           value: "yes",

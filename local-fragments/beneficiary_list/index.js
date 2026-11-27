@@ -394,7 +394,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_add_heading`,
       type: "form_paragraph",
-      value: "8.3 Beneficiaries for the accidental death and dismemberment rider under disability income insurance",
+      value: "Beneficiaries for the accidental death and dismemberment rider under disability income insurance",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -867,7 +868,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-child_rider_beneficiaries`,
       type: "multi_sub_form",
-      title: "4.3 Your beneficiaries for a child’s term life insurance rider (not applicable for My Par Gift policies)",
+      title: "Your beneficiaries for a child’s term life insurance rider (not applicable for My Par Gift policies)",
       max: 2,
       button_text: "Add a beneficiary",
       remove_text: "Remove",
@@ -1521,7 +1522,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-joint_ul_heading`,
       type: "form_paragraph",
-      value: "4.4 Your beneficiaries for the total account value under a joint last-to-die universal life policy",
+      value: "Your beneficiaries for the total account value under a joint last-to-die universal life policy",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -1545,7 +1547,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "named",
-          label: "You name: as primary beneficiaries, the beneficiaries you designated in 4.1, and as contingent beneficiaries, the beneficiaries you designated (if any) in 4.2"
+          label: "You name: as primary beneficiaries, the primary beneficiaries you designated above, and as contingent beneficiaries, the contingent beneficiaries you designated (if any)"
         }
       ],
       required: required,

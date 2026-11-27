@@ -25,7 +25,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-health_8_7_intro`,
       type: "form_paragraph",
-      value: "8.7 Answer the following and for all yes answers, complete 8.11 Details of your health history. Have you ever been investigated or treated for, or had (or currently have) any known indication of disease or disorder of:",
+      value: "Answer the following and for all yes answers, complete Details of your health history below. Have you ever been investigated or treated for, or had (or currently have) any known indication of disease or disorder of:",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -504,7 +505,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-health_8_8_intro`,
       type: "form_paragraph",
-      value: "8.8 Answer the following and for all yes answers, complete 8.11 Details of your health history, unless you’ve already given us details elsewhere in this application.",
+      value: "Answer the following and for all yes answers, complete Details of your health history below, unless you’ve already given us details elsewhere in this application.",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -653,7 +655,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-health_8_9_intro`,
       type: "form_paragraph",
-      value: "8.9 Answer the following and for all yes answers, complete 8.11 Details of your health history, unless you’ve already given us details elsewhere in this application. In the past 5 years:",
+      value: "Answer the following and for all yes answers, complete Details of your health history below, unless you’ve already given us details elsewhere in this application. In the past 5 years:",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -835,7 +838,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-health_8_10_intro`,
       type: "form_paragraph",
-      value: "8.10 Answer the following if you’re age 70 or older. For all yes answers, complete 8.11 Details of your health history, unless you’ve already given us details elsewhere in this application.",
+      value: "Answer the following if you’re age 70 or older. For all yes answers, complete Details of your health history below, unless you’ve already given us details elsewhere in this application.",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -1071,7 +1075,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-health_details_intro`,
       type: "form_paragraph",
-      value: "8.11 Details of your health history. If you answered yes to any questions in 8.7 to 8.10, provide details below. Don’t include annual physicals. If you’ve already given us the information in 8.2 Your last visit to a healthcare provider, you don’t have to give it to us again.",
+      value: "Details of your health history. If you answered yes to any questions above, provide details below. Don’t include annual physicals. If you’ve already told us about this in your last visit to a healthcare provider, you don’t have to give it to us again.",
       display_if: {
         $and: [
           {
@@ -1202,7 +1206,7 @@ export default ({ fragment_params, display_if }) => {
           options: [
             {
               value: "same_as_8_1",
-              label: "Same as 8.1"
+              label: "Same as my regular healthcare provider"
             },
             {
               value: "as_below",
@@ -1917,7 +1921,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_58`,
       type: "radio_group",
-      title: "14.58 Have you ever received treatment or counselling or had any time off work for any disease or disorder listed in question 14.57 i)?",
+      title: "Have you ever received treatment or counselling or had any time off work for any disease or disorder listed above?",
       options: [
         {
           value: "yes",
@@ -1950,7 +1954,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_details_14_59`,
       type: "multi_sub_form",
-      title: "14.59 Details for yes answers in 14.57 and 14.58",
+      title: "Details for yes answers above",
       max: 4,
       button_text: "Add a row",
       remove_text: "Remove",
@@ -2243,7 +2247,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_63_b`,
       type: "radio_group",
-      title: "b) Had a consultation with a healthcare provider, chiropractor, psychologist or therapist not mentioned elsewhere in this application? If chiropractor, also complete Back pain questionnaire, questions 14.72 through 14.82.",
+      title: "b) Had a consultation with a healthcare provider, chiropractor, psychologist or therapist not mentioned elsewhere in this application? If chiropractor, also complete the Back pain questionnaire.",
       options: [
         {
           value: "yes",
@@ -2342,7 +2346,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_64`,
       type: "radio_group",
-      title: "14.64 Are you aware of any signs, symptoms or complaints for which you have not yet consulted a healthcare provider or received treatment?",
+      title: "Are you aware of any signs, symptoms or complaints for which you have not yet consulted a healthcare provider or received treatment?",
       options: [
         {
           value: "yes",
@@ -2375,7 +2379,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_65`,
       type: "radio_group",
-      title: "14.65 Have you consulted with more than one healthcare provider or clinic in the past 5 years?",
+      title: "Have you consulted with more than one healthcare provider or clinic in the past 5 years?",
       options: [
         {
           value: "yes",
@@ -2408,7 +2412,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_66`,
       type: "radio_group",
-      title: "14.66 Are you currently, or within the past 5 years, have you been absent from work for more than 15 consecutive days for health reasons or injury?",
+      title: "Are you currently, or within the past 5 years, have you been absent from work for more than 15 consecutive days for health reasons or injury?",
       options: [
         {
           value: "yes",
@@ -2569,7 +2573,7 @@ export default ({ fragment_params, display_if }) => {
       max: 6,
       remove_text: "Remove",
       required: required,
-      title: "14.67 Details for yes answers in 14.62 to 14.66",
+      title: "Details for yes answers above",
       type: "multi_sub_form",
       should_compile: is_joint_insured,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-a8908_details_14_67` }] : undefined,
@@ -2578,7 +2582,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_details_14_67`,
       type: "multi_sub_form",
-      title: "14.67 Details for yes answers in 14.62 to 14.66",
+      title: "Details for yes answers above",
       max: 6,
       button_text: "Add a row",
       remove_text: "Remove",
@@ -2684,7 +2688,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_back_heading`,
       type: "form_paragraph",
-      value: "Back pain questionnaire (14.72 to 14.82), because you answered yes to a disorder of the back.",
+      value: "Back pain questionnaire, because you answered yes to a disorder of the back.",
       display_if: {
         $and: [
           {
@@ -3371,7 +3375,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_77`,
       type: "radio_group",
-      title: "14.77 What is the frequency of your back pain?",
+      title: "What is the frequency of your back pain?",
       options: [
         {
           value: "once_a_year",
@@ -3422,7 +3426,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_78_options`,
       type: "checkbox_group",
-      title: "14.78 What area(s) of the back was involved?",
+      title: "What area(s) of the back was involved?",
       options: [
         {
           value: "neck_cervical",
@@ -3469,7 +3473,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_79`,
       type: "radio_group",
-      title: "14.79 Does the pain radiate?",
+      title: "Does the pain radiate?",
       options: [
         {
           value: "yes",
@@ -3561,7 +3565,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_80`,
       type: "radio_group",
-      title: "14.80 Do you currently have any restriction of back movement?",
+      title: "Do you currently have any restriction of back movement?",
       options: [
         {
           value: "yes",
@@ -3896,7 +3900,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${prefix}-a8908_14_82_second_insured`,
       label: "Second insured",
       required: required,
-      title: "14.82 If yes to any question in 14.81: full name of healthcare providers, chiropractors or therapists consulted, and dates",
+      title: "If yes to any question above: full name of healthcare providers, chiropractors or therapists consulted, and dates",
       type: "free_text_field",
       should_compile: is_joint_insured,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-a8908_14_82_second_insured` }] : undefined,
@@ -3959,7 +3963,7 @@ export default ({ fragment_params, display_if }) => {
           }
         ]
       },
-      title: "14.82 If yes to any question in 14.81: full name of healthcare providers, chiropractors or therapists consulted, and dates",
+      title: "If yes to any question above: full name of healthcare providers, chiropractors or therapists consulted, and dates",
       should_compile: !is_joint_insured,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-a8908_14_82_first_insured` }] : undefined,
       editable: is_client ? true : undefined
@@ -3967,7 +3971,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_83`,
       type: "radio_group",
-      title: "14.83 For physical or psychological reasons, do you currently need or use the help or supervision of another person to perform any of the following activities: driving, arranging transportation, using the telephone, managing finances, doing housework or laundry, shopping or meal preparation?",
+      title: "For physical or psychological reasons, do you currently need or use the help or supervision of another person to perform any of the following activities: driving, arranging transportation, using the telephone, managing finances, doing housework or laundry, shopping or meal preparation?",
       options: [
         {
           value: "yes",
@@ -4099,7 +4103,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_85`,
       type: "radio_group",
-      title: "14.85 Have you fallen or been injured in the past 3 years?",
+      title: "Have you fallen or been injured in the past 3 years?",
       options: [
         {
           value: "yes",
@@ -4132,7 +4136,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_details_14_86`,
       type: "multi_sub_form",
-      title: "14.86 Details for yes answers in 14.83 to 14.85",
+      title: "Details for yes answers above",
       max: 4,
       button_text: "Add a row",
       remove_text: "Remove",

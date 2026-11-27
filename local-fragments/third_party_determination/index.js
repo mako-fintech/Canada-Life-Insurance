@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-third_party`,
       type: "radio_group",
-      title: "10.6 Will any other person or entity (other than the owner) pay for this policy, or have the use of or have access to the policy values while it’s in effect; or are they directing the owner to apply for this policy?",
+      title: "Will any other person or entity (other than the owner) pay for this policy, or have the use of or have access to the policy values while it’s in effect; or are they directing the owner to apply for this policy?",
       options: [
         {
           value: "yes",
@@ -64,7 +64,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}third_party-role`,
       type: "radio_group",
-      title: "10.7 What is the role of the third party? Check one:",
+      title: "What is the role of the third party? Check one:",
       options: [
         {
           value: "power_of_attorney",
@@ -170,11 +170,11 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "person",
-          label: "A person (10.8)"
+          label: "A person"
         },
         {
           value: "entity",
-          label: "An entity (10.10)"
+          label: "An entity"
         }
       ],
       required: required,
@@ -796,7 +796,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-poa_heading`,
       type: "form_paragraph",
-      value: "10.9 Someone is signing this application on behalf of an owner (for example, power of attorney). Their identity must be verified in person using government-issued photo ID that is authentic, valid and current.",
+      value: "Someone is signing this application on behalf of an owner (for example, power of attorney). Their identity must be verified in person using government-issued photo ID that is authentic, valid and current.",
       display_if: {
         $and: [
           {

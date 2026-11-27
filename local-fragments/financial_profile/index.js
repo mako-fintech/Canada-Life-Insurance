@@ -133,7 +133,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_business_heading`,
       type: "form_paragraph",
-      value: "14.30 If applying for insurance for business purposes, provide financial details",
+      value: "If applying for insurance for business purposes, provide financial details",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -562,7 +563,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-bankruptcy`,
       type: "radio_group",
-      title: "9.5 Within the past 5 years, have you been insolvent, applied for or declared bankruptcy, or submitted a formal consumer proposal to seek protection from creditors?",
+      title: "Within the past 5 years, have you been insolvent, applied for or declared bankruptcy, or submitted a formal consumer proposal to seek protection from creditors?",
       options: [
         {
           value: "yes",
@@ -702,7 +703,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_26_1`,
       type: "radio_group",
-      title: "14.26 Within the past 5 years, have you or the owner been insolvent, declared or petitioned into bankruptcy, or otherwise sought protection from creditors?",
+      title: "Within the past 5 years, have you or the owner been insolvent, declared or petitioned into bankruptcy, or otherwise sought protection from creditors?",
       options: [
         {
           value: "yes",
@@ -750,7 +751,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_26_2`,
       type: "radio_group",
-      title: "14.26 Within the past 5 years, have you or the owner been insolvent, declared or petitioned into bankruptcy, or otherwise sought protection from creditors?",
+      title: "Within the past 5 years, have you or the owner been insolvent, declared or petitioned into bankruptcy, or otherwise sought protection from creditors?",
       options: [
         {
           value: "yes",
@@ -842,7 +843,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_life_purposes`,
       type: "checkbox_group",
-      title: "14.27 Why are you applying for this life insurance? Check all that apply:",
+      title: "Why are you applying for this life insurance? Check all that apply:",
       options: [
         {
           value: "income_survivor",
@@ -937,7 +938,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_ci_purposes`,
       type: "checkbox_group",
-      title: "14.28 Why are you applying for this critical illness insurance? Check all that apply:",
+      title: "Why are you applying for this critical illness insurance? Check all that apply:",
       options: [
         {
           value: "personal_family",

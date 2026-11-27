@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_heading`,
       type: "form_paragraph",
-      value: "Disability insurance: complete 14.12 through 14.25 and 14.31 through 14.46 for the first insured.",
+      value: "Disability insurance: complete the following for the first insured.",
       display_if: {
         "context.application_form": "17-8908"
       }
@@ -33,7 +33,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_di_purposes`,
       type: "checkbox_group",
-      title: "14.31 Why are you applying for this disability insurance? Check all that apply:",
+      title: "Why are you applying for this disability insurance? Check all that apply:",
       options: [
         {
           value: "disability_income",
@@ -200,7 +200,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_occupation`,
       type: "free_text_field",
-      label: "14.12 Occupation",
+      label: "Occupation",
       required: required,
       errors: {
         field_required: "Required"
@@ -215,7 +215,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_duties_heading`,
       type: "form_paragraph",
-      value: "14.13 Duties, percentage of time and description (the percentages total 100%)",
+      value: "Duties, percentage of time and description (the percentages total 100%)",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8908"
       }
@@ -422,7 +423,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_years_with_employer`,
       type: "number_field",
-      label: "14.14 How long have you been the owner of the entity or employed by this employer? Years",
+      label: "How long have you been the owner of the entity or employed by this employer? Years",
       min: 0,
       required: required,
       errors: {
@@ -438,7 +439,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_entity_nature`,
       type: "free_text_field",
-      label: "14.15 What is the nature of the entity?",
+      label: "What is the nature of the entity?",
       required: required,
       errors: {
         field_required: "Required"
@@ -453,7 +454,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_hours_per_week`,
       type: "number_field",
-      label: "14.16 Number of hours worked per week",
+      label: "Number of hours worked per week",
       min: 0,
       max: 168,
       required: required,
@@ -487,7 +488,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_home_pct`,
       type: "number_field",
-      label: "14.17 What percentage of time is spent working in your home?",
+      label: "What percentage of time is spent working in your home?",
       min: 0,
       max: 100,
       required: required,
@@ -504,7 +505,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_18`,
       type: "radio_group",
-      title: "14.18 Do you plan to change your employer or occupation?",
+      title: "Do you plan to change your employer or occupation?",
       options: [
         {
           value: "yes",
@@ -550,7 +551,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_previous_employer`,
       type: "free_text_field",
-      label: "14.19 Name of previous entity/employer",
+      label: "Name of previous entity/employer",
       max_length: 95,
       display_if: {
         "context.application_form": "17-8908"
@@ -581,7 +582,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_20`,
       type: "radio_group",
-      title: "14.20 Do you have any part-time or seasonal occupation?",
+      title: "Do you have any part-time or seasonal occupation?",
       options: [
         {
           value: "yes",
@@ -627,7 +628,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_21`,
       type: "radio_group",
-      title: "14.21 Are you covered by Employment Insurance (EI)?",
+      title: "Are you covered by Employment Insurance (EI)?",
       options: [
         {
           value: "yes",
@@ -651,7 +652,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_22`,
       type: "radio_group",
-      title: "14.22 Have you received EI benefits in the past 2 years ?",
+      title: "Have you received EI benefits in the past 2 years ?",
       options: [
         {
           value: "yes",
@@ -697,7 +698,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_self_employed`,
       type: "radio_group",
-      title: "14.23 If self-employed: type of entity",
+      title: "If self-employed: type of entity",
       options: [
         {
           value: "sole_owner",
@@ -873,7 +874,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_details`,
       type: "multi_sub_form",
-      title: "14.24 More details for questions 14.12 through 14.23",
+      title: "More details for the questions above",
       max: 9,
       button_text: "Add details",
       remove_text: "Remove",
@@ -972,7 +973,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_status`,
       type: "checkbox_group",
-      title: "14.32 a) What is your employment status? Check all that apply:",
+      title: "a) What is your employment status? Check all that apply:",
       options: [
         {
           value: "employee",
@@ -1528,7 +1529,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_33`,
       type: "radio_group",
-      title: "14.33 Does your unearned income (net annual income that will continue while disabled, e.g., investments, rent, royalties, pension, and similar sources) exceed $24,000/year or $2,000/month?",
+      title: "Does your unearned income (net annual income that will continue while disabled, e.g., investments, rent, royalties, pension, and similar sources) exceed $24,000/year or $2,000/month?",
       options: [
         {
           value: "yes",
@@ -1552,7 +1553,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_34`,
       type: "radio_group",
-      title: "14.34 Does your net worth exceed $5 million?",
+      title: "Does your net worth exceed $5 million?",
       options: [
         {
           value: "yes",
@@ -1576,7 +1577,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_35`,
       type: "radio_group",
-      title: "14.35 Does the total amount of disability income insurance applied for and in force exceed $8,000/month?",
+      title: "Does the total amount of disability income insurance applied for and in force exceed $8,000/month?",
       options: [
         {
           value: "yes",
@@ -1600,7 +1601,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_1436_heading`,
       type: "form_paragraph",
-      value: "14.36 Because you answered yes to a question in 14.33 through 14.35, complete the information below.",
+      value: "Because you answered yes to a question above, complete the information below.",
       display_if: {
         $and: [
           {
@@ -2497,7 +2498,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_oe_qualifications`,
       type: "long_form_free_text_field",
-      label: "14.37 Outline in detail any special technical qualifications and skills the proposed insured provides, and why these are of such a nature that the entity could not be properly maintained in the event of disability",
+      label: "Outline in detail any special technical qualifications and skills the proposed insured provides, and why these are of such a nature that the entity could not be properly maintained in the event of disability",
       required: required,
       errors: {
         field_required: "Required"
@@ -2518,7 +2519,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_oe_established`,
       type: "free_text_field",
-      label: "14.38 Date entity established (month/year)",
+      label: "Date entity established (month/year)",
       mask: "##/####",
       required: required,
       errors: {
@@ -2541,7 +2542,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_39`,
       type: "radio_group",
-      title: "14.39 Do you share your office facilities?",
+      title: "Do you share your office facilities?",
       options: [
         {
           value: "yes",
@@ -2601,7 +2602,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_oe_personal_pct`,
       type: "number_field",
-      label: "14.40 What percentage of office expenses are you personally responsible for?",
+      label: "What percentage of office expenses are you personally responsible for?",
       min: 0,
       max: 100,
       required: required,
@@ -2640,7 +2641,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_oe_1441_heading`,
       type: "form_paragraph",
-      value: "14.41 List your share of the average monthly expenses incurred in the operation of your office or entity ($ per month)",
+      value: "List your share of the average monthly expenses incurred in the operation of your office or entity ($ per month)",
       display_if: {
         $and: [
           {
@@ -3145,7 +3146,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_di_bs_partners`,
       type: "multi_sub_form",
-      title: "14.42 Names of all partners/shareholders",
+      title: "Names of all partners/shareholders",
       max: 4,
       button_text: "Add a partner/shareholder",
       remove_text: "Remove",
@@ -3194,7 +3195,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_43`,
       type: "radio_group",
-      title: "14.43 Are all partners/shareholders presently insured or being insured for buy/sell purposes?",
+      title: "Are all partners/shareholders presently insured or being insured for buy/sell purposes?",
       options: [
         {
           value: "yes",
@@ -3254,7 +3255,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_44`,
       type: "radio_group",
-      title: "14.44 Is there life insurance in force or applied for on the proposed insured to fund a buy/sell agreement?",
+      title: "Is there life insurance in force or applied for on the proposed insured to fund a buy/sell agreement?",
       options: [
         {
           value: "yes",
@@ -3314,7 +3315,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_45`,
       type: "radio_group",
-      title: "14.45 Is the proposed insured working a minimum of 30 hours per week in the business being insured?",
+      title: "Is the proposed insured working a minimum of 30 hours per week in the business being insured?",
       options: [
         {
           value: "yes",
@@ -3374,7 +3375,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_46`,
       type: "radio_group",
-      title: "14.46 Is the proposed insured aware of the need to have in place a legally enforceable disability buy/sell agreement that coincides with the provisions of the buy/sell insurance and that insurance benefits will be paid only if such an agreement is in place at time of claim?",
+      title: "Is the proposed insured aware of the need to have in place a legally enforceable disability buy/sell agreement that coincides with the provisions of the buy/sell insurance and that insurance benefits will be paid only if such an agreement is in place at time of claim?",
       options: [
         {
           value: "yes",

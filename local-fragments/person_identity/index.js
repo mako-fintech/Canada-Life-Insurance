@@ -35,7 +35,8 @@ export default function personIdentity({ fragment_params, display_if }) {
     {
       id: `${prefix}-identity_heading`,
       type: "form_paragraph",
-      value: "2.1 Information about the first insured",
+      value: "Information about the first insured",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8921"
       },
@@ -367,7 +368,7 @@ export default function personIdentity({ fragment_params, display_if }) {
         }
       ],
       required: required,
-      title: "2.10 Where were you born?",
+      title: "Where were you born?",
       type: "radio_group",
       should_compile: (party === "investor") && (is_joint_insured),
       eim: has_eim ? {
@@ -380,7 +381,7 @@ export default function personIdentity({ fragment_params, display_if }) {
     {
       id: `${prefix}-birthplace`,
       type: "radio_group",
-      title: "2.3 Where were you born?",
+      title: "Where were you born?",
       options: [
         {
           value: "canada",
@@ -1117,13 +1118,15 @@ export default function personIdentity({ fragment_params, display_if }) {
       },
       id: `${prefix}-f8_identity_heading`,
       type: "form_paragraph",
-      value: "3.1 Second proposed insured",
+      value: "Second proposed insured",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       should_compile: (party === "investor") && (is_joint_insured)
     },
     {
       id: `${prefix}-f8_identity_heading`,
       type: "form_paragraph",
-      value: "2.1 First proposed insured",
+      value: "First proposed insured",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8908"
       },
@@ -1135,7 +1138,8 @@ export default function personIdentity({ fragment_params, display_if }) {
       },
       id: `${prefix}-identity_heading`,
       type: "form_paragraph",
-      value: "2.8 Information about the joint insured",
+      value: "Information about the joint insured",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       should_compile: (party === "investor") && (is_joint_insured)
     },
     {

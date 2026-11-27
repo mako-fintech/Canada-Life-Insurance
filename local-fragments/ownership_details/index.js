@@ -29,11 +29,11 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "person",
-          label: "A person, or two persons (sections 3.1 to 3.7)"
+          label: "A person, or two persons"
         },
         {
           value: "entity",
-          label: "An entity: a corporation, partnership, trust, estate (succession), association or other legal person (sections 3.8 and 3.9)"
+          label: "An entity: a corporation, partnership, trust, estate (succession), association or other legal person"
         }
       ],
       required: required,
@@ -47,7 +47,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}owner-type`,
       type: "radio_group",
-      title: "3.1 Information about the first owner",
+      title: "Information about the first owner",
       options: [
         {
           value: "same_as_insured",
@@ -128,7 +128,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-joint_owner`,
       type: "radio_group",
-      title: "3.2 Is there a joint owner?",
+      title: "Is there a joint owner?",
       options: [
         {
           value: "yes",
@@ -305,7 +305,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-entity_heading`,
       type: "form_paragraph",
-      value: "3.9 Information about the entity",
+      value: "Information about the entity",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         [`${draft ? "draft-" : ""}policy-owner_kind`]: "entity"
       }
@@ -314,6 +315,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${draft ? "draft-" : ""}policy-f8_owner_heading`,
       type: "form_paragraph",
       value: "17-8908 owner questions",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8908"
       }
@@ -376,7 +378,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_notify_address_option`,
       type: "radio_group",
-      title: "9. Address for future notifications",
+      title: "Address for future notifications",
       options: [
         {
           value: "first_insured",
@@ -525,7 +527,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_buysell_owner`,
       type: "radio_group",
-      title: "4.1 If applying for buy/sell insurance, the owner will be:",
+      title: "If applying for buy/sell insurance, the owner will be:",
       options: [
         {
           value: "corporation",

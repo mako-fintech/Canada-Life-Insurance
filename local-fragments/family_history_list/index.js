@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-family_history_before_65`,
       type: "radio_group",
-      title: "8.4 Has anyone in your biological family (father, mother, brothers or sisters) had heart disease, cancer or stroke before age 65?",
+      title: "Has anyone in your biological family (father, mother, brothers or sisters) had heart disease, cancer or stroke before age 65?",
       options: [
         {
           value: "yes",
@@ -58,7 +58,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-family_history_under_70`,
       type: "radio_group",
-      title: "8.5 Has anyone in your biological family (father, mother, brothers or sisters) under age 70 ever been diagnosed with the following? • Alzheimer’s disease • Amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease) • Chronic kidney disease • Dementia • Diabetes • Huntington’s chorea • Motor neuron disease • Multiple sclerosis • Parkinson’s disease • Polycystic kidney disease • Any other hereditary disease or disorder?",
+      title: "Has anyone in your biological family (father, mother, brothers or sisters) under age 70 ever been diagnosed with the following? • Alzheimer’s disease • Amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease) • Chronic kidney disease • Dementia • Diabetes • Huntington’s chorea • Motor neuron disease • Multiple sclerosis • Parkinson’s disease • Polycystic kidney disease • Any other hereditary disease or disorder?",
       options: [
         {
           value: "yes",
@@ -91,7 +91,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-family_history`,
       type: "multi_sub_form",
-      title: "8.6 Details of your biological family health history (complete for all yes answers in 8.4 and 8.5)",
+      title: "Details of your biological family health history (complete for all yes answers above)",
       max: 3,
       button_text: "Add a family member",
       remove_text: "Remove",
@@ -197,11 +197,11 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_68`,
       type: "radio_group",
-      title: "14.68 Have any of your immediate family members (father, mother, brothers or sisters) had any of the following: heart disease, cancer (specify type), stroke, high blood pressure, elevated cholesterol, diabetes (specify type 1 or 2), kidney disease, Huntington’s chorea, polycystic kidney disease, amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease), motor neuron disease, Parkinson’s disease, multiple sclerosis, Alzheimer’s disease, dementia",
+      title: "Have any of your immediate family members (father, mother, brothers or sisters) had any of the following: heart disease, cancer (specify type), stroke, high blood pressure, elevated cholesterol, diabetes (specify type 1 or 2), kidney disease, Huntington’s chorea, polycystic kidney disease, amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease), motor neuron disease, Parkinson’s disease, multiple sclerosis, Alzheimer’s disease, dementia",
       options: [
         {
           value: "yes",
-          label: "Yes, provide details in 14.71"
+          label: "Yes, provide details below"
         },
         {
           value: "no",
@@ -230,7 +230,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_69`,
       type: "radio_group",
-      title: "14.69 If yes to family history of breast or ovarian cancer in 14.68 above, have you seen a healthcare provider for a breast examination, mammogram or other form of surveillance?",
+      title: "If yes to family history of breast or ovarian cancer above, have you seen a healthcare provider for a breast examination, mammogram or other form of surveillance?",
       options: [
         {
           value: "yes",
@@ -294,7 +294,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_70`,
       type: "radio_group",
-      title: "14.70 If yes to family history of colon cancer in 14.68 above, have you had a colonoscopy?",
+      title: "If yes to family history of colon cancer above, have you had a colonoscopy?",
       options: [
         {
           value: "yes",
@@ -358,7 +358,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_family_14_71`,
       type: "multi_sub_form",
-      title: "14.71 Details of family history (yes to 14.68)",
+      title: "Details of family history",
       max: 5,
       button_text: "Add a row",
       remove_text: "Remove",

@@ -66,7 +66,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-full_medical_exam`,
       type: "radio_group",
-      title: "Advisor instruction (8.2): Is a full paramedical or medical examination for age and amount being completed for the first insured?",
+      title: "Advisor instruction: Is a full paramedical or medical examination for age and amount being completed for the first insured?",
       options: [
         {
           value: "yes",
@@ -100,7 +100,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-ownerid_heading",
       type: "form_paragraph",
-      value: "10.11 Advisor’s confirmation (universal life and My Par Gift)",
+      value: "Advisor’s confirmation (universal life and My Par Gift)",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.policy-plan_type": {
           $in: [
@@ -307,7 +308,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-information_heading",
       type: "form_paragraph",
-      value: "16.7 Advisor information. The advisor listed first will be the servicing advisor.",
+      value: "Advisor information. The advisor listed first will be the servicing advisor.",
       should_compile: key === "information"
     },
     {
@@ -494,7 +495,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-email_recipients_added",
       type: "radio_group",
-      title: "16.8 Are any additional individuals authorized by the advisor to receive emails relating to this application, not already identified in your New Business advisor preferences?",
+      title: "Are any additional individuals authorized by the advisor to receive emails relating to this application, not already identified in your New Business advisor preferences?",
       options: [
         {
           value: "yes",
@@ -572,7 +573,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-exam_required",
       type: "radio_group",
-      title: "16.9 Does this application require a paramedical exam or medical test?",
+      title: "Does this application require a paramedical exam or medical test?",
       options: [
         {
           value: "yes",
@@ -1189,7 +1190,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-special_instructions",
       type: "radio_group",
-      title: "16.10 Does this application require explanation or special instructions?",
+      title: "Does this application require explanation or special instructions?",
       options: [
         {
           value: "yes",

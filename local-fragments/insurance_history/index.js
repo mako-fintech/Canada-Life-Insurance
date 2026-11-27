@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-other_insurance`,
       type: "radio_group",
-      title: "9.6 Other than group insurance, do any of the people to be insured have individual life, disability or critical illness insurance in force or have other applications pending?",
+      title: "Other than group insurance, do any of the people to be insured have individual life, disability or critical illness insurance in force or have other applications pending?",
       options: [
         {
           value: "yes",
@@ -49,7 +49,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-insurance_history`,
       type: "multi_sub_form",
-      title: "9.7 Details of insurance history",
+      title: "Details of insurance history",
       max: 3,
       button_text: "Add a policy",
       remove_text: "Remove",
@@ -238,7 +238,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-declined_history`,
       type: "radio_group",
-      title: "9.8 Has an application for life, health, disability income or critical illness insurance on any of the people to be insured ever been declined, postponed or accepted on a basis other than applied for?",
+      title: "Has an application for life, health, disability income or critical illness insurance on any of the people to be insured ever been declined, postponed or accepted on a basis other than applied for?",
       options: [
         {
           value: "yes",
@@ -284,7 +284,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_7`,
       type: "radio_group",
-      title: "14.7 Have you ever had an application for life, disability income, disability buy/sell, critical illness, long-term care or overhead expense insurance declined, post-poned, modified or accepted on a basis other than what you applied for?",
+      title: "Have you ever had an application for life, disability income, disability buy/sell, critical illness, long-term care or overhead expense insurance declined, post-poned, modified or accepted on a basis other than what you applied for?",
       options: [
         {
           value: "yes",
@@ -329,7 +329,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_8`,
       type: "radio_group",
-      title: "14.8 Do you have any individual life, critical illness (CI), long-term care (LTC), overhead expense (OE) or disability buy/sell insurance; or do you have any individual, association, group, or other disability income (DI) insurance in force, pending or contemplated?",
+      title: "Do you have any individual life, critical illness (CI), long-term care (LTC), overhead expense (OE) or disability buy/sell insurance; or do you have any individual, association, group, or other disability income (DI) insurance in force, pending or contemplated?",
       options: [
         {
           value: "yes",
@@ -562,7 +562,7 @@ export default ({ fragment_params, display_if }) => {
             },
             {
               value: "replaced",
-              label: "Replaced (if replacing a Canada Life, London Life or Great-West Life policy, complete section 10)"
+              label: "Replaced (if replacing a Canada Life, London Life or Great-West Life policy, complete the replacement questions)"
             }
           ],
           required: required,

@@ -25,7 +25,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_s15_heading`,
       type: "form_paragraph",
-      value: `Section 15 for child ${prefix.slice(-1)}`,
+      value: `Personal and medical information for child ${prefix.slice(-1)}`,
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -231,7 +232,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_8_d_if_15_8`,
       type: "free_text_field",
-      label: "d) If 15.8 b) is no, provide reason why the child hasn’t applied for permanent resident status",
+      label: "d) If b) is no, provide the reason why the child hasn’t applied for permanent resident status",
       required: required,
       display_if: {
         $and: [
@@ -284,7 +285,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_in_canada_since_birth`,
       type: "radio_group",
-      title: "15.9 Has the child lived in Canada since birth?",
+      title: "Has the child lived in Canada since birth?",
       options: [
         {
           value: "yes",
@@ -444,7 +445,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_10`,
       type: "radio_group",
-      title: "15.10 During the past 12 months, has the child travelled or lived, or is it intended that he or she travel or live in the next 12 months outside of Canada and the United States?",
+      title: "During the past 12 months, has the child travelled or lived, or is it intended that he or she travel or live in the next 12 months outside of Canada and the United States?",
       options: [
         {
           value: "yes",
@@ -549,7 +550,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_11`,
       type: "radio_group",
-      title: "15.11 Have any applications for life or critical illness insurance ever been declined, postponed or modified in any way?",
+      title: "Have any applications for life or critical illness insurance ever been declined, postponed or modified in any way?",
       options: [
         {
           value: "yes",
@@ -1142,7 +1143,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_13`,
       type: "radio_group",
-      title: "15.13 Does the child drink alcoholic beverages? One drink equals: • 341 ml (12 oz) beer, cider, cooler, or ready-to-drink • 142 ml (5 oz) glass of wine or • 43 ml (1.5 oz) shot of spirits (vodka, rum, whisky, gin, etc.)",
+      title: "Does the child drink alcoholic beverages? One drink equals: • 341 ml (12 oz) beer, cider, cooler, or ready-to-drink • 142 ml (5 oz) glass of wine or • 43 ml (1.5 oz) shot of spirits (vodka, rum, whisky, gin, etc.)",
       options: [
         {
           value: "yes",
@@ -1442,7 +1443,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_14`,
       type: "radio_group",
-      title: "15.14 Whether or not prescribed by a healthcare provider, has the child ever used any sedative, stimulant, tranquilizer, hallucinogen, narcotic or any drug such as cannabis, cocaine, amphetamines or barbiturates?",
+      title: "Whether or not prescribed by a healthcare provider, has the child ever used any sedative, stimulant, tranquilizer, hallucinogen, narcotic or any drug such as cannabis, cocaine, amphetamines or barbiturates?",
       options: [
         {
           value: "yes",
@@ -1782,7 +1783,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_16`,
       type: "radio_group",
-      title: "15.16 During the past 3 years, has the child participated in motor or other vehicle racing, parachute-jumping, hang-gliding, scuba-diving, martial arts, mountain climbing or other hazardous sports or avocation? Are any of these activities contemplated?",
+      title: "During the past 3 years, has the child participated in motor or other vehicle racing, parachute-jumping, hang-gliding, scuba-diving, martial arts, mountain climbing or other hazardous sports or avocation? Are any of these activities contemplated?",
       options: [
         {
           value: "yes",
@@ -1888,7 +1889,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_17`,
       type: "radio_group",
-      title: "15.17 If the child is within the legal driving age, has he or she ever been convicted of, or has he or she been charged with any moving traffic violation(s), or has their driver’s licence been under suspension or revoked?",
+      title: "If the child is within the legal driving age, has he or she ever been convicted of, or has he or she been charged with any moving traffic violation(s), or has their driver’s licence been under suspension or revoked?",
       options: [
         {
           value: "yes",
@@ -2103,7 +2104,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_units`,
       type: "radio_group",
-      title: `15.19 Child ${prefix.slice(-1)}: how would you like to give the child’s actual height and weight (not estimated)?`,
+      title: `Child ${prefix.slice(-1)}: how would you like to give the child’s actual height and weight (not estimated)?`,
       options: [
         {
           value: "imperial",
@@ -2533,7 +2534,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_22_1`,
       type: "radio_group",
-      title: `15.22 If the child is less than one year old, was the child born premature by more than 4 weeks? Child ${prefix.slice(-1)}`,
+      title: `If the child is less than one year old, was the child born premature by more than 4 weeks? Child ${prefix.slice(-1)}`,
       options: [
         {
           value: "yes",
@@ -2781,7 +2782,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_23_1`,
       type: "radio_group",
-      title: "15.23 Has the child ever been treated for or had any known indication of any of the following conditions? (If yes, give details in 15.29.) a) Coma, Epilepsy, Head or brain injuries, Loss of consciousness, Meningitis, Seizure or stroke, Any other disease or disorder of the brain or nervous system",
+      title: "Has the child ever been treated for or had any known indication of any of the following conditions? (If yes, give details under More details for yes answers.) a) Coma, Epilepsy, Head or brain injuries, Loss of consciousness, Meningitis, Seizure or stroke, Any other disease or disorder of the brain or nervous system",
       options: [
         {
           value: "yes",
@@ -3429,7 +3430,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_24`,
       type: "radio_group",
-      title: "15.24 Has the child ever received treatment or counselling for psychiatric disorder(s) including anxiety, depression, attention deficit hyperactivity disorder, developmental delay (mental or physical), intellectual disability, autism or mental or nervous illness?",
+      title: "Has the child ever received treatment or counselling for psychiatric disorder(s) including anxiety, depression, attention deficit hyperactivity disorder, developmental delay (mental or physical), intellectual disability, autism or mental or nervous illness?",
       options: [
         {
           value: "yes",
@@ -3535,7 +3536,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_25`,
       type: "radio_group",
-      title: "15.25 Other than previously disclosed, has the child ever had an electrocardiogram, X-ray, ultrasound, blood test(s), or other diagnostic test(s), or been a patient in a hospital, clinic, or healthcare facility, or been advised to have any diagnostic test(s) or surgery which have not been completed?",
+      title: "Other than previously disclosed, has the child ever had an electrocardiogram, X-ray, ultrasound, blood test(s), or other diagnostic test(s), or been a patient in a hospital, clinic, or healthcare facility, or been advised to have any diagnostic test(s) or surgery which have not been completed?",
       options: [
         {
           value: "yes",
@@ -3641,7 +3642,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_26`,
       type: "radio_group",
-      title: "15.26 Does the child now have any disability, disease or health problem or is the child under treatment by medicine, diet or other means not mentioned elsewhere in this application?",
+      title: "Does the child now have any disability, disease or health problem or is the child under treatment by medicine, diet or other means not mentioned elsewhere in this application?",
       options: [
         {
           value: "yes",
@@ -3747,7 +3748,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_27`,
       type: "radio_group",
-      title: "15.27 Other than previously disclosed, within the past 12 months, has the child been ill for more than 10 consecutive days or been hospitalized for more than 7 days?",
+      title: "Other than previously disclosed, within the past 12 months, has the child been ill for more than 10 consecutive days or been hospitalized for more than 7 days?",
       options: [
         {
           value: "yes",
@@ -3853,7 +3854,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_15_28`,
       type: "radio_group",
-      title: "15.28 Other than previously disclosed, is there any reason to believe the child may not be in good health and not free from symptoms, disease, or disorder?",
+      title: "Other than previously disclosed, is there any reason to believe the child may not be in good health and not free from symptoms, disease, or disorder?",
       options: [
         {
           value: "yes",

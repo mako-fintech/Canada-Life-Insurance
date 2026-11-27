@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-beneficiary_option`,
       type: "radio_group",
-      title: "4.1 Naming your primary beneficiaries. Check one of the following three main options:",
+      title: "Naming your primary beneficiaries. Check one of the following three main options:",
       options: [
         {
           value: "named",
@@ -83,7 +83,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-contingent_option`,
       type: "radio_group",
-      title: "4.2 Naming your contingent beneficiaries (in Quebec, subrogated beneficiaries). Check one:",
+      title: "Naming your contingent beneficiaries (in Quebec, subrogated beneficiaries). Check one:",
       options: [
         {
           value: "option_1",
@@ -245,7 +245,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-trustee_heading`,
       type: "form_paragraph",
-      value: "4.5 If a beneficiary is a minor when a death benefit is paid, you may want a trustee to receive the payment in trust on behalf of the minor beneficiary. You can appoint one trustee for all minor beneficiaries you’ve named. If you want separate trustees, attach instructions on a separate page outside this workflow. Don’t use this section if a trust already exists for the minor beneficiary or is provided for under a will, or if your policy will be governed by Quebec law."
+      value: "If a beneficiary is a minor when a death benefit is paid, you may want a trustee to receive the payment in trust on behalf of the minor beneficiary. You can appoint one trustee for all minor beneficiaries you’ve named. If you want separate trustees, attach instructions on a separate page outside this workflow. Don’t use this section if a trust already exists for the minor beneficiary or is provided for under a will, or if your policy will be governed by Quebec law."
     },
     {
       id: `${draft ? "draft-" : ""}policy-minor_trustee`,

@@ -16,7 +16,7 @@ export default ({ fragment_params }) => {
       id: "witness_details_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Witness details",
       sidebar_section: "Witness Review",
       sidebar_title: "Witness details",
       fields: [
@@ -54,7 +54,7 @@ export default ({ fragment_params }) => {
       id: "witness_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Review and sign",
       sidebar_section: "Witness Review",
       sidebar_title: "Review and sign",
       fullsize: true,
@@ -98,7 +98,7 @@ export default ({ fragment_params }) => {
       id: "collateral_assignee_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Collateral Assignee Review",
       sidebar_section: "Collateral Assignee Review",
       fullsize: true,
       fields: [
@@ -141,7 +141,7 @@ export default ({ fragment_params }) => {
       id: "irrevocable_beneficiary_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Irrevocable Beneficiary Review",
       sidebar_section: "Irrevocable Beneficiary Review",
       fullsize: true,
       fields: [
@@ -184,7 +184,7 @@ export default ({ fragment_params }) => {
       id: "joint_bank_holder_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Joint Bank Account Holder Review",
       sidebar_section: "Joint Bank Account Holder Review",
       fullsize: true,
       fields: [
@@ -227,14 +227,15 @@ export default ({ fragment_params }) => {
       id: "bank_holder_signing_location_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Where you’re signing",
       sidebar_section: "Bank Account Holder Review",
       sidebar_title: "Where you’re signing",
       fields: [
         {
           id: "bank_holder-signing_heading",
           type: "form_paragraph",
-          value: "Where are you signing?"
+          value: "Where are you signing?",
+          style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;"
         },
         {
           id: "bank_holder-signed_at_city",
@@ -316,7 +317,7 @@ export default ({ fragment_params }) => {
       id: "bank_holder_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Review and sign",
       sidebar_section: "Bank Account Holder Review",
       sidebar_title: "Review and sign",
       fullsize: true,
@@ -360,7 +361,7 @@ export default ({ fragment_params }) => {
       id: "waiver_payor_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Waiver Payor Review",
       sidebar_section: "Waiver Payor Review",
       fullsize: true,
       fields: [
@@ -403,7 +404,7 @@ export default ({ fragment_params }) => {
       id: "parent_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Parent or Legal Guardian Review",
       sidebar_section: "Parent or Legal Guardian Review",
       fullsize: true,
       fields: [
@@ -446,7 +447,7 @@ export default ({ fragment_params }) => {
       id: "joint_owner_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Joint Owner Review",
       sidebar_section: "Joint Owner Review",
       fullsize: true,
       fields: [
@@ -489,14 +490,15 @@ export default ({ fragment_params }) => {
       id: "owner_signing_location_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Where you’re signing",
       sidebar_section: "Owner Review",
       sidebar_title: "Where you’re signing",
       fields: [
         {
           id: "owner-signing_heading",
           type: "form_paragraph",
-          value: "Where are you signing?"
+          value: "Where are you signing?",
+          style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;"
         },
         {
           id: "owner-signed_at_city",
@@ -578,7 +580,7 @@ export default ({ fragment_params }) => {
       id: "owner_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Review and sign",
       sidebar_section: "Owner Review",
       sidebar_title: "Review and sign",
       fullsize: true,
@@ -622,14 +624,15 @@ export default ({ fragment_params }) => {
       id: "advisor_signing_location_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Where you’re signing",
       sidebar_section: "Advisor Review",
       sidebar_title: "Where you’re signing",
       fields: [
         {
           id: "advisor-signing_location_heading",
           type: "form_paragraph",
-          value: "Where are you signing?"
+          value: "Where are you signing?",
+          style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;"
         },
         {
           id: "advisor-signed_at_city",
@@ -712,7 +715,7 @@ export default ({ fragment_params }) => {
       id: "advisor_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Review and sign",
       sidebar_section: "Advisor Review",
       sidebar_title: "Review and sign",
       fullsize: true,
@@ -761,13 +764,13 @@ export default ({ fragment_params }) => {
       id: "investor_2_consent_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Consent",
       sidebar_section: "Investor 2 Consents",
       fields: [
         {
           id: "investor_2-consent_heading",
           type: "form_paragraph",
-          value: "15. Consent to disclose additional information to your advisor. By signing, you give consent to share additional information about you and your insurance application with the advisor, and the advisor agrees to use it only to help discuss insurance options and explain underwriting decisions."
+          value: "Consent to disclose additional information to your advisor. By signing, you give consent to share additional information about you and your insurance application with the advisor, and the advisor agrees to use it only to help discuss insurance options and explain underwriting decisions."
         },
         {
           id: "investor_2-advisor_info_consent",
@@ -827,14 +830,15 @@ export default ({ fragment_params }) => {
       id: "investor_2_signing_location_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Where you’re signing",
       sidebar_section: "Investor 2 Review",
       sidebar_title: "Where you’re signing",
       fields: [
         {
           id: "investor_2-signing_heading",
           type: "form_paragraph",
-          value: "Where are you signing?"
+          value: "Where are you signing?",
+          style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;"
         },
         {
           id: "investor_2-signed_at_city",
@@ -916,7 +920,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Review and sign",
       sidebar_section: "Investor 2 Review",
       sidebar_title: "Review and sign",
       fullsize: true,
@@ -960,14 +964,15 @@ export default ({ fragment_params }) => {
       id: "investor_1_signing_location_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Where you’re signing",
       sidebar_section: "Investor 1 Review",
       sidebar_title: "Where you’re signing",
       fields: [
         {
           id: "investor_1-signing_heading",
           type: "form_paragraph",
-          value: "Where are you signing?"
+          value: "Where are you signing?",
+          style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;"
         },
         {
           id: "investor_1-signed_at_city",
@@ -1049,7 +1054,7 @@ export default ({ fragment_params }) => {
       id: "investor_1_signature_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Review and sign",
       sidebar_section: "Investor 1 Review",
       sidebar_title: "Review and sign",
       fullsize: true,
@@ -1093,7 +1098,7 @@ export default ({ fragment_params }) => {
       id: "review_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Advisor Data Entry Review",
       sidebar_section: "Advisor Data Entry Review",
       fullsize: true,
       fields: [

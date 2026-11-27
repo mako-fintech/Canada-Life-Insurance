@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-heading`,
       type: "form_paragraph",
-      value: "5. Applying for waiver of premium or automatic payment benefit. These questions are about the person insured for this benefit.",
+      value: "Applying for waiver of premium or automatic payment benefit. These questions are about the person insured for this benefit.",
       display_if: {
         $and: [
           {
@@ -44,7 +44,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-annual_premium_over_1500`,
       type: "radio_group",
-      title: "5.1 Will the annual premium payment for this policy be over $1,500?",
+      title: "Will the annual premium payment for this policy be over $1,500?",
       options: [
         {
           value: "yes",
@@ -79,7 +79,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-health_problem`,
       type: "radio_group",
-      title: "5.2 Do you currently have any disability, disease or health problem?",
+      title: "Do you currently have any disability, disease or health problem?",
       options: [
         {
           value: "yes",
@@ -114,7 +114,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-serious_conditions`,
       type: "radio_group",
-      title: "5.3 Do you currently have (or have you ever had) any of the following: heart disease, stroke, cancer, the acquired immunodeficiency syndrome (AIDS) or a positive test for HIV, the AIDS virus?",
+      title: "Do you currently have (or have you ever had) any of the following: heart disease, stroke, cancer, the acquired immunodeficiency syndrome (AIDS) or a positive test for HIV, the AIDS virus?",
       options: [
         {
           value: "yes",
@@ -149,7 +149,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-absent_from_work`,
       type: "radio_group",
-      title: "5.4 Are you currently (or have you been within the past 12 months) absent from your regular occupation for more than 15 days in a row for health reasons?",
+      title: "Are you currently (or have you been within the past 12 months) absent from your regular occupation for more than 15 days in a row for health reasons?",
       options: [
         {
           value: "yes",
@@ -184,7 +184,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-form_note`,
       type: "form_note",
-      value: "If you answered yes to any of 5.1 to 5.4, the person insured for this benefit also completes the Personal history and Medical questions, or sections 1, 2 and 5 of the Supplement to the application – Individual underwriting evidence (form 17-8911), attached outside this workflow.",
+      value: "If you answered yes to any of the questions above, the person insured for this benefit also completes the Personal history and Medical questions, or sections 1, 2 and 5 of the Supplement to the application – Individual underwriting evidence (form 17-8911), attached outside this workflow.",
       display_if: {
         $or: [
           {

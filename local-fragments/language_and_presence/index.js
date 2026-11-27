@@ -25,7 +25,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-language_heading`,
       type: "form_paragraph",
-      value: "2.2 Your language",
+      value: "Your language",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8921"
       },
@@ -201,7 +202,8 @@ export default ({ fragment_params, display_if }) => {
       },
       id: `${prefix}-language_heading`,
       type: "form_paragraph",
-      value: "2.9 Your language",
+      value: "Your language",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       should_compile: is_joint_insured
     },
     {

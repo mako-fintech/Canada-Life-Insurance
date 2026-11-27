@@ -69,7 +69,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-province_signed`,
       type: "dropdown",
-      label: "1.2 Province application signed in:",
+      label: "Province application signed in:",
       options: [
         {
           value: "Alberta",

@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-replacement_heading`,
       type: "form_paragraph",
-      value: "13. Replacing and/or transferring. Complete this section if a Canada Life, London Life or Great-West Life policy is being replaced (in whole or in part), or if funds are being transferred from one."
+      value: "Replacing and/or transferring. Complete this section if a Canada Life, London Life or Great-West Life policy is being replaced (in whole or in part), or if funds are being transferred from one."
     },
     {
       id: `${draft ? "draft-" : ""}policy-replacing`,
@@ -52,7 +52,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-existing_policies`,
       type: "multi_sub_form",
-      title: "13.1 What do you want to do with the existing Canada Life, London Life or Great-West Life life insurance policies?",
+      title: "What do you want to do with the existing Canada Life, London Life or Great-West Life life insurance policies?",
       max: 2,
       button_text: "Add an existing policy",
       remove_text: "Remove",
@@ -452,7 +452,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_replacement_reason`,
       type: "radio_group",
-      title: "10.2 Why are you replacing your existing policy?",
+      title: "Why are you replacing your existing policy?",
       options: [
         {
           value: "cost",

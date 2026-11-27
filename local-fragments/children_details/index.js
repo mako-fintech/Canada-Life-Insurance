@@ -25,7 +25,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_health_heading`,
       type: "form_paragraph",
-      value: "6. Applying for child life insurance of $250,000 or less",
+      value: "Applying for child life insurance of $250,000 or less",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -40,7 +41,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_6_2`,
       type: "radio_group",
-      title: "6.2 Does any child to be covered under this policy have (or ever had) conditions such as: acquired immunodeficiency syndrome (AIDS), or a positive test for HIV, the AIDS virus; disorder of the heart and arteries; asthma; cancer; cerebral palsy; cystic fibrosis; diabetes; epilepsy; heart murmur; seizure?",
+      title: "Does any child to be covered under this policy have (or ever had) conditions such as: acquired immunodeficiency syndrome (AIDS), or a positive test for HIV, the AIDS virus; disorder of the heart and arteries; asthma; cancer; cerebral palsy; cystic fibrosis; diabetes; epilepsy; heart murmur; seizure?",
       options: [
         {
           value: "yes",
@@ -71,7 +72,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_6_3`,
       type: "radio_group",
-      title: "6.3 Was any child intended to be covered under this policy born with any other medical conditions not listed in 6.2 above?",
+      title: "Was any child intended to be covered under this policy born with any other medical conditions not listed above?",
       options: [
         {
           value: "yes",
@@ -102,7 +103,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_6_4`,
       type: "radio_group",
-      title: "6.4 Within the past 12 months has any child intended to be covered under this policy been ill for more than 10 days in a row or been hospitalized for more than 7 days in total?",
+      title: "Within the past 12 months has any child intended to be covered under this policy been ill for more than 10 days in a row or been hospitalized for more than 7 days in total?",
       options: [
         {
           value: "yes",
@@ -133,7 +134,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_health_details`,
       type: "multi_sub_form",
-      title: "6.5 Child’s health details (complete for any yes answer to 6.2 to 6.4)",
+      title: "Child’s health details (complete for any yes answer above)",
       max: 5,
       button_text: "Add details",
       remove_text: "Remove",
@@ -182,7 +183,7 @@ export default ({ fragment_params, display_if }) => {
           options: [
             {
               value: "same_as_6_1",
-              label: "Same as 6.1"
+              label: "Same as the child’s regular healthcare provider"
             },
             {
               value: "as_indicated",
@@ -254,11 +255,11 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_6_6`,
       type: "radio_group",
-      title: "6.6 Does any child intended to be covered under this policy have (or ever had) a biological immediate family member (father, mother, brothers or sisters) who was diagnosed with any of the following conditions: cancer; cystic fibrosis; diabetes; heart disease; Huntington’s chorea; muscular dystrophy; Parkinson’s disease; polycystic kidney disease; stroke; or any other hereditary diseases or disorders?",
+      title: "Does any child intended to be covered under this policy have (or ever had) a biological immediate family member (father, mother, brothers or sisters) who was diagnosed with any of the following conditions: cancer; cystic fibrosis; diabetes; heart disease; Huntington’s chorea; muscular dystrophy; Parkinson’s disease; polycystic kidney disease; stroke; or any other hereditary diseases or disorders?",
       options: [
         {
           value: "yes",
-          label: "Yes, provide details in 6.7"
+          label: "Yes, provide details below"
         },
         {
           value: "no",
@@ -285,7 +286,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_family_history`,
       type: "multi_sub_form",
-      title: "6.7 Details of the child’s biological family history",
+      title: "Details of the child’s biological family history",
       max: 6,
       button_text: "Add a family member",
       remove_text: "Remove",
@@ -409,7 +410,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_purposes`,
       type: "checkbox_group",
-      title: "6.8 Why are you applying for this child life insurance? Check all that apply:",
+      title: "Why are you applying for this child life insurance? Check all that apply:",
       options: [
         {
           value: "financial_plan",
@@ -477,7 +478,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_heading`,
       type: "form_paragraph",
-      value: "Parents or guardians of the children to be insured (9.4, 9.5, 9.9 and 9.10)",
+      value: "Parents or guardians of the children to be insured",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -492,7 +494,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parent_1_net_worth`,
       type: "currency_field",
-      label: "9.4 Personal net worth of parent or guardian 1 (assets minus liabilities)",
+      label: "Personal net worth of parent or guardian 1 (assets minus liabilities)",
       currency: "CAD",
       required_if: {
         [`${draft ? "draft-" : ""}policy-parents_combined_net_worth`]: {
@@ -557,7 +559,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_bankruptcy`,
       type: "radio_group",
-      title: "9.5 Within the past 5 years, have the parents or guardians been insolvent, applied for or declared bankruptcy, or submitted a formal consumer proposal to seek protection from creditors?",
+      title: "Within the past 5 years, have the parents or guardians been insolvent, applied for or declared bankruptcy, or submitted a formal consumer proposal to seek protection from creditors?",
       options: [
         {
           value: "yes",
@@ -727,7 +729,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_have_insurance`,
       type: "radio_group",
-      title: "9.9 For any child to be insured, do the parents also have individual life insurance in force or have any applications pending?",
+      title: "For any child to be insured, do the parents also have individual life insurance in force or have any applications pending?",
       options: [
         {
           value: "yes",
@@ -913,7 +915,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_have_siblings`,
       type: "radio_group",
-      title: "9.10 For any child to be insured, do they have brothers or sisters?",
+      title: "For any child to be insured, do they have brothers or sisters?",
       options: [
         {
           value: "yes",
@@ -1018,7 +1020,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_s15_heading`,
       type: "form_paragraph",
-      value: "15. Personal/medical information for proposed insured children. The parent or legal guardian providing this information must have sufficient knowledge of the child to give complete and accurate answers.",
+      value: "Personal/medical information for proposed insured children. The parent or legal guardian providing this information must have sufficient knowledge of the child to give complete and accurate answers.",
       display_if: {
         $and: [
           {
@@ -1278,7 +1280,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_1`,
       type: "radio_group",
-      title: "15.1 Is the parent or legal guardian, who has sufficient knowledge about the child and is providing the information, physically present as the advisor is recording all the answers to the questions?",
+      title: "Is the parent or legal guardian, who has sufficient knowledge about the child and is providing the information, physically present as the advisor is recording all the answers to the questions?",
       options: [
         {
           value: "yes",
@@ -1828,7 +1830,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_2`,
       type: "radio_group",
-      title: "15.2 Do either or both parents, or the legal guardian have any critical illness, long-term care, or any individual, association, group or other life, disability income or overhead expense insurance in force or pending?",
+      title: "Do either or both parents, or the legal guardian have any critical illness, long-term care, or any individual, association, group or other life, disability income or overhead expense insurance in force or pending?",
       options: [
         {
           value: "yes",
@@ -4793,7 +4795,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_7_1`,
       type: "radio_group",
-      title: "15.7 Does the child have any siblings?",
+      title: "Does the child have any siblings?",
       options: [
         {
           value: "yes",
@@ -6465,7 +6467,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_child_family_history`,
       type: "radio_group",
-      title: "15.20 / 16.6 Have any of the child’s biological immediate family members (father, mother, brothers or sisters) had heart disease, stroke, cancer, diabetes, kidney disease or any other hereditary disease or disorder?",
+      title: "Have any of the child’s biological immediate family members (father, mother, brothers or sisters) had heart disease, stroke, cancer, diabetes, kidney disease or any other hereditary disease or disorder?",
       options: [
         {
           value: "yes",
@@ -8024,7 +8026,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_parent_under_40`,
       type: "radio_group",
-      title: "15.21 Is either parent under age 40? If so, complete the grandparents’ family history, as it applies to the children.",
+      title: "Is either parent under age 40? If so, complete the grandparents’ family history, as it applies to the children.",
       options: [
         {
           value: "yes",
@@ -9130,7 +9132,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_child_details`,
       type: "multi_sub_form",
-      title: "15.29 More details for questions 6.2 and 15.1 through 15.28",
+      title: "More details for yes answers",
       max: 9,
       button_text: "Add details",
       remove_text: "Remove",
@@ -9807,7 +9809,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_children_purposes`,
       type: "checkbox_group",
-      title: "15.6 / 16.8 Why are you applying for this insurance for the children? Check all that apply:",
+      title: "Why are you applying for this insurance for the children? Check all that apply:",
       options: [
         {
           value: "financial_plan",

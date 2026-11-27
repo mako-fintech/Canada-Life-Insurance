@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-owner_survivorship_option`,
       type: "radio_group",
-      title: "3.3 If there will be two owners, who would you like to own the policy if one of the owners dies and an insured person is still alive?",
+      title: "If there will be two owners, who would you like to own the policy if one of the owners dies and an insured person is still alive?",
       options: [
         {
           value: "as_indicated",
@@ -127,7 +127,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-contingent_owner`,
       type: "radio_group",
-      title: "3.4 Do you want to name a contingent owner (in Quebec, subrogated owner)?",
+      title: "Do you want to name a contingent owner (in Quebec, subrogated owner)?",
       options: [
         {
           value: "yes",

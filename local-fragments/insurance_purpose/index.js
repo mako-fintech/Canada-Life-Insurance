@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-insurance_purposes`,
       type: "checkbox_group",
-      title: "9.1 Why are you applying for this life insurance? Check all that apply:",
+      title: "Why are you applying for this life insurance? Check all that apply:",
       options: [
         {
           value: "provide_income",
@@ -49,7 +49,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "buy_sell",
-          label: "Business buy/sell insurance, provide details in 9.2"
+          label: "Business buy/sell insurance, provide details below"
         },
         {
           value: "final_expenses",
@@ -138,7 +138,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-buy_sell_heading`,
       type: "form_paragraph",
-      value: "9.2 Business buy/sell",
+      value: "Business buy/sell",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         [`${draft ? "draft-" : ""}policy-insurance_purposes.buy_sell`]: "buy_sell"
       }

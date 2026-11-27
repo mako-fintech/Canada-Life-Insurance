@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}entity-type`,
       type: "radio_group",
-      title: "3.8 What kind of entity will own this policy?",
+      title: "What kind of entity will own this policy?",
       options: [
         {
           value: "corporation",
@@ -217,6 +217,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${draft ? "draft-" : ""}owner-signer_heading`,
       type: "form_paragraph",
       value: "Person authorized to sign for the entity (they receive the application to sign)",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         [`${draft ? "draft-" : ""}policy-owner_kind`]: "entity"
       }

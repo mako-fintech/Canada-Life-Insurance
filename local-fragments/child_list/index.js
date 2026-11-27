@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_heading`,
       type: "form_paragraph",
-      value: "2.15 Children to be insured, covered under a child’s term life insurance rider. A child must be age 17 or under and at least 15 days old when we issue the rider.",
+      value: "Children to be insured, covered under a child’s term life insurance rider. A child must be age 17 or under and at least 15 days old when we issue the rider.",
       display_if: {
         "context.application_form": "17-8921"
       }
@@ -88,7 +88,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_coverage_note`,
       type: "form_note",
-      value: "Section 6 applies to child coverage of $250,000 or less. For more, the child completes sections 7, 8 and 9, which this workflow doesn’t support yet.",
+      value: "This applies to child coverage of $250,000 or less. For more, the child completes additional sections of the application, which this workflow doesn’t support yet.",
       display_if: {
         $and: [
           {
@@ -103,7 +103,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-parent_of_children`,
       type: "radio_group",
-      title: "2.7 Is the first insured the parent or guardian of the children being insured? To answer questions in this application, you must have sufficient knowledge of the child.",
+      title: "Is the first insured the parent or guardian of the children being insured? To answer questions in this application, you must have sufficient knowledge of the child.",
       options: [
         {
           value: "yes",
@@ -226,6 +226,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${draft ? "draft-" : ""}child_1-heading`,
       type: "form_paragraph",
       value: "Child 1",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -483,7 +484,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_term_rider`,
       type: "radio_group",
-      title: "Include this child under the child term life insurance rider (section 5)?",
+      title: "Include this child under the child term life insurance rider?",
       options: [
         {
           value: "yes",
@@ -535,7 +536,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_ci`,
       type: "radio_group",
-      title: "Apply for critical illness insurance on this child (section 6)?",
+      title: "Apply for critical illness insurance on this child?",
       options: [
         {
           value: "yes",
@@ -681,7 +682,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_lives_with_owner`,
       type: "radio_group",
-      title: "6.4 Does the child live with the owner of the child policy?",
+      title: "Does the child live with the owner of the child policy?",
       options: [
         {
           value: "yes",
@@ -1007,7 +1008,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-provider_kind`,
       type: "radio_group",
-      title: "6.1 Is the child’s regular healthcare provider a person or a clinic?",
+      title: "Is the child’s regular healthcare provider a person or a clinic?",
       options: [
         {
           value: "person",
@@ -1339,6 +1340,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${draft ? "draft-" : ""}child_2-heading`,
       type: "form_paragraph",
       value: "Child 2",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -1588,7 +1590,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_term_rider`,
       type: "radio_group",
-      title: "Include this child under the child term life insurance rider (section 5)?",
+      title: "Include this child under the child term life insurance rider?",
       options: [
         {
           value: "yes",
@@ -1639,7 +1641,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_ci`,
       type: "radio_group",
-      title: "Apply for critical illness insurance on this child (section 6)?",
+      title: "Apply for critical illness insurance on this child?",
       options: [
         {
           value: "yes",
@@ -1782,7 +1784,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_lives_with_owner`,
       type: "radio_group",
-      title: "6.4 Does the child live with the owner of the child policy?",
+      title: "Does the child live with the owner of the child policy?",
       options: [
         {
           value: "yes",
@@ -2101,7 +2103,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-provider_same`,
       type: "radio_group",
-      title: "6.1 Name of regular healthcare provider or the clinic the child visits:",
+      title: "Name of regular healthcare provider or the clinic the child visits:",
       options: [
         {
           value: "same_as_child_1",
@@ -2525,6 +2527,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${draft ? "draft-" : ""}child_3-heading`,
       type: "form_paragraph",
       value: "Child 3",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -2766,7 +2769,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_term_rider`,
       type: "radio_group",
-      title: "Include this child under the child term life insurance rider (section 5)?",
+      title: "Include this child under the child term life insurance rider?",
       options: [
         {
           value: "yes",
@@ -2816,7 +2819,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_ci`,
       type: "radio_group",
-      title: "Apply for critical illness insurance on this child (section 6)?",
+      title: "Apply for critical illness insurance on this child?",
       options: [
         {
           value: "yes",
@@ -2956,7 +2959,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_lives_with_owner`,
       type: "radio_group",
-      title: "6.4 Does the child live with the owner of the child policy?",
+      title: "Does the child live with the owner of the child policy?",
       options: [
         {
           value: "yes",
@@ -3268,7 +3271,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-provider_same`,
       type: "radio_group",
-      title: "6.1 Name of regular healthcare provider or the clinic the child visits:",
+      title: "Name of regular healthcare provider or the clinic the child visits:",
       options: [
         {
           value: "same_as_child_1",
@@ -3683,6 +3686,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${draft ? "draft-" : ""}child_4-heading`,
       type: "form_paragraph",
       value: "Child 4",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -3916,7 +3920,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_term_rider`,
       type: "radio_group",
-      title: "Include this child under the child term life insurance rider (section 5)?",
+      title: "Include this child under the child term life insurance rider?",
       options: [
         {
           value: "yes",
@@ -3965,7 +3969,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_ci`,
       type: "radio_group",
-      title: "Apply for critical illness insurance on this child (section 6)?",
+      title: "Apply for critical illness insurance on this child?",
       options: [
         {
           value: "yes",
@@ -4102,7 +4106,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_lives_with_owner`,
       type: "radio_group",
-      title: "6.4 Does the child live with the owner of the child policy?",
+      title: "Does the child live with the owner of the child policy?",
       options: [
         {
           value: "yes",
@@ -4339,7 +4343,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_child_contact_heading`,
       type: "form_paragraph",
-      value: "6.2 Contact for the children: a parent or legal guardian with full knowledge of each child’s personal and medical information",
+      value: "Contact for the children: a parent or legal guardian with full knowledge of each child’s personal and medical information",
       display_if: {
         $and: [
           {
@@ -5391,11 +5395,11 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_child_owner`,
       type: "radio_group",
-      title: "6.3 Who will be the owner of any child policy issued?",
+      title: "Who will be the owner of any child policy issued?",
       options: [
         {
           value: "adult_insured",
-          label: "Adult insured named in 2.1"
+          label: "The adult first insured"
         },
         {
           value: "other",
@@ -5513,7 +5517,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_child_illustration_date`,
       type: "date_field",
-      label: "6.5 Product information is provided in the illustration dated",
+      label: "Product information is provided in the illustration dated",
       required: required,
       display_if: {
         $and: [
@@ -5750,7 +5754,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-provider_same`,
       type: "radio_group",
-      title: "6.1 Name of regular healthcare provider or the clinic the child visits:",
+      title: "Name of regular healthcare provider or the clinic the child visits:",
       options: [
         {
           value: "same_as_child_1",
@@ -6155,7 +6159,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_children_heading`,
       type: "form_paragraph",
-      value: "Children: the child term life insurance rider (section 5) and children’s critical illness insurance (section 6)",
+      value: "Children: the child term life insurance rider and children’s critical illness insurance",
       display_if: {
         "context.application_form": "17-8908"
       }

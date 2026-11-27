@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-waiver_insured`,
       type: "radio_group",
-      title: "2.16 Who will be insured for waiver of premium or automatic payment benefit? This person cannot be insured under the base policy and must be the person paying the premiums.",
+      title: "Who will be insured for waiver of premium or automatic payment benefit? This person cannot be insured under the base policy and must be the person paying the premiums.",
       options: [
         {
           value: "first_owner",

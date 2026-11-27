@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-employment_status`,
       type: "radio_group",
-      title: "9.3 What is your employment status?",
+      title: "What is your employment status?",
       options: [
         {
           value: "employed",
@@ -199,7 +199,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-f8_employment_heading`,
       type: "form_paragraph",
-      value: "14.10 Employment and income",
+      value: "Employment and income",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8908"
       },
@@ -838,7 +839,7 @@ export default ({ fragment_params, display_if }) => {
         }
       ],
       required: required,
-      title: "9.3 What is your employment status?",
+      title: "What is your employment status?",
       type: "radio_group",
       should_compile: (party === "investor") && (is_joint_insured),
       eim: has_eim ? {
@@ -982,15 +983,15 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "employed",
-          label: "Currently employed (including self-employed) (10.1)"
+          label: "Currently employed (including self-employed)"
         },
         {
           value: "retired",
-          label: "Retired or unemployed (10.2)"
+          label: "Retired or unemployed"
         },
         {
           value: "home",
-          label: "Stay-at-home parent/partner or student (10.3)"
+          label: "Stay-at-home parent/partner or student"
         }
       ],
       required: required,
@@ -1406,15 +1407,15 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "employed",
-          label: "Currently employed (including self-employed) (10.1)"
+          label: "Currently employed (including self-employed)"
         },
         {
           value: "retired",
-          label: "Retired or unemployed (10.2)"
+          label: "Retired or unemployed"
         },
         {
           value: "home",
-          label: "Stay-at-home parent/partner or student (10.3)"
+          label: "Stay-at-home parent/partner or student"
         }
       ],
       required: required,

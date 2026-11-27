@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-report_heading",
       type: "form_paragraph",
-      value: "16. Advisor’s report. The Advisor’s report does not form part of the application.",
+      value: "Advisor’s report. The Advisor’s report does not form part of the application.",
       display_if: {
         "context.application_form": "17-8921"
       }
@@ -54,7 +54,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_wlrp",
       type: "radio_group",
-      title: "21.10 a) Is the insurance applied for intended to form part of a wage loss replacement plan arrangement?",
+      title: "a) Is the insurance applied for intended to form part of a wage loss replacement plan arrangement?",
       options: [
         {
           value: "yes",
@@ -85,7 +85,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_wlrp_reviewed",
       type: "radio_group",
-      title: "If yes, did you review section 18, Wage loss replacement plan rider acknowledgement and agreement, with the insured?",
+      title: "If yes, did you review the Wage loss replacement plan rider acknowledgement and agreement with the insured?",
       options: [
         {
           value: "yes",
@@ -123,7 +123,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_group_other",
       type: "radio_group",
-      title: "21.10 b) Is the insurance applied for intended to form part of a group other than a wage loss replacement plan?",
+      title: "b) Is the insurance applied for intended to form part of a group other than a wage loss replacement plan?",
       options: [
         {
           value: "yes",
@@ -147,7 +147,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_group_policies",
       type: "multi_sub_form",
-      title: "21.11 Other policies or applications associated with the group",
+      title: "Other policies or applications associated with the group",
       max: 6,
       button_text: "Add a policy",
       remove_text: "Remove",
@@ -205,7 +205,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-needs_assessment",
       type: "checkbox_group",
-      title: "16.2 How did you assess the client’s insurance needs? Check all that apply:",
+      title: "How did you assess the client’s insurance needs? Check all that apply:",
       options: [
         {
           value: "product_idea",
@@ -299,7 +299,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-additional_pages",
       type: "radio_group",
-      title: "16.3 Are you attaching additional pages to this application?",
+      title: "Are you attaching additional pages to this application?",
       options: [
         {
           value: "yes",
@@ -344,7 +344,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-information_concern",
       type: "radio_group",
-      title: "16.4 Do you have a reason to believe that any information given in this application may not be true? For example, the owner answered no to third party questions but you suspect third party involvement.",
+      title: "Do you have a reason to believe that any information given in this application may not be true? For example, the owner answered no to third party questions but you suspect third party involvement.",
       options: [
         {
           value: "yes",
@@ -389,7 +389,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-related_applications_yesno",
       type: "radio_group",
-      title: "16.5 Are you submitting any other Canada Life insurance applications related to this one? For example, two separate applications for a couple or two business owners.",
+      title: "Are you submitting any other Canada Life insurance applications related to this one? For example, two separate applications for a couple or two business owners.",
       options: [
         {
           value: "yes",
@@ -478,7 +478,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-issue_together",
       type: "radio_group",
-      title: "16.6 Do you want the policies listed in 16.5 to be issued at the same time?",
+      title: "Do you want the policies listed above to be issued at the same time?",
       options: [
         {
           value: "yes",
@@ -490,7 +490,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "other",
-          label: "Other, provide special instructions in 16.10"
+          label: "Other, provide details in the special instructions question"
         }
       ],
       required: required,
@@ -513,7 +513,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_heading",
       type: "form_paragraph",
-      value: "21. Advisor’s report",
+      value: "Advisor’s report",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8908"
       }
@@ -521,7 +522,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_initiated",
       type: "checkbox_group",
-      title: "21.1 Who started negotiations for this application?",
+      title: "Who started negotiations for this application?",
       options: [
         {
           value: "advisor",
@@ -553,7 +554,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_years_known",
       type: "number_field",
-      label: "21.2 How long have you known the proposed insured(s)? Years",
+      label: "How long have you known the proposed insured(s)? Years",
       min: 0,
       required: required,
       errors: {
@@ -597,7 +598,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_needs_assessed",
       type: "radio_group",
-      title: "21.4 Did you personally assess the owner/proposed insured’s goals, needs and priorities?",
+      title: "Did you personally assess the owner/proposed insured’s goals, needs and priorities?",
       options: [
         {
           value: "yes",
@@ -716,7 +717,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_explained",
       type: "radio_group",
-      title: "21.5 Did you explain and document in the client file how the type of insurance coverage recommended meets the owner’s needs?",
+      title: "Did you explain and document in the client file how the type of insurance coverage recommended meets the owner’s needs?",
       options: [
         {
           value: "yes",
@@ -861,7 +862,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_decision",
       type: "checkbox_group",
-      title: "21.6 In your opinion, the owner’s decision was:",
+      title: "In your opinion, the owner’s decision was:",
       options: [
         {
           value: "needs_and_budget",
@@ -941,7 +942,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_other_info",
       type: "long_form_free_text_field",
-      label: "21.7 Tell us any other relevant information that may be useful in reviewing this application",
+      label: "Tell us any other relevant information that may be useful in reviewing this application",
       display_if: {
         "context.application_form": "17-8908"
       },
@@ -951,7 +952,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_1425_heading",
       type: "form_paragraph",
-      value: "14.25 Disability insurance: initial occupation class (as per the illustration or the Disability insurance advisor guide)",
+      value: "Disability insurance: initial occupation class (as per the illustration or the Disability insurance advisor guide)",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -1125,7 +1127,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: "advisor-a8908_concurrent",
       type: "radio_group",
-      title: "21.8 Concurrent applications: is any owner applying for any other insurance on one or more proposed insureds?",
+      title: "Concurrent applications: is any owner applying for any other insurance on one or more proposed insureds?",
       options: [
         {
           value: "yes",

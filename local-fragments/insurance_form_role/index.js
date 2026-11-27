@@ -16,7 +16,7 @@ export default ({ fragment_params }) => {
       id: "advisor_questions_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Questions for advisors",
       sidebar_section: "Advisor’s Report",
       sidebar_title: "Questions for advisors",
       fields: [
@@ -41,7 +41,7 @@ export default ({ fragment_params }) => {
       id: "advisor_report_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Needs assessment",
       sidebar_section: "Advisor’s Report",
       sidebar_title: "Needs assessment",
       fields: [
@@ -65,7 +65,7 @@ export default ({ fragment_params }) => {
       id: "advisor_information_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Advisor information",
       sidebar_section: "Advisor’s Report",
       sidebar_title: "Advisor information",
       fields: [
@@ -90,7 +90,7 @@ export default ({ fragment_params }) => {
       id: "advisor_exams_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Medical evidence and instructions",
       sidebar_section: "Advisor’s Report",
       sidebar_title: "Medical evidence and instructions",
       fields: [
@@ -201,7 +201,7 @@ export default ({ fragment_params }) => {
       id: "general_information_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "General Information",
       sidebar_section: "General Information",
       fields: [
         {
@@ -226,7 +226,7 @@ export default ({ fragment_params }) => {
       id: "investor_1_identity_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Identity and contact",
       sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Identity and contact",
       fields: [
@@ -268,7 +268,7 @@ export default ({ fragment_params }) => {
       id: "investor_1_background_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Language, birthplace and residency",
       sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Language, birthplace and residency",
       fields: [
@@ -310,8 +310,8 @@ export default ({ fragment_params }) => {
       id: "investor_1_employment_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Financial Information",
+      subtitle: "Employment and finances",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Employment and finances",
       fields: [
         {
@@ -352,8 +352,8 @@ export default ({ fragment_params }) => {
       id: "investor_1_insurance_history_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Financial Information",
+      subtitle: "Insurance history",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Insurance history",
       fields: [
         {
@@ -402,8 +402,8 @@ export default ({ fragment_params }) => {
       id: "investor_1_disability_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
-      sidebar_section: "Investor 1 Disability Insurance",
+      subtitle: "Occupation and duties",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Occupation and duties",
       fields: [
         {
@@ -429,8 +429,8 @@ export default ({ fragment_params }) => {
       id: "investor_1_lifestyle_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Lifestyle",
+      subtitle: "Tobacco, alcohol and drugs",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Tobacco, alcohol and drugs",
       fields: [
         {
@@ -456,8 +456,8 @@ export default ({ fragment_params }) => {
       id: "investor_1_measures_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Medical History",
+      subtitle: "Healthcare provider",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Healthcare provider",
       fields: [
         {
@@ -678,8 +678,8 @@ export default ({ fragment_params }) => {
       id: "investor_1_medical_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Medical History",
+      subtitle: "Health questions",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Health questions",
       fields: [
         {
@@ -746,8 +746,8 @@ export default ({ fragment_params }) => {
       id: "investor_1_family_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Medical History",
+      subtitle: "Build and family history",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Build and family history",
       fields: [
         {
@@ -814,8 +814,8 @@ export default ({ fragment_params }) => {
       id: "investor_1_family_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Medical History",
+      subtitle: "Build and family history",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Build and family history",
       fields: [
         {
@@ -857,7 +857,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_identity_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Identity and contact",
       sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Identity and contact",
       fields: [
@@ -899,7 +899,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_background_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Language, birthplace and residency",
       sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Language, birthplace and residency",
       fields: [
@@ -941,7 +941,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_employment_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Employment and finances",
       sidebar_section: "Investor 2 Financial Information",
       sidebar_title: "Employment and finances",
       fields: [
@@ -983,7 +983,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_insurance_history_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Insurance history",
       sidebar_section: "Investor 2 Financial Information",
       sidebar_title: "Insurance history",
       fields: [
@@ -1010,7 +1010,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_lifestyle_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Tobacco, alcohol and drugs",
       sidebar_section: "Investor 2 Lifestyle",
       sidebar_title: "Tobacco, alcohol and drugs",
       fields: [
@@ -1037,7 +1037,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_measures_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Healthcare provider",
       sidebar_section: "Investor 2 Medical History",
       sidebar_title: "Healthcare provider",
       fields: [
@@ -1259,7 +1259,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_medical_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Health questions",
       sidebar_section: "Investor 2 Medical History",
       sidebar_title: "Health questions",
       fields: [
@@ -1327,7 +1327,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_family_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Build and family history",
       sidebar_section: "Investor 2 Medical History",
       sidebar_title: "Build and family history",
       fields: [
@@ -1404,7 +1404,7 @@ export default ({ fragment_params }) => {
       id: "investor_2_family_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Build and family history",
       sidebar_section: "Investor 2 Medical History",
       sidebar_title: "Build and family history",
       fields: [
@@ -1477,7 +1477,7 @@ export default ({ fragment_params }) => {
       id: "children_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Children to be insured",
       sidebar_section: "Children",
       sidebar_title: "Children to be insured",
       fields: [
@@ -2054,7 +2054,7 @@ export default ({ fragment_params }) => {
       id: "children_details_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Children’s health",
       sidebar_section: "Children",
       sidebar_title: "Children’s health",
       fields: [
@@ -2183,9 +2183,9 @@ export default ({ fragment_params }) => {
       id: "child_1_full_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 1: personal and medical information",
       sidebar_section: "Children",
-      sidebar_title: "Child 1: section 15",
+      sidebar_title: "Child 1: personal and medical information",
       fields: [
         {
           id: "child_1-child_health_full_fragment",
@@ -2209,9 +2209,9 @@ export default ({ fragment_params }) => {
       id: "child_1_short_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 1: health information",
       sidebar_section: "Children",
-      sidebar_title: "Child 1: section 16",
+      sidebar_title: "Child 1: health information",
       fields: [
         {
           id: "child_1-child_health_short_fragment",
@@ -2336,9 +2336,9 @@ export default ({ fragment_params }) => {
       id: "child_2_full_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 2: personal and medical information",
       sidebar_section: "Children",
-      sidebar_title: "Child 2: section 15",
+      sidebar_title: "Child 2: personal and medical information",
       fields: [
         {
           id: "child_2-child_health_full_fragment",
@@ -2362,9 +2362,9 @@ export default ({ fragment_params }) => {
       id: "child_2_short_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 2: health information",
       sidebar_section: "Children",
-      sidebar_title: "Child 2: section 16",
+      sidebar_title: "Child 2: health information",
       fields: [
         {
           id: "child_2-child_health_short_fragment",
@@ -2487,9 +2487,9 @@ export default ({ fragment_params }) => {
       id: "child_3_full_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 3: personal and medical information",
       sidebar_section: "Children",
-      sidebar_title: "Child 3: section 15",
+      sidebar_title: "Child 3: personal and medical information",
       fields: [
         {
           id: "child_3-child_health_full_fragment",
@@ -2513,9 +2513,9 @@ export default ({ fragment_params }) => {
       id: "child_3_short_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 3: health information",
       sidebar_section: "Children",
-      sidebar_title: "Child 3: section 16",
+      sidebar_title: "Child 3: health information",
       fields: [
         {
           id: "child_3-child_health_short_fragment",
@@ -2636,9 +2636,9 @@ export default ({ fragment_params }) => {
       id: "child_4_full_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 4: personal and medical information",
       sidebar_section: "Children",
-      sidebar_title: "Child 4: section 15",
+      sidebar_title: "Child 4: personal and medical information",
       fields: [
         {
           id: "child_4-child_health_full_fragment",
@@ -2662,9 +2662,9 @@ export default ({ fragment_params }) => {
       id: "child_4_short_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 4: health information",
       sidebar_section: "Children",
-      sidebar_title: "Child 4: section 16",
+      sidebar_title: "Child 4: health information",
       fields: [
         {
           id: "child_4-child_health_short_fragment",
@@ -2688,7 +2688,7 @@ export default ({ fragment_params }) => {
       id: "ownership_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Owner",
       sidebar_section: "Ownership",
       sidebar_title: "Owner",
       fields: [
@@ -2911,7 +2911,7 @@ export default ({ fragment_params }) => {
       id: "owner_verification_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Owner verification",
       sidebar_section: "Ownership",
       sidebar_title: "Owner verification",
       fields: [
@@ -2997,7 +2997,7 @@ export default ({ fragment_params }) => {
       id: "insurance_purpose_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Purpose of the insurance",
       sidebar_section: "Ownership",
       sidebar_title: "Purpose of the insurance",
       fields: [
@@ -3041,7 +3041,7 @@ export default ({ fragment_params }) => {
       id: "waiver_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Waiver Benefit",
       sidebar_section: "Waiver Benefit",
       fields: [
         {
@@ -3110,7 +3110,7 @@ export default ({ fragment_params }) => {
       id: "beneficiaries_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Beneficiaries",
       sidebar_section: "Beneficiaries",
       fields: [
         {
@@ -3225,7 +3225,7 @@ export default ({ fragment_params }) => {
       id: "payment_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Premium payments",
       sidebar_section: "Payment",
       sidebar_title: "Premium payments",
       fields: [
@@ -3267,7 +3267,7 @@ export default ({ fragment_params }) => {
       id: "bank_account_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Bank account",
       sidebar_section: "Payment",
       sidebar_title: "Bank account",
       fields: [
@@ -3293,7 +3293,7 @@ export default ({ fragment_params }) => {
       id: "replacement_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Replacing a policy",
       sidebar_section: "Payment",
       sidebar_title: "Replacing a policy",
       fields: [
@@ -3335,7 +3335,7 @@ export default ({ fragment_params }) => {
       id: "temporary_insurance_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Temporary insurance",
       sidebar_section: "Payment",
       sidebar_title: "Temporary insurance",
       fields: [
@@ -3361,7 +3361,7 @@ export default ({ fragment_params }) => {
       id: "consents_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Consents and witness",
       sidebar_section: "Consents and Signing",
       sidebar_title: "Consents and witness",
       fields: [
@@ -3396,7 +3396,7 @@ export default ({ fragment_params }) => {
       id: "consents_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Consents and witness",
       sidebar_section: "Consents and Signing",
       sidebar_title: "Consents and witness",
       fields: [
@@ -3422,7 +3422,7 @@ export default ({ fragment_params }) => {
       id: "draft_general_information_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "General Information",
       sidebar_section: "General Information",
       fields: [
         {
@@ -3447,7 +3447,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_identity_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Identity and contact",
       sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Identity and contact",
       fields: [
@@ -3489,7 +3489,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_background_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Language, birthplace and residency",
       sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Language, birthplace and residency",
       fields: [
@@ -3531,8 +3531,8 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_employment_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Financial Information",
+      subtitle: "Employment and finances",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Employment and finances",
       fields: [
         {
@@ -3573,8 +3573,8 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_insurance_history_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Financial Information",
+      subtitle: "Insurance history",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Insurance history",
       fields: [
         {
@@ -3623,8 +3623,8 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_disability_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
-      sidebar_section: "Investor 1 Disability Insurance",
+      subtitle: "Occupation and duties",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Occupation and duties",
       fields: [
         {
@@ -3650,8 +3650,8 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_lifestyle_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Lifestyle",
+      subtitle: "Tobacco, alcohol and drugs",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Tobacco, alcohol and drugs",
       fields: [
         {
@@ -3677,8 +3677,8 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_measures_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Medical History",
+      subtitle: "Healthcare provider",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Healthcare provider",
       fields: [
         {
@@ -3899,8 +3899,8 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_medical_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Medical History",
+      subtitle: "Health questions",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Health questions",
       fields: [
         {
@@ -3967,8 +3967,8 @@ export default ({ fragment_params }) => {
       id: "draft_investor_1_family_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
-      sidebar_section: "Investor 1 Medical History",
+      subtitle: "Build and family history",
+      sidebar_section: "Investor 1 Personal Information",
       sidebar_title: "Build and family history",
       fields: [
         {
@@ -4010,7 +4010,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_2_identity_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Identity and contact",
       sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Identity and contact",
       fields: [
@@ -4052,7 +4052,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_2_background_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Language, birthplace and residency",
       sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Language, birthplace and residency",
       fields: [
@@ -4094,7 +4094,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_2_employment_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Employment and finances",
       sidebar_section: "Investor 2 Financial Information",
       sidebar_title: "Employment and finances",
       fields: [
@@ -4136,7 +4136,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_2_insurance_history_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Insurance history",
       sidebar_section: "Investor 2 Financial Information",
       sidebar_title: "Insurance history",
       fields: [
@@ -4163,7 +4163,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_2_lifestyle_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Tobacco, alcohol and drugs",
       sidebar_section: "Investor 2 Lifestyle",
       sidebar_title: "Tobacco, alcohol and drugs",
       fields: [
@@ -4190,7 +4190,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_2_measures_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Healthcare provider",
       sidebar_section: "Investor 2 Medical History",
       sidebar_title: "Healthcare provider",
       fields: [
@@ -4412,7 +4412,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_2_medical_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Health questions",
       sidebar_section: "Investor 2 Medical History",
       sidebar_title: "Health questions",
       fields: [
@@ -4480,7 +4480,7 @@ export default ({ fragment_params }) => {
       id: "draft_investor_2_family_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Build and family history",
       sidebar_section: "Investor 2 Medical History",
       sidebar_title: "Build and family history",
       fields: [
@@ -4553,7 +4553,7 @@ export default ({ fragment_params }) => {
       id: "draft_children_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Children to be insured",
       sidebar_section: "Children",
       sidebar_title: "Children to be insured",
       fields: [
@@ -5130,7 +5130,7 @@ export default ({ fragment_params }) => {
       id: "draft_children_details_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Children’s health",
       sidebar_section: "Children",
       sidebar_title: "Children’s health",
       fields: [
@@ -5259,9 +5259,9 @@ export default ({ fragment_params }) => {
       id: "draft_child_1_full_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 1: personal and medical information",
       sidebar_section: "Children",
-      sidebar_title: "Child 1: section 15",
+      sidebar_title: "Child 1: personal and medical information",
       fields: [
         {
           id: "draft-child_1-child_health_full_fragment",
@@ -5285,9 +5285,9 @@ export default ({ fragment_params }) => {
       id: "draft_child_1_short_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 1: health information",
       sidebar_section: "Children",
-      sidebar_title: "Child 1: section 16",
+      sidebar_title: "Child 1: health information",
       fields: [
         {
           id: "draft-child_1-child_health_short_fragment",
@@ -5412,9 +5412,9 @@ export default ({ fragment_params }) => {
       id: "draft_child_2_full_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 2: personal and medical information",
       sidebar_section: "Children",
-      sidebar_title: "Child 2: section 15",
+      sidebar_title: "Child 2: personal and medical information",
       fields: [
         {
           id: "draft-child_2-child_health_full_fragment",
@@ -5438,9 +5438,9 @@ export default ({ fragment_params }) => {
       id: "draft_child_2_short_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 2: health information",
       sidebar_section: "Children",
-      sidebar_title: "Child 2: section 16",
+      sidebar_title: "Child 2: health information",
       fields: [
         {
           id: "draft-child_2-child_health_short_fragment",
@@ -5563,9 +5563,9 @@ export default ({ fragment_params }) => {
       id: "draft_child_3_full_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 3: personal and medical information",
       sidebar_section: "Children",
-      sidebar_title: "Child 3: section 15",
+      sidebar_title: "Child 3: personal and medical information",
       fields: [
         {
           id: "draft-child_3-child_health_full_fragment",
@@ -5589,9 +5589,9 @@ export default ({ fragment_params }) => {
       id: "draft_child_3_short_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 3: health information",
       sidebar_section: "Children",
-      sidebar_title: "Child 3: section 16",
+      sidebar_title: "Child 3: health information",
       fields: [
         {
           id: "draft-child_3-child_health_short_fragment",
@@ -5712,9 +5712,9 @@ export default ({ fragment_params }) => {
       id: "draft_child_4_full_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 4: personal and medical information",
       sidebar_section: "Children",
-      sidebar_title: "Child 4: section 15",
+      sidebar_title: "Child 4: personal and medical information",
       fields: [
         {
           id: "draft-child_4-child_health_full_fragment",
@@ -5738,9 +5738,9 @@ export default ({ fragment_params }) => {
       id: "draft_child_4_short_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life, critical illness and disability insurance (17-8908)",
+      subtitle: "Child 4: health information",
       sidebar_section: "Children",
-      sidebar_title: "Child 4: section 16",
+      sidebar_title: "Child 4: health information",
       fields: [
         {
           id: "draft-child_4-child_health_short_fragment",
@@ -5764,7 +5764,7 @@ export default ({ fragment_params }) => {
       id: "draft_ownership_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Owner",
       sidebar_section: "Ownership",
       sidebar_title: "Owner",
       fields: [
@@ -5987,7 +5987,7 @@ export default ({ fragment_params }) => {
       id: "draft_owner_verification_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Owner verification",
       sidebar_section: "Ownership",
       sidebar_title: "Owner verification",
       fields: [
@@ -6073,7 +6073,7 @@ export default ({ fragment_params }) => {
       id: "draft_insurance_purpose_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Purpose of the insurance",
       sidebar_section: "Ownership",
       sidebar_title: "Purpose of the insurance",
       fields: [
@@ -6117,7 +6117,7 @@ export default ({ fragment_params }) => {
       id: "draft_waiver_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Waiver Benefit",
       sidebar_section: "Waiver Benefit",
       fields: [
         {
@@ -6186,7 +6186,7 @@ export default ({ fragment_params }) => {
       id: "draft_beneficiaries_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Beneficiaries",
       sidebar_section: "Beneficiaries",
       fields: [
         {
@@ -6301,7 +6301,7 @@ export default ({ fragment_params }) => {
       id: "draft_payment_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Premium payments",
       sidebar_section: "Payment",
       sidebar_title: "Premium payments",
       fields: [
@@ -6343,7 +6343,7 @@ export default ({ fragment_params }) => {
       id: "draft_bank_account_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Bank account",
       sidebar_section: "Payment",
       sidebar_title: "Bank account",
       fields: [
@@ -6369,7 +6369,7 @@ export default ({ fragment_params }) => {
       id: "draft_replacement_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Replacing a policy",
       sidebar_section: "Payment",
       sidebar_title: "Replacing a policy",
       fields: [
@@ -6411,7 +6411,7 @@ export default ({ fragment_params }) => {
       id: "draft_temporary_insurance_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Temporary insurance",
       sidebar_section: "Payment",
       sidebar_title: "Temporary insurance",
       fields: [
@@ -6437,7 +6437,7 @@ export default ({ fragment_params }) => {
       id: "draft_consents_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Application for life insurance (17-8921)",
+      subtitle: "Consents and witness",
       sidebar_section: "Consents and Signing",
       sidebar_title: "Consents and witness",
       fields: [

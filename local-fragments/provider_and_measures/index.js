@@ -25,7 +25,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-provider_heading`,
       type: "form_paragraph",
-      value: "8.1 Healthcare provider details",
+      value: "Healthcare provider details",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8921"
       }
@@ -197,7 +198,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-last_visit_heading`,
       type: "form_paragraph",
-      value: "8.2 Tell us about your last visit to a healthcare provider",
+      value: "Tell us about your last visit to a healthcare provider",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8921"
       }
@@ -285,7 +287,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-build_heading`,
       type: "form_paragraph",
-      value: "8.3 Height and weight",
+      value: "Height and weight",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -698,7 +701,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_54_1`,
       type: "radio_group",
-      title: "14.54 a) Are you currently pregnant?",
+      title: "a) Are you currently pregnant?",
       options: [
         {
           value: "yes",
@@ -818,7 +821,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_55`,
       type: "radio_group",
-      title: "14.55 Is a full paramedical or medical examination being completed?",
+      title: "Is a full paramedical or medical examination being completed?",
       options: [
         {
           value: "yes",
@@ -842,7 +845,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_regular_provider`,
       type: "radio_group",
-      title: "14.60 a) Do you have a regular healthcare provider or clinic?",
+      title: "a) Do you have a regular healthcare provider or clinic?",
       options: [
         {
           value: "yes",
@@ -1172,7 +1175,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_units`,
       type: "radio_group",
-      title: "14.53 a) How would you like to give your height and weight?",
+      title: "a) How would you like to give your height and weight?",
       options: [
         {
           value: "imperial",

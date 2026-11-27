@@ -25,7 +25,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-travel_heading`,
       type: "form_paragraph",
-      value: "Travel and residence (7.1 to 7.4)",
+      value: "Travel and residence",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8921"
       }
@@ -33,7 +34,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-travel_past_long`,
       type: "radio_group",
-      title: "7.1 Within the past 12 months, have you travelled or resided outside of Canada for more than six months?",
+      title: "Within the past 12 months, have you travelled or resided outside of Canada for more than six months?",
       options: [
         {
           value: "yes",
@@ -99,7 +100,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-travel_past_regions`,
       type: "radio_group",
-      title: "7.2 Within the past 12 months, have you travelled or resided outside of Canada, the U.S., the Caribbean, United Kingdom or the European Union countries for any period? Note: Although Haiti is part of the Caribbean, if you spent any time in that country, you must declare it below.",
+      title: "Within the past 12 months, have you travelled or resided outside of Canada, the U.S., the Caribbean, United Kingdom or the European Union countries for any period? Note: Although Haiti is part of the Caribbean, if you spent any time in that country, you must declare it below.",
       options: [
         {
           value: "yes",
@@ -186,7 +187,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-travel_next_long`,
       type: "radio_group",
-      title: "7.3 Within the next 12 months, do you plan to travel or reside outside of Canada for more than six months?",
+      title: "Within the next 12 months, do you plan to travel or reside outside of Canada for more than six months?",
       options: [
         {
           value: "yes",
@@ -252,7 +253,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-travel_next_regions`,
       type: "radio_group",
-      title: "7.4 Within the next 12 months, do you plan to travel or reside outside of Canada, the U.S., the Caribbean, United Kingdom or the European Union countries for any period? Note: Although Haiti is part of the Caribbean, if you plan to spend any time in that country, you must declare it below.",
+      title: "Within the next 12 months, do you plan to travel or reside outside of Canada, the U.S., the Caribbean, United Kingdom or the European Union countries for any period? Note: Although Haiti is part of the Caribbean, if you plan to spend any time in that country, you must declare it below.",
       options: [
         {
           value: "yes",
@@ -339,7 +340,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-foreign_travel_note`,
       type: "form_note",
-      value: "Foreign travel form may be required: if you answered yes to 7.1, 7.2, 7.3 or 7.4, Canada Life may ask for a customer interview, or for the Foreign travel/Residence questionnaire (form B0443A), completed outside this workflow.",
+      value: "Foreign travel form may be required: if you answered yes to any travel question above, Canada Life may ask for a customer interview, or for the Foreign travel/Residence questionnaire (form B0443A), completed outside this workflow.",
       display_if: {
         $and: [
           {
@@ -367,7 +368,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-tobacco_use`,
       type: "radio_group",
-      title: "7.5 In the past 5 years, have you used any tobacco, nicotine products including nicotine replacement therapy (gum, patches etc.), or vapour/vape products (for example e-juice, cannabis – THC and CBD)?",
+      title: "In the past 5 years, have you used any tobacco, nicotine products including nicotine replacement therapy (gum, patches etc.), or vapour/vape products (for example e-juice, cannabis – THC and CBD)?",
       options: [
         {
           value: "yes",
@@ -1206,7 +1207,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-alcohol`,
       type: "radio_group",
-      title: "7.6 Do you drink alcoholic beverages?",
+      title: "Do you drink alcoholic beverages?",
       options: [
         {
           value: "yes",
@@ -1268,7 +1269,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-cannabis`,
       type: "radio_group",
-      title: "7.7 In the past 5 years, have you used cannabis or hashish?",
+      title: "In the past 5 years, have you used cannabis or hashish?",
       options: [
         {
           value: "yes",
@@ -1376,7 +1377,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-substance_treatment`,
       type: "radio_group",
-      title: "7.8 Have you ever been treated, counselled or gone to meetings for alcohol or drug abuse?",
+      title: "Have you ever been treated, counselled or gone to meetings for alcohol or drug abuse?",
       options: [
         {
           value: "yes",
@@ -1400,7 +1401,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-substance_advice`,
       type: "radio_group",
-      title: "7.9 Has a healthcare or other professional ever recommended that you get treatment or counselling or limit the amount of alcohol or drugs you use?",
+      title: "Has a healthcare or other professional ever recommended that you get treatment or counselling or limit the amount of alcohol or drugs you use?",
       options: [
         {
           value: "yes",
@@ -1424,7 +1425,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-non_prescribed_drugs`,
       type: "radio_group",
-      title: "7.10 In the past 10 years, have you ever used any drugs or narcotics that weren’t prescribed to you (for example, cocaine, LSD, anabolic steroids or amphetamines)?",
+      title: "In the past 10 years, have you ever used any drugs or narcotics that weren’t prescribed to you (for example, cocaine, LSD, anabolic steroids or amphetamines)?",
       options: [
         {
           value: "yes",
@@ -1448,7 +1449,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-drug_alcohol_forms_note`,
       type: "form_note",
-      value: "Drug or alcohol use forms may be required: if you answered yes to 7.8, 7.9 or 7.10, Canada Life may ask for a customer interview, or for the Alcohol questionnaire (form B0430B) and/or the Drug questionnaire (form B0426A), completed outside this workflow.",
+      value: "Drug or alcohol use forms may be required: if you answered yes to any treatment, counselling or drug use question above, Canada Life may ask for a customer interview, or for the Alcohol questionnaire (form B0430B) and/or the Drug questionnaire (form B0426A), completed outside this workflow.",
       display_if: {
         $and: [
           {
@@ -1473,7 +1474,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-impaired_driving`,
       type: "radio_group",
-      title: "7.11 In the past 10 years, have you been charged or convicted of impaired driving or for refusing to give a breath sample?",
+      title: "In the past 10 years, have you been charged or convicted of impaired driving or for refusing to give a breath sample?",
       options: [
         {
           value: "yes",
@@ -1519,7 +1520,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-traffic_violations`,
       type: "radio_group",
-      title: "7.12 Other than noted in 7.11 above, in the past 3 years have you been charged or convicted for traffic violations (for example, speeding tickets), or has your driver’s licence been suspended or taken away?",
+      title: "Other than noted above, in the past 3 years have you been charged or convicted for traffic violations (for example, speeding tickets), or has your driver’s licence been suspended or taken away?",
       options: [
         {
           value: "yes",
@@ -1565,7 +1566,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-licence_heading`,
       type: "form_paragraph",
-      value: "7.13 Driver’s licence information. Complete for all yes answers in 7.11 and 7.12 or if a Motor Vehicle Report Authorization is required.",
+      value: "Driver’s licence information. Complete if you answered yes to either driving question above, or if a Motor Vehicle Report Authorization is required.",
       display_if: {
         "context.application_form": "17-8921"
       }
@@ -1575,7 +1576,7 @@ export default ({ fragment_params, display_if }) => {
       type: "free_text_field",
       label: "Your driver’s licence number",
       errors: {
-        field_required: "Required when you answer yes to 7.11 or 7.12"
+        field_required: "Required when you answer yes to either driving question"
       },
       max_length: 32,
       display_if: {
@@ -1728,7 +1729,7 @@ export default ({ fragment_params, display_if }) => {
         ]
       },
       errors: {
-        field_required: "Required when you answer yes to 7.11 or 7.12"
+        field_required: "Required when you answer yes to either driving question"
       },
       display_if: {
         "context.application_form": "17-8921"
@@ -1742,7 +1743,7 @@ export default ({ fragment_params, display_if }) => {
       label: "Date your licence was issued",
       errors: {
         invalid_value: "Enter a valid date",
-        field_required: "Required when you answer yes to 7.11 or 7.12"
+        field_required: "Required when you answer yes to either driving question"
       },
       display_if: {
         $or: [
@@ -1892,7 +1893,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_52_b_details`,
       type: "free_text_field",
-      label: "If yes to 14.52 a) and/or b): Provide details, dates and nature of offence(s), probation end-date(s) and jail sentence (include exact dates): First insured",
+      label: "If yes to either question above: provide details, dates and nature of offence(s), probation end-date(s) and jail sentence (include exact dates): First insured",
       required: required,
       display_if: {
         $and: [
@@ -1914,7 +1915,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
-      title: "If yes to 14.52 a) and/or b): provide details, dates and nature of offence(s), probation end-date(s) and jail sentence (include exact dates)",
+      title: "If yes to either question above: provide details, dates and nature of offence(s), probation end-date(s) and jail sentence (include exact dates)",
       max_length: 84,
       should_compile: !is_joint_insured,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-a8908_14_52_b_details` }] : undefined,
@@ -1923,7 +1924,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-mvr_note`,
       type: "form_note",
-      value: "Driving record form required: complete the Motor Vehicle Report Authorization outside this workflow if you answered yes to 7.11 or 7.12 and hold a licence issued by British Columbia, Manitoba, Quebec, Northwest Territories or Yukon, or if the life insurance applied for is $10 million and more ($2 million and more if you’re age 70 or older).",
+      value: "Driving record form required: complete the Motor Vehicle Report Authorization outside this workflow if you answered yes to either driving question above and hold a licence issued by British Columbia, Manitoba, Quebec, Northwest Territories or Yukon, or if the life insurance applied for is $10 million and more ($2 million and more if you’re age 70 or older).",
       display_if: {
         "context.application_form": "17-8921"
       }
@@ -1931,7 +1932,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-criminal_record`,
       type: "radio_group",
-      title: "7.14 Within the past 10 years have you been charged with or convicted of a criminal offence in or outside of Canada, or are there charges pending?",
+      title: "Within the past 10 years have you been charged with or convicted of a criminal offence in or outside of Canada, or are there charges pending?",
       options: [
         {
           value: "yes",
@@ -2107,7 +2108,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-aviation`,
       type: "radio_group",
-      title: "7.15 In the past 5 years have you flown as a pilot, student pilot or crew member of any type of aircraft, or do you plan to in the future?",
+      title: "In the past 5 years have you flown as a pilot, student pilot or crew member of any type of aircraft, or do you plan to in the future?",
       options: [
         {
           value: "yes",
@@ -2146,7 +2147,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-hazardous_activities`,
       type: "radio_group",
-      title: "7.16 In the past 2 years have you engaged in any hazardous activity, or do you plan to in the future? Examples include, but are not limited to, racing, scuba-diving, hang-gliding, parachuting, bungee-jumping, ballooning, mountain climbing, helicopter/CAT skiing, or back-country/out-of-bounds skiing/snowmobiling.",
+      title: "In the past 2 years have you engaged in any hazardous activity, or do you plan to in the future? Examples include, but are not limited to, racing, scuba-diving, hang-gliding, parachuting, bungee-jumping, ballooning, mountain climbing, helicopter/CAT skiing, or back-country/out-of-bounds skiing/snowmobiling.",
       options: [
         {
           value: "yes",
@@ -2282,7 +2283,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_tobacco`,
       type: "radio_group",
-      title: "14.47 Within the past 5 years, have you used any tobacco, nicotine products including nicotine replacement therapy (gum, patches etc.), cannabis (marijuana), hashish or vapour/vape products (for example e-juice, cannabis – THC and CBD)?",
+      title: "Within the past 5 years, have you used any tobacco, nicotine products including nicotine replacement therapy (gum, patches etc.), cannabis (marijuana), hashish or vapour/vape products (for example e-juice, cannabis – THC and CBD)?",
       options: [
         {
           value: "yes",
@@ -3222,7 +3223,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_alcohol`,
       type: "radio_group",
-      title: "14.48 a) Do you drink alcoholic beverages?",
+      title: "a) Do you drink alcoholic beverages?",
       options: [
         {
           value: "yes",
@@ -3357,7 +3358,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_49`,
       type: "radio_group",
-      title: "14.49 Within the past 5 years, have you flown, or do you expect to fly at any time in the future as a pilot, student pilot or crew member on any type of aircraft?",
+      title: "Within the past 5 years, have you flown, or do you expect to fly at any time in the future as a pilot, student pilot or crew member on any type of aircraft?",
       options: [
         {
           value: "yes",
@@ -3381,7 +3382,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_50`,
       type: "radio_group",
-      title: "14.50 Within the past 2 years, have you participated in, or do you plan to participate in, any hazardous sport, activity or hobby (e.g., racing, scuba-diving, hang-gliding, parachuting, bungee-jumping, ballooning, climbing, helicopter/CAT skiing, back- country/out-of-bounds skiing, martial arts, etc.)?",
+      title: "Within the past 2 years, have you participated in, or do you plan to participate in, any hazardous sport, activity or hobby (e.g., racing, scuba-diving, hang-gliding, parachuting, bungee-jumping, ballooning, climbing, helicopter/CAT skiing, back- country/out-of-bounds skiing, martial arts, etc.)?",
       options: [
         {
           value: "yes",
@@ -3497,7 +3498,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_licence_heading`,
       type: "form_paragraph",
-      value: "c) Because you answered yes to 14.51 a) or b), provide the following:",
+      value: "c) Because you answered yes to a) or b), provide the following:",
       display_if: {
         $and: [
           {

@@ -92,7 +92,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-f8_tax_heading`,
       type: "form_paragraph",
-      value: "Your tax residency (printed in 4.2 or 4.3 h) if you own the policy)",
+      value: "Your tax residency (printed if you own the policy)",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8908"
       }
@@ -471,7 +472,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-owner_tax_heading`,
       type: "form_paragraph",
-      value: "Your tax residency (3.6 and 3.7, printed for you if you own the policy)",
+      value: "Your tax residency (printed for you if you own the policy)",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         "context.application_form": "17-8921"
       }

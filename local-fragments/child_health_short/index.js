@@ -25,7 +25,8 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_s16_heading`,
       type: "form_paragraph",
-      value: `Section 16, short health information for child ${prefix.slice(-1)}`,
+      value: `Health information for child ${prefix.slice(-1)}`,
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -88,7 +89,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_units`,
       type: "radio_group",
-      title: `16.1 Child ${prefix.slice(-1)}: how would you like to give the child’s actual height and weight (not estimated)?`,
+      title: `Child ${prefix.slice(-1)}: how would you like to give the child’s actual height and weight (not estimated)?`,
       options: [
         {
           value: "imperial",
@@ -857,7 +858,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_3`,
       type: "radio_group",
-      title: "16.3 Have any applications for life or critical illness insurance ever been declined, postponed or modified in any way?",
+      title: "Have any applications for life or critical illness insurance ever been declined, postponed or modified in any way?",
       options: [
         {
           value: "yes",
@@ -1013,7 +1014,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_4`,
       type: "radio_group",
-      title: "16.4 Has the child been diagnosed or treated for, or had any known indication of, or undergone investigation for: asthma, the acquired immunodeficiency syndrome (AIDS) or a positive test for HIV (the virus that causes AIDS), aortic surgery, aplastic anemia, autism, bacterial meningitis, benign brain tumour, cancer, cerebral palsy, congenital heart disease, cystic fibrosis, diabetes, disorder of the arteries, epilepsy, hemophilia, heart attack,",
+      title: "Has the child been diagnosed or treated for, or had any known indication of, or undergone investigation for: asthma, the acquired immunodeficiency syndrome (AIDS) or a positive test for HIV (the virus that causes AIDS), aortic surgery, aplastic anemia, autism, bacterial meningitis, benign brain tumour, cancer, cerebral palsy, congenital heart disease, cystic fibrosis, diabetes, disorder of the arteries, epilepsy, hemophilia, heart attack,",
       options: [
         {
           value: "yes",
@@ -1169,7 +1170,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_5`,
       type: "radio_group",
-      title: "16.5 Other than previously disclosed, does the child now have any disability, disease or health problem or is the child under treatment by diet, medicine or other means or is there any reason to believe the child may not be in good health and not free from symptoms, disease or disorder?",
+      title: "Other than previously disclosed, does the child now have any disability, disease or health problem or is the child under treatment by diet, medicine or other means or is there any reason to believe the child may not be in good health and not free from symptoms, disease or disorder?",
       options: [
         {
           value: "yes",
@@ -1325,7 +1326,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_7`,
       type: "radio_group",
-      title: "16.7 Is there any intention for the child to live or travel outside of Canada and the United States within the next 12 months?",
+      title: "Is there any intention for the child to live or travel outside of Canada and the United States within the next 12 months?",
       options: [
         {
           value: "yes",

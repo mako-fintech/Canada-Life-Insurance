@@ -25,12 +25,13 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-payment_heading`,
       type: "form_paragraph",
-      value: "12. How you want to pay for the policy"
+      value: "How you want to pay for the policy",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;"
     },
     {
       id: `${draft ? "draft-" : ""}investor_1-save_age`,
       type: "radio_group",
-      title: "12.1 Do the owners want to save age? If yes, this will mean you’ll have to pay back-dated premiums. (First insured)",
+      title: "Do the owners want to save age? If yes, this will mean you’ll have to pay back-dated premiums. (First insured)",
       options: [
         {
           value: "yes",
@@ -51,7 +52,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_2-save_age`,
       type: "radio_group",
-      title: "12.1 Do the owners want to save age? (Joint insured)",
+      title: "Do the owners want to save age? (Joint insured)",
       options: [
         {
           value: "yes",
@@ -108,11 +109,11 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-initial_payment`,
       type: "radio_group",
-      title: "12.2 Are you making an initial payment with this application?",
+      title: "Are you making an initial payment with this application?",
       options: [
         {
           value: "yes",
-          label: "Yes, indicate in 12.3 how you’re paying"
+          label: "Yes, indicate below how you’re paying"
         },
         {
           value: "no",
@@ -129,7 +130,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-initial_payment_method`,
       type: "radio_group",
-      title: "12.3 How are you making the initial payment with this application? Check one:",
+      title: "How are you making the initial payment with this application? Check one:",
       options: [
         {
           value: "cheque",
@@ -137,7 +138,7 @@ export default ({ fragment_params, display_if }) => {
         },
         {
           value: "eft_12_5",
-          label: "Electronic funds transfer from the bank account listed in 12.5 or, for My Par Gift policies, Electronic Fund Transfer (EFT) One Time Payment Withdrawal Authorization (form 17-8213)"
+          label: "Electronic funds transfer from the bank account provided in this application or, for My Par Gift policies, Electronic Fund Transfer (EFT) One Time Payment Withdrawal Authorization (form 17-8213)"
         },
         {
           value: "eft_other_policy",
@@ -249,7 +250,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_initial_funding`,
       type: "checkbox_group",
-      title: "Funding from an existing policy (complete the authorization in 17.2)",
+      title: "Funding from an existing policy (complete the authorization below)",
       options: [
         {
           value: "dividends",
@@ -411,7 +412,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_transfer_which_policy`,
       type: "free_text_field",
-      label: "17.2 If two policies are listed in section 10, indicate for which one, if not for both",
+      label: "If two policies are listed, indicate for which one, if not for both",
       display_if: {
         $and: [
           {
@@ -429,7 +430,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-premium_frequency`,
       type: "radio_group",
-      title: "12.4 How do you want to pay the ongoing premiums? Check one:",
+      title: "How do you want to pay the ongoing premiums? Check one:",
       options: [
         {
           value: "annually",
@@ -460,7 +461,7 @@ export default ({ fragment_params, display_if }) => {
       options: [
         {
           value: "pad_12_5",
-          label: "Pre-authorized debit plan from the bank account listed in 12.5"
+          label: "Pre-authorized debit plan from the bank account provided in this application"
         },
         {
           value: "pad_other_policy",
@@ -541,7 +542,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-mpg_payment_method`,
       type: "radio_group",
-      title: "12.6 How do you want to pay the single premium payment? Check one:",
+      title: "How do you want to pay the single premium payment? Check one:",
       options: [
         {
           value: "cheque",
@@ -566,7 +567,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-source_of_funds`,
       type: "checkbox_group",
-      title: "12.8 Indicate the source of funds for this policy",
+      title: "Indicate the source of funds for this policy",
       options: [
         {
           value: "borrowed",

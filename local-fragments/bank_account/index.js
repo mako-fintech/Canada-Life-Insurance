@@ -25,12 +25,13 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-bank_heading`,
       type: "form_paragraph",
-      value: "12.5 Bank account details for ongoing pre-authorized debit plan and/or an initial one-time EFT payment."
+      value: "Bank account details for ongoing pre-authorized debit plan and/or an initial one-time EFT payment.",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;"
     },
     {
       id: `${draft ? "draft-" : ""}policy-bank_holder_note`,
       type: "form_note",
-      value: "The bank account holder must read the section Your payment agreement in the booklet What you need to know about your life insurance application (form 17-8942), and signs section 15 to approve the pre-authorized debit plan."
+      value: "The bank account holder must read the section Your payment agreement in the booklet What you need to know about your life insurance application (form 17-8942), and signs to approve the pre-authorized debit plan."
     },
     {
       id: `${draft ? "draft-" : ""}policy-bank_holder`,

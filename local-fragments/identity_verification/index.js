@@ -26,6 +26,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${prefix}-ownerid_heading`,
       type: "form_paragraph",
       value: "First owner",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -71,7 +72,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-id_type`,
       type: "radio_group",
-      title: "10.4 First owner: check the type of ID shown",
+      title: "First owner: check the type of ID shown",
       options: [
         {
           value: "drivers_licence",
@@ -320,6 +321,7 @@ export default ({ fragment_params, display_if }) => {
       id: `${prefix}-ownerid_heading`,
       type: "form_paragraph",
       value: "Joint owner",
+      style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
         $and: [
           {
@@ -372,7 +374,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-id_type`,
       type: "radio_group",
-      title: "10.5 Joint owner: check the type of ID shown",
+      title: "Joint owner: check the type of ID shown",
       options: [
         {
           value: "drivers_licence",

@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-consent_heading`,
       type: "form_paragraph",
-      value: "15. Consent to disclose additional information to your advisor. By signing, the insureds give consent to share additional information about them and their insurance application with the advisor, and the advisor agrees to use it only to help discuss insurance options and explain underwriting decisions."
+      value: "Consent to disclose additional information to your advisor. By signing, the insureds give consent to share additional information about them and their insurance application with the advisor, and the advisor agrees to use it only to help discuss insurance options and explain underwriting decisions."
     },
     {
       id: `${draft ? "draft-" : ""}investor_1-advisor_info_consent`,
@@ -151,7 +151,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_special_requests`,
       type: "long_form_free_text_field",
-      label: "11. Special requests (for example, different owners for each type of insurance)",
+      label: "Special requests (for example, different owners for each type of insurance)",
       display_if: {
         "context.application_form": "17-8908"
       },

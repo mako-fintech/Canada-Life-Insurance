@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-tax_resident_canada`,
       type: "radio_group",
-      title: "3.5 Is this owner a Canadian resident for income tax purposes?",
+      title: "Is this owner a Canadian resident for income tax purposes?",
       options: [
         {
           value: "yes",
@@ -58,7 +58,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-us_tax_person`,
       type: "radio_group",
-      title: "3.6 Is this owner a United States citizen or a U.S. resident for U.S. tax purposes?",
+      title: "Is this owner a United States citizen or a U.S. resident for U.S. tax purposes?",
       options: [
         {
           value: "yes",
@@ -121,7 +121,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-other_tax_residence`,
       type: "radio_group",
-      title: "3.7 Is this owner a resident for tax purposes in a country or region other than Canada or the United States?",
+      title: "Is this owner a resident for tax purposes in a country or region other than Canada or the United States?",
       options: [
         {
           value: "yes",
@@ -325,7 +325,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-tax_resident_canada`,
       type: "radio_group",
-      title: "3.5 Is this owner a Canadian resident for income tax purposes?",
+      title: "Is this owner a Canadian resident for income tax purposes?",
       options: [
         {
           value: "yes",
@@ -365,7 +365,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-us_tax_person`,
       type: "radio_group",
-      title: "3.6 Is this owner a United States citizen or a U.S. resident for U.S. tax purposes?",
+      title: "Is this owner a United States citizen or a U.S. resident for U.S. tax purposes?",
       options: [
         {
           value: "yes",
@@ -442,7 +442,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-other_tax_residence`,
       type: "radio_group",
-      title: "3.7 Is this owner a resident for tax purposes in a country or region other than Canada or the United States?",
+      title: "Is this owner a resident for tax purposes in a country or region other than Canada or the United States?",
       options: [
         {
           value: "yes",
