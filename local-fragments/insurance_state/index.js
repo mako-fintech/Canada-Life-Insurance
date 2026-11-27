@@ -47,27 +47,9 @@ export default ({ fragment_params }) => {
           }
         },
         {
-          id: "household",
-          type: "fpa_field",
-          label: "Household",
-          entity_type: "CustomEntityInstance",
-          entity_label: "Household",
-          headers: [
-            {
-              id: "entity_name",
-              label: "Household"
-            },
-            {
-              id: "household_id",
-              label: "Household ID"
-            }
-          ],
-          eager_loading: true
-        },
-        {
           id: "investor_1",
           type: "fpa_field",
-          label: "Investor A (the first person to be insured)",
+          label: "Investor 1 (the first person to be insured)",
           entity_type: "Investor",
           entity_label: "Investor 1",
           headers: [
@@ -96,6 +78,24 @@ export default ({ fragment_params }) => {
           errors: {
             field_required: "Required"
           }
+        },
+        {
+          id: "household",
+          type: "fpa_field",
+          label: "Household",
+          entity_type: "CustomEntityInstance",
+          entity_label: "Household",
+          headers: [
+            {
+              id: "entity_name",
+              label: "Household"
+            },
+            {
+              id: "household_id",
+              label: "Household ID"
+            }
+          ],
+          eager_loading: true
         },
         {
           id: "workflow_pathway",
@@ -197,8 +197,9 @@ export default ({ fragment_params }) => {
             }
           ],
           eager_loading: true,
-          required: true,
-          pre_fill_required: true,
+          required_if: {
+            second_insured: "yes"
+          },
           display_if: {
             second_insured: "yes"
           },
@@ -209,7 +210,7 @@ export default ({ fragment_params }) => {
         {
           id: "policy-plan_type",
           type: "radio_group",
-          title: "What type of life insurance policy is being applied for?",
+          title: "What type of policy is being applied for?",
           options: [
             {
               value: "term",
@@ -232,8 +233,9 @@ export default ({ fragment_params }) => {
             field_key: "policy-plan_type",
             pipeline_association_label: "Policy"
           },
-          pre_fill_required: true,
-          required: true,
+          required_if: {
+            "coverage.life": "life"
+          },
           display_if: {
             "coverage.life": "life"
           },

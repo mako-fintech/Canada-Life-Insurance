@@ -88,6 +88,7 @@ organization:
   - FEAT_POST_SUBMISSION_AUDIT_TRAIL # Shows Audit trail after each sig instead of at the end
   - EXP_CUSTOM_FRG_PDF_VIEWER # New PDF viewer in response page
   - FEAT_AUTO_FULLSIZE # Makes all reviewable_e_signature fields auto fullsize
+  - FEAT_MULTI_SIGNATURE # Applies one signature to all of a signatory's signature fields
   - EXP_REINDEX_INVESTOR_AFTER_UPDATE_NAME # Updates investor entity name if updated
   - EXP_AUTO_GEN_SIDEBAR_PAGE_NAVIGATION # Auto gen sidebar feature
   - FEAT_ENTITY_DATA_EXPORT_SK # Moves some jobs to different queue

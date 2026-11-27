@@ -35,6 +35,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-temporary_insurance_answer`,
       type: "radio_group",
+      eim: hasEim("investor_1_temporary_insurance_answer", fragment_params),
       title: "First insured: if your answer to one or more of the questions above is yes, check yes. If your answer to all is no, check no.",
       options: [
         {
@@ -56,6 +57,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_2-temporary_insurance_answer`,
       type: "radio_group",
+      eim: hasEim("investor_2_temporary_insurance_answer", fragment_params),
       title: "Joint insured: if your answer to one or more of the questions above is yes, check yes. If your answer to all is no, check no.",
       options: [
         {
@@ -80,6 +82,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-temporary_insurance_answer`,
       type: "radio_group",
+      eim: hasEim("child_1_temporary_insurance_answer", fragment_params),
       title: "Child 1: if the answer to one or more of the questions above is yes for this child, check yes. If the answer to all is no, check no.",
       options: [
         {
@@ -118,6 +121,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-temporary_insurance_answer`,
       type: "radio_group",
+      eim: hasEim("child_2_temporary_insurance_answer", fragment_params),
       title: "Child 2: if the answer to one or more of the questions above is yes for this child, check yes. If the answer to all is no, check no.",
       options: [
         {
@@ -155,6 +159,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-temporary_insurance_answer`,
       type: "radio_group",
+      eim: hasEim("child_3_temporary_insurance_answer", fragment_params),
       title: "Child 3: if the answer to one or more of the questions above is yes for this child, check yes. If the answer to all is no, check no.",
       options: [
         {
@@ -191,6 +196,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-temporary_insurance_answer`,
       type: "radio_group",
+      eim: hasEim("child_4_temporary_insurance_answer", fragment_params),
       title: "Child 4: if the answer to one or more of the questions above is yes for this child, check yes. If the answer to all is no, check no.",
       options: [
         {
@@ -242,6 +248,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_1`,
       type: "radio_group",
+      eim: hasEim("a8908_13_1", fragment_params),
       title: "Within the past 60 days, have you been admitted or been advised to be admitted to a hospital or other healthcare facility for any reason, other than pregnancy?",
       options: [
         {
@@ -273,6 +280,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_2_1`,
       type: "radio_group",
+      eim: hasEim("a8908_13_2_1", fragment_params),
       title: "Been treated for or had any indication of heart disease, stroke or cancer?",
       options: [
         {
@@ -304,6 +312,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_2_2`,
       type: "radio_group",
+      eim: hasEim("a8908_13_2_2", fragment_params),
       title: "Had any driver’s licence suspended?",
       options: [
         {
@@ -335,6 +344,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_2_3`,
       type: "radio_group",
+      eim: hasEim("a8908_13_2_3", fragment_params),
       title: "Had any application for life, disability, critical illness or long-term care insurance declined or postponed?",
       options: [
         {
@@ -366,6 +376,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_2_4`,
       type: "radio_group",
+      eim: hasEim("a8908_13_2_4", fragment_params),
       title: "Been absent from work for more than 15 consecutive days for health reasons or injury?",
       options: [
         {
@@ -397,6 +408,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_2_5`,
       type: "radio_group",
+      eim: hasEim("a8908_13_2_5", fragment_params),
       title: "Been treated for or had any indication of any disease or disorder of the back or mental health?",
       options: [
         {
@@ -428,6 +440,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_12_1`,
       type: "radio_group",
+      eim: hasEim("a8908_12_1", fragment_params),
       title: "Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
@@ -550,6 +563,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_12_2`,
       type: "radio_group",
+      eim: hasEim("a8908_12_2", fragment_params),
       title: "Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
       options: [
         {
@@ -672,6 +686,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_12_3`,
       type: "radio_group",
+      eim: hasEim("a8908_12_3", fragment_params),
       title: "Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
       options: [
         {
@@ -794,6 +809,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_12_3_details`,
       type: "free_text_field",
+      eim: hasEim("a8908_12_3_details", fragment_params),
       label: "If yes to any question above, provide name(s) of proposed insured(s) concerned",
       required: required,
       display_if: {
@@ -914,6 +930,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_13_7`,
       type: "radio_group",
+      eim: hasEim("child_1_a8908_13_7", fragment_params),
       title: "Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
       options: [
         {
@@ -966,6 +983,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_13_8`,
       type: "radio_group",
+      eim: hasEim("child_1_a8908_13_8", fragment_params),
       title: "Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
@@ -1018,6 +1036,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_13_9`,
       type: "radio_group",
+      eim: hasEim("child_1_a8908_13_9", fragment_params),
       title: "Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
       options: [
         {
@@ -1070,6 +1089,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_1-a8908_13_10`,
       type: "radio_group",
+      eim: hasEim("child_1_a8908_13_10", fragment_params),
       title: "Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
@@ -1122,6 +1142,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_13_7`,
       type: "radio_group",
+      eim: hasEim("child_2_a8908_13_7", fragment_params),
       title: "Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
       options: [
         {
@@ -1173,6 +1194,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_13_8`,
       type: "radio_group",
+      eim: hasEim("child_2_a8908_13_8", fragment_params),
       title: "Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
@@ -1224,6 +1246,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_13_9`,
       type: "radio_group",
+      eim: hasEim("child_2_a8908_13_9", fragment_params),
       title: "Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
       options: [
         {
@@ -1275,6 +1298,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_2-a8908_13_10`,
       type: "radio_group",
+      eim: hasEim("child_2_a8908_13_10", fragment_params),
       title: "Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
@@ -1326,6 +1350,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_13_7`,
       type: "radio_group",
+      eim: hasEim("child_3_a8908_13_7", fragment_params),
       title: "Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
       options: [
         {
@@ -1376,6 +1401,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_13_8`,
       type: "radio_group",
+      eim: hasEim("child_3_a8908_13_8", fragment_params),
       title: "Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
@@ -1426,6 +1452,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_13_9`,
       type: "radio_group",
+      eim: hasEim("child_3_a8908_13_9", fragment_params),
       title: "Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
       options: [
         {
@@ -1476,6 +1503,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_3-a8908_13_10`,
       type: "radio_group",
+      eim: hasEim("child_3_a8908_13_10", fragment_params),
       title: "Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
@@ -1526,6 +1554,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_13_7`,
       type: "radio_group",
+      eim: hasEim("child_4_a8908_13_7", fragment_params),
       title: "Within the past 60 days, has the child been admitted to a hospital or other healthcare facility?",
       options: [
         {
@@ -1575,6 +1604,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_13_8`,
       type: "radio_group",
+      eim: hasEim("child_4_a8908_13_8", fragment_params),
       title: "Has the child ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: any indication of loss of speech or hearing, blindness, diabetes, heart disorder, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
@@ -1624,6 +1654,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_13_9`,
       type: "radio_group",
+      eim: hasEim("child_4_a8908_13_9", fragment_params),
       title: "Has the child ever had any congenital abnormalities, hereditary disorders, or have current medical problems requiring treatment or pending investigation?",
       options: [
         {
@@ -1673,6 +1704,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}child_4-a8908_13_10`,
       type: "radio_group",
+      eim: hasEim("child_4_a8908_13_10", fragment_params),
       title: "Has the child ever had any application for life or critical illness insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {
@@ -1731,6 +1763,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-a8908_12_1`,
       type: "radio_group",
+      eim: hasEim("investor_1_a8908_12_1", fragment_params),
       title: "Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
@@ -1755,6 +1788,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-a8908_12_2`,
       type: "radio_group",
+      eim: hasEim("investor_1_a8908_12_2", fragment_params),
       title: "Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
       options: [
         {
@@ -1779,6 +1813,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_1-a8908_12_3`,
       type: "radio_group",
+      eim: hasEim("investor_1_a8908_12_3", fragment_params),
       title: "Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
       options: [
         {
@@ -1803,6 +1838,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_2-a8908_12_1`,
       type: "radio_group",
+      eim: hasEim("investor_2_a8908_12_1", fragment_params),
       title: "Within the past 12 months, have you consulted or been treated by any healthcare provider for any known or suspected heart attack, stroke, cancer or the acquired immunodeficiency syndrome (AIDS) or ever tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
@@ -1834,6 +1870,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_2-a8908_12_2`,
       type: "radio_group",
+      eim: hasEim("investor_2_a8908_12_2", fragment_params),
       title: "Within the past 30 days, have you consulted or been treated by a healthcare provider (for anything other than an uncomplicated pregnancy or any minor condition for which no follow-up visit has been arranged or contemplated)?",
       options: [
         {
@@ -1865,6 +1902,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}investor_2-a8908_12_3`,
       type: "radio_group",
+      eim: hasEim("investor_2_a8908_12_3", fragment_params),
       title: "Within the past 12 months, have you been a proposed insured under any application for life insurance that was declined or postponed?",
       options: [
         {
@@ -1896,6 +1934,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_temp_insureds_concerned`,
       type: "free_text_field",
+      eim: hasEim("a8908_temp_insureds_concerned", fragment_params),
       label: "If yes to any question above: name(s) of the proposed insured(s) concerned",
       required: required,
       display_if: {
@@ -1953,6 +1992,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_3`,
       type: "radio_group",
+      eim: hasEim("a8908_13_3", fragment_params),
       title: "Within the past 60 days, have you been admitted or been advised to be admitted to a hospital or other healthcare facility for any reason, other than pregnancy?",
       options: [
         {
@@ -1984,6 +2024,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_4`,
       type: "radio_group",
+      eim: hasEim("a8908_13_4", fragment_params),
       title: "Have you ever been treated for or had any indication of angina, abnormal ECG, transient ischemic attack (TIA), multiple sclerosis, Parkinson’s disease, Alzheimer’s disease, amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease) or motor neuron disease?",
       options: [
         {
@@ -2015,6 +2056,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_5`,
       type: "radio_group",
+      eim: hasEim("a8908_13_5", fragment_params),
       title: "Have you ever consulted a healthcare provider, received treatment or undergone tests for any of the following conditions: heart or circulatory disease, heart attack, chest pain, stroke, paralysis, blindness, diabetes, elevated blood pressure, chronic kidney disease, liver or lung disease, cancer, the acquired immunodeficiency syndrome (AIDS) or tested positive for HIV, the virus that causes AIDS?",
       options: [
         {
@@ -2046,6 +2088,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_13_6`,
       type: "radio_group",
+      eim: hasEim("a8908_13_6", fragment_params),
       title: "Have you ever been a proposed insured under any application for life, disability, critical illness or long-term care insurance that was declined, postponed or modified medically in any way, excluding any policy where all modifications have been removed?",
       options: [
         {

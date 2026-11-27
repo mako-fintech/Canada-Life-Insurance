@@ -89,6 +89,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_units`,
       type: "radio_group",
+      eim: hasEim(`${prefix}_a8908_16_units`, fragment_params),
       title: `Child ${prefix.slice(-1)}: how would you like to give the child’s actual height and weight (not estimated)?`,
       options: [
         {
@@ -168,6 +169,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_height_feet`,
       type: "number_field",
+      eim: hasEim(`${prefix}_a8908_16_height_feet`, fragment_params),
       label: "Height: feet",
       min: 0,
       max: 8,
@@ -247,6 +249,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_height_inches`,
       type: "number_field",
+      eim: hasEim(`${prefix}_a8908_16_height_inches`, fragment_params),
       label: "Height: inches",
       min: 0,
       max: 11,
@@ -326,6 +329,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_height_cm`,
       type: "number_field",
+      eim: hasEim(`${prefix}_a8908_16_height_cm`, fragment_params),
       label: "Height: centimetres",
       min: 0,
       max: 230,
@@ -405,6 +409,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_weight_lb`,
       type: "number_field",
+      eim: hasEim(`${prefix}_a8908_16_weight_lb`, fragment_params),
       label: "Weight: pounds",
       min: 0,
       max: 600,
@@ -484,6 +489,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_weight_kg`,
       type: "number_field",
+      eim: hasEim(`${prefix}_a8908_16_weight_kg`, fragment_params),
       label: "Weight: kilograms",
       min: 0,
       max: 300,
@@ -563,6 +569,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_weight_loss`,
       type: "radio_group",
+      eim: hasEim(`${prefix}_a8908_16_weight_loss`, fragment_params),
       title: "Within the past 12 months, has the child had a weight loss of more than 10 pounds (4.5 kilograms)?",
       options: [
         {
@@ -642,6 +649,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_weight_loss_details`,
       type: "free_text_field",
+      eim: hasEim(`${prefix}_a8908_16_weight_loss_details`, fragment_params),
       label: "If yes, amount and reason",
       required: required,
       display_if: {
@@ -719,6 +727,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_2_${prefix.replace("draft-", "")}_date_day`,
       type: "date_field",
+      eim: hasEim(`${prefix}_a8908_16_2_${prefix.replace("draft-", "")}_date_day`, fragment_params),
       label: `Child ${prefix.slice(-1)}: Date`,
       required: required,
       display_if: {
@@ -789,6 +798,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_2_reason_for_visit_details`,
       type: "free_text_field",
+      eim: hasEim(`${prefix}_a8908_16_2_reason_for_visit_details`, fragment_params),
       label: "Reason for visit, details of tests, results and any treatment prescribed",
       required: required,
       display_if: {
@@ -858,6 +868,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_3`,
       type: "radio_group",
+      eim: hasEim(`${prefix}_a8908_16_3`, fragment_params),
       title: "Have any applications for life or critical illness insurance ever been declined, postponed or modified in any way?",
       options: [
         {
@@ -937,6 +948,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_3_details`,
       type: "free_text_field",
+      eim: hasEim(`${prefix}_a8908_16_3_details`, fragment_params),
       label: "If yes, provide details",
       required: required,
       display_if: {
@@ -1014,6 +1026,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_4`,
       type: "radio_group",
+      eim: hasEim(`${prefix}_a8908_16_4`, fragment_params),
       title: "Has the child been diagnosed or treated for, or had any known indication of, or undergone investigation for: asthma, the acquired immunodeficiency syndrome (AIDS) or a positive test for HIV (the virus that causes AIDS), aortic surgery, aplastic anemia, autism, bacterial meningitis, benign brain tumour, cancer, cerebral palsy, congenital heart disease, cystic fibrosis, diabetes, disorder of the arteries, epilepsy, hemophilia, heart attack,",
       options: [
         {
@@ -1093,6 +1106,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_4_details`,
       type: "free_text_field",
+      eim: hasEim(`${prefix}_a8908_16_4_details`, fragment_params),
       label: "If yes, provide details",
       required: required,
       display_if: {
@@ -1170,6 +1184,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_5`,
       type: "radio_group",
+      eim: hasEim(`${prefix}_a8908_16_5`, fragment_params),
       title: "Other than previously disclosed, does the child now have any disability, disease or health problem or is the child under treatment by diet, medicine or other means or is there any reason to believe the child may not be in good health and not free from symptoms, disease or disorder?",
       options: [
         {
@@ -1249,6 +1264,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_5_details`,
       type: "free_text_field",
+      eim: hasEim(`${prefix}_a8908_16_5_details`, fragment_params),
       label: "If yes, provide details",
       required: required,
       display_if: {
@@ -1326,6 +1342,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_7`,
       type: "radio_group",
+      eim: hasEim(`${prefix}_a8908_16_7`, fragment_params),
       title: "Is there any intention for the child to live or travel outside of Canada and the United States within the next 12 months?",
       options: [
         {
@@ -1405,6 +1422,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_16_7_details`,
       type: "free_text_field",
+      eim: hasEim(`${prefix}_a8908_16_7_details`, fragment_params),
       label: "If yes, provide details",
       required: required,
       display_if: {

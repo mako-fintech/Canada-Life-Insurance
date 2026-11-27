@@ -44,6 +44,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-annual_premium_over_1500`,
       type: "radio_group",
+      eim: hasEim("waiver_annual_premium_over_1500", fragment_params),
       title: "Will the annual premium payment for this policy be over $1,500?",
       options: [
         {
@@ -79,6 +80,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-health_problem`,
       type: "radio_group",
+      eim: hasEim("waiver_health_problem", fragment_params),
       title: "Do you currently have any disability, disease or health problem?",
       options: [
         {
@@ -114,6 +116,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-serious_conditions`,
       type: "radio_group",
+      eim: hasEim("waiver_serious_conditions", fragment_params),
       title: "Do you currently have (or have you ever had) any of the following: heart disease, stroke, cancer, the acquired immunodeficiency syndrome (AIDS) or a positive test for HIV, the AIDS virus?",
       options: [
         {
@@ -149,6 +152,7 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}waiver-absent_from_work`,
       type: "radio_group",
+      eim: hasEim("waiver_absent_from_work", fragment_params),
       title: "Are you currently (or have you been within the past 12 months) absent from your regular occupation for more than 15 days in a row for health reasons?",
       options: [
         {
