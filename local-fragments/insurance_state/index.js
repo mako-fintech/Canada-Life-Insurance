@@ -197,8 +197,9 @@ export default ({ fragment_params }) => {
             }
           ],
           eager_loading: true,
-          required: true,
-          pre_fill_required: true,
+          required_if: {
+            second_insured: "yes"
+          },
           display_if: {
             second_insured: "yes"
           },
@@ -232,8 +233,9 @@ export default ({ fragment_params }) => {
             field_key: "policy-plan_type",
             pipeline_association_label: "Policy"
           },
-          pre_fill_required: true,
-          required: true,
+          required_if: {
+            "coverage.life": "life"
+          },
           display_if: {
             "coverage.life": "life"
           },
