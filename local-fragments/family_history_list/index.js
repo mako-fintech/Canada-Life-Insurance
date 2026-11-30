@@ -25,7 +25,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-family_history_before_65`,
       type: "radio_group",
-      eim: hasEim("family_history_before_65", fragment_params),
       title: "Has anyone in your biological family (father, mother, brothers or sisters) had heart disease, cancer or stroke before age 65?",
       options: [
         {
@@ -59,7 +58,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-family_history_under_70`,
       type: "radio_group",
-      eim: hasEim("family_history_under_70", fragment_params),
       title: "Has anyone in your biological family (father, mother, brothers or sisters) under age 70 ever been diagnosed with the following? • Alzheimer’s disease • Amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease) • Chronic kidney disease • Dementia • Diabetes • Huntington’s chorea • Motor neuron disease • Multiple sclerosis • Parkinson’s disease • Polycystic kidney disease • Any other hereditary disease or disorder?",
       options: [
         {
@@ -101,7 +99,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "relative",
           type: "radio_group",
-          eim: hasEim("family_history_relative", fragment_params),
           title: "Person with condition",
           options: [
             {
@@ -129,7 +126,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_diagnosed",
           type: "number_field",
-          eim: hasEim("family_history_age_diagnosed", fragment_params),
           label: "Age when diagnosed",
           min: 0,
           max: 130,
@@ -142,7 +138,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "condition",
           type: "free_text_field",
-          eim: hasEim("family_history_condition", fragment_params),
           label: "Description of the condition",
           required: required,
           errors: {
@@ -152,7 +147,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "current_age",
           type: "number_field",
-          eim: hasEim("family_history_current_age", fragment_params),
           label: "Current age, if living",
           min: 0,
           max: 130,
@@ -163,7 +157,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "death_details",
           type: "free_text_field",
-          eim: hasEim("family_history_death_details", fragment_params),
           label: "If not living, age at death and cause"
         }
       ],
@@ -204,7 +197,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_68`,
       type: "radio_group",
-      eim: hasEim("a8908_14_68", fragment_params),
       title: "Have any of your immediate family members (father, mother, brothers or sisters) had any of the following: heart disease, cancer (specify type), stroke, high blood pressure, elevated cholesterol, diabetes (specify type 1 or 2), kidney disease, Huntington’s chorea, polycystic kidney disease, amyotrophic lateral sclerosis (ALS or Lou Gehrig’s disease), motor neuron disease, Parkinson’s disease, multiple sclerosis, Alzheimer’s disease, dementia",
       options: [
         {
@@ -238,7 +230,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_69`,
       type: "radio_group",
-      eim: hasEim("a8908_14_69", fragment_params),
       title: "If yes to family history of breast or ovarian cancer above, have you seen a healthcare provider for a breast examination, mammogram or other form of surveillance?",
       options: [
         {
@@ -272,7 +263,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_69_details`,
       type: "free_text_field",
-      eim: hasEim("a8908_14_69_details", fragment_params),
       label: "If yes, provide details",
       required: required,
       display_if: {
@@ -304,7 +294,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_70`,
       type: "radio_group",
-      eim: hasEim("a8908_14_70", fragment_params),
       title: "If yes to family history of colon cancer above, have you had a colonoscopy?",
       options: [
         {
@@ -338,7 +327,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_70_details`,
       type: "free_text_field",
-      eim: hasEim("a8908_14_70_details", fragment_params),
       label: "If yes, provide details",
       required: required,
       display_if: {
@@ -378,7 +366,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "family_member",
           type: "radio_group",
-          eim: hasEim("a8908_family_14_71_family_member", fragment_params),
           title: "Family member",
           options: [
             {
@@ -406,7 +393,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_at_onset",
           type: "free_text_field",
-          eim: hasEim("a8908_family_14_71_age_at_onset", fragment_params),
           label: "Age at onset",
           required: required,
           errors: {
@@ -417,7 +403,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "conditions_full_details",
           type: "free_text_field",
-          eim: hasEim("a8908_family_14_71_conditions_full_details", fragment_params),
           label: "Conditions/full details",
           required: required,
           errors: {
@@ -427,20 +412,17 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_if_living",
           type: "free_text_field",
-          eim: hasEim("a8908_family_14_71_age_if_living", fragment_params),
           label: "Age if living",
           max_length: 6
         },
         {
           id: "cause_of_death",
           type: "free_text_field",
-          eim: hasEim("a8908_family_14_71_cause_of_death", fragment_params),
           label: "Cause of death"
         },
         {
           id: "age_at_death",
           type: "free_text_field",
-          eim: hasEim("a8908_family_14_71_age_at_death", fragment_params),
           label: "Age at death",
           max_length: 6
         }

@@ -34,7 +34,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-provider_kind`,
       type: "radio_group",
-      eim: hasEim("provider_kind", fragment_params),
       title: "Is your regular healthcare provider a person or a clinic?",
       options: [
         {
@@ -59,7 +58,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-provider_person_name`,
       type: "name_field",
-      eim: hasEim("provider_person_name", fragment_params),
       title: "Full name of your regular healthcare provider",
       label: {
         first_name: "First name",
@@ -87,7 +85,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-provider_clinic_name`,
       type: "free_text_field",
-      eim: hasEim("provider_clinic_name", fragment_params),
       label: "Name of the clinic you visit",
       required: required,
       display_if: {
@@ -110,7 +107,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-provider_type`,
       type: "radio_group",
-      eim: hasEim("provider_type", fragment_params),
       title: "Type of healthcare provider",
       options: [
         {
@@ -135,7 +131,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-provider_type_other`,
       type: "free_text_field",
-      eim: hasEim("provider_type_other", fragment_params),
       label: "Other type (specify)",
       required: required,
       display_if: {
@@ -158,7 +153,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-provider_address`,
       type: "address_field",
-      eim: hasEim("provider_address", fragment_params),
       title: "Address",
       required: required,
       errors: {
@@ -189,7 +183,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-provider_phone`,
       type: "phone_field",
-      eim: hasEim("provider_phone", fragment_params),
       label: "Phone number",
       required: required,
       errors: {
@@ -214,7 +207,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-last_visit`,
       type: "free_text_field",
-      eim: hasEim("last_visit", fragment_params),
       label: "When was your last visit?",
       required: required,
       errors: {
@@ -230,7 +222,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-last_visit_reason`,
       type: "free_text_field",
-      eim: hasEim("last_visit_reason", fragment_params),
       label: "Reason you visited",
       required: required,
       errors: {
@@ -246,7 +237,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-last_visit_details`,
       type: "free_text_field",
-      eim: hasEim("last_visit_details", fragment_params),
       label: "State the tests, results, and treatment",
       required: required,
       errors: {
@@ -262,7 +252,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-full_medical_exam`,
       type: "radio_group",
-      eim: hasEim("full_medical_exam", fragment_params),
       title: "Is a full paramedical or medical examination for age and amount being completed?",
       options: [
         {
@@ -316,7 +305,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-measurement_units`,
       type: "radio_group",
-      eim: hasEim("measurement_units", fragment_params),
       title: "How would you like to give your height and weight?",
       options: [
         {
@@ -350,7 +338,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-height_feet`,
       type: "number_field",
-      eim: hasEim("height_feet", fragment_params),
       label: "Height: feet",
       min: 0,
       max: 8,
@@ -398,7 +385,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-height_inches`,
       type: "number_field",
-      eim: hasEim("height_inches", fragment_params),
       label: "Height: inches",
       min: 0,
       max: 11,
@@ -446,7 +432,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-weight_lb`,
       type: "number_field",
-      eim: hasEim("weight_lb", fragment_params),
       label: "Weight: pounds",
       min: 0,
       max: 1000,
@@ -494,7 +479,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-height_cm`,
       type: "number_field",
-      eim: hasEim("height_cm", fragment_params),
       label: "Height: centimetres",
       min: 0,
       max: 260,
@@ -542,7 +526,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-weight_kg`,
       type: "number_field",
-      eim: hasEim("weight_kg", fragment_params),
       label: "Weight: kilograms",
       min: 0,
       max: 500,
@@ -608,7 +591,6 @@ export default ({ fragment_params, display_if }) => {
       required: required,
       title: "b) ond insured: Height: Feet",
       type: "radio_group",
-      eim: hasEim("a8908_weight_loss", fragment_params),
       should_compile: is_joint_insured,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-a8908_weight_loss` }] : undefined,
       editable: is_client ? true : undefined
@@ -616,7 +598,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_weight_loss`,
       type: "radio_group",
-      eim: hasEim("a8908_weight_loss", fragment_params),
       title: "b) Within the past 12 months, have you had a weight loss of more than 10 pounds (4.5 kilograms)?",
       options: [
         {
@@ -642,7 +623,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_weight_loss_lb`,
       type: "number_field",
-      eim: hasEim("a8908_weight_loss_lb", fragment_params),
       label: "If yes, amount: pounds",
       min: 0,
       display_if: {
@@ -671,7 +651,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_weight_loss_kg`,
       type: "number_field",
-      eim: hasEim("a8908_weight_loss_kg", fragment_params),
       label: "If yes, amount: kilograms",
       min: 0,
       display_if: {
@@ -700,7 +679,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_weight_loss_reason`,
       type: "free_text_field",
-      eim: hasEim("a8908_weight_loss_reason", fragment_params),
       label: "Reason",
       required: required,
       display_if: {
@@ -723,7 +701,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_54_1`,
       type: "radio_group",
-      eim: hasEim("a8908_14_54_1", fragment_params),
       title: "a) Are you currently pregnant?",
       options: [
         {
@@ -755,7 +732,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_54_1_details`,
       type: "date_field",
-      eim: hasEim("a8908_14_54_1_details", fragment_params),
       label: "If yes, provide due date ",
       required: required,
       display_if: {
@@ -785,7 +761,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_54_b`,
       type: "radio_group",
-      eim: hasEim("a8908_14_54_b", fragment_params),
       title: "b) Have you ever had infertility investigations or treatments, miscarriage or bleeding, preeclampsia or any other complication of pregnancy?",
       options: [
         {
@@ -817,7 +792,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_54_b_details`,
       type: "free_text_field",
-      eim: hasEim("a8908_14_54_b_details", fragment_params),
       label: "If yes, provide full details",
       required: required,
       display_if: {
@@ -847,7 +821,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_14_55`,
       type: "radio_group",
-      eim: hasEim("a8908_14_55", fragment_params),
       title: "Is a full paramedical or medical examination being completed?",
       options: [
         {
@@ -872,7 +845,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_regular_provider`,
       type: "radio_group",
-      eim: hasEim("a8908_regular_provider", fragment_params),
       title: "a) Do you have a regular healthcare provider or clinic?",
       options: [
         {
@@ -897,7 +869,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_provider_name`,
       type: "free_text_field",
-      eim: hasEim("a8908_provider_name", fragment_params),
       label: "Name of your regular healthcare provider or clinic",
       required: required,
       display_if: {
@@ -920,7 +891,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_provider_address`,
       type: "address_field",
-      eim: hasEim("a8908_provider_address", fragment_params),
       title: "Address",
       required: required,
       display_if: {
@@ -958,7 +928,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_last_provider_name`,
       type: "free_text_field",
-      eim: hasEim("a8908_last_provider_name", fragment_params),
       label: "Name of the healthcare provider or clinic you last visited",
       required: required,
       errors: {
@@ -974,7 +943,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_last_provider_address`,
       type: "address_field",
-      eim: hasEim("a8908_last_provider_address", fragment_params),
       title: "Their address",
       required: required,
       errors: {
@@ -1005,7 +973,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_last_provider_phone`,
       type: "phone_field",
-      eim: hasEim("a8908_last_provider_phone", fragment_params),
       label: "Phone number",
       required: required,
       errors: {
@@ -1021,7 +988,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_last_visit_date`,
       type: "free_text_field",
-      eim: hasEim("a8908_last_visit_date", fragment_params),
       label: "b) Date of last visit to a healthcare provider or clinic (month/year)",
       mask: "##/####",
       required: required,
@@ -1038,7 +1004,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_last_visit_reason`,
       type: "radio_group",
-      eim: hasEim("a8908_last_visit_reason", fragment_params),
       title: "What was the reason for this visit? Check one:",
       options: [
         {
@@ -1063,7 +1028,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_last_visit_reason_other`,
       type: "free_text_field",
-      eim: hasEim("a8908_last_visit_reason_other", fragment_params),
       label: "Other reason (specify)",
       required: required,
       display_if: {
@@ -1086,7 +1050,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_last_visit_details`,
       type: "free_text_field",
-      eim: hasEim("a8908_last_visit_details", fragment_params),
       label: "Provide details including diagnosis, treatment and results",
       required: required,
       errors: {
@@ -1102,7 +1065,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_records_current`,
       type: "radio_group",
-      eim: hasEim("a8908_records_current", fragment_params),
       title: "c) Are the records with your healthcare provider current and complete?",
       options: [
         {
@@ -1127,7 +1089,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_records_details`,
       type: "free_text_field",
-      eim: hasEim("a8908_records_details", fragment_params),
       label: "If no, provide details",
       required: required,
       display_if: {
@@ -1150,7 +1111,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-weight_loss`,
       type: "radio_group",
-      eim: hasEim("weight_loss", fragment_params),
       title: "In the past 12 months, have you lost more than 10 pounds (4.5 kilograms)?",
       options: [
         {
@@ -1184,7 +1144,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-weight_loss_details`,
       type: "free_text_field",
-      eim: hasEim("weight_loss_details", fragment_params),
       label: "If yes, how much and why?",
       required: required,
       display_if: {
@@ -1216,7 +1175,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${prefix}-a8908_units`,
       type: "radio_group",
-      eim: hasEim("a8908_units", fragment_params),
       title: "a) How would you like to give your height and weight?",
       options: [
         {

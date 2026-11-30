@@ -41,7 +41,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_6_2`,
       type: "radio_group",
-      eim: hasEim("children_6_2", fragment_params),
       title: "Does any child to be covered under this policy have (or ever had) conditions such as: acquired immunodeficiency syndrome (AIDS), or a positive test for HIV, the AIDS virus; disorder of the heart and arteries; asthma; cancer; cerebral palsy; cystic fibrosis; diabetes; epilepsy; heart murmur; seizure?",
       options: [
         {
@@ -73,7 +72,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_6_3`,
       type: "radio_group",
-      eim: hasEim("children_6_3", fragment_params),
       title: "Was any child intended to be covered under this policy born with any other medical conditions not listed above?",
       options: [
         {
@@ -105,7 +103,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_6_4`,
       type: "radio_group",
-      eim: hasEim("children_6_4", fragment_params),
       title: "Within the past 12 months has any child intended to be covered under this policy been ill for more than 10 days in a row or been hospitalized for more than 7 days in total?",
       options: [
         {
@@ -145,7 +142,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "question",
           type: "free_text_field",
-          eim: hasEim("children_health_details_question", fragment_params),
           label: "Question answered yes to (for example 6.2)",
           required: required,
           errors: {
@@ -156,7 +152,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "children",
           type: "checkbox_group",
-          eim: hasEim("children_health_details_children", fragment_params),
           title: "Child to be insured (check all that apply)",
           options: [
             {
@@ -184,7 +179,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "provider",
           type: "radio_group",
-          eim: hasEim("children_health_details_provider", fragment_params),
           title: "Name and address of healthcare provider",
           options: [
             {
@@ -204,7 +198,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "provider_details",
           type: "free_text_field",
-          eim: hasEim("children_health_details_provider_details", fragment_params),
           label: "Name and address of healthcare provider",
           required: required,
           display_if: {
@@ -217,7 +210,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "description",
           type: "long_form_free_text_field",
-          eim: hasEim("children_health_details_description", fragment_params),
           label: "Describe the: 1. Condition or symptoms, 2. When the symptoms first occurred, 3. The tests, results, and treatment",
           required: required,
           errors: {
@@ -263,7 +255,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_6_6`,
       type: "radio_group",
-      eim: hasEim("children_6_6", fragment_params),
       title: "Does any child intended to be covered under this policy have (or ever had) a biological immediate family member (father, mother, brothers or sisters) who was diagnosed with any of the following conditions: cancer; cystic fibrosis; diabetes; heart disease; Huntington’s chorea; muscular dystrophy; Parkinson’s disease; polycystic kidney disease; stroke; or any other hereditary diseases or disorders?",
       options: [
         {
@@ -303,7 +294,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "children",
           type: "checkbox_group",
-          eim: hasEim("children_family_history_children", fragment_params),
           title: "Child to be insured (check all that apply)",
           options: [
             {
@@ -331,7 +321,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "relative",
           type: "radio_group",
-          eim: hasEim("children_family_history_relative", fragment_params),
           title: "Person with condition",
           options: [
             {
@@ -359,7 +348,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_diagnosed",
           type: "number_field",
-          eim: hasEim("children_family_history_age_diagnosed", fragment_params),
           label: "Age when diagnosed",
           min: 0,
           max: 130,
@@ -372,7 +360,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "condition",
           type: "free_text_field",
-          eim: hasEim("children_family_history_condition", fragment_params),
           label: "Description of the condition",
           required: required,
           errors: {
@@ -382,7 +369,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "current_age",
           type: "number_field",
-          eim: hasEim("children_family_history_current_age", fragment_params),
           label: "Current age, if living",
           min: 0,
           max: 130,
@@ -393,7 +379,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "death_details",
           type: "free_text_field",
-          eim: hasEim("children_family_history_death_details", fragment_params),
           label: "If not living, age at death and cause"
         }
       ],
@@ -425,7 +410,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_purposes`,
       type: "checkbox_group",
-      eim: hasEim("children_purposes", fragment_params),
       title: "Why are you applying for this child life insurance? Check all that apply:",
       options: [
         {
@@ -465,7 +449,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_purposes_other`,
       type: "free_text_field",
-      eim: hasEim("children_purposes_other", fragment_params),
       label: "Other reason (specify)",
       required: required,
       display_if: {
@@ -576,7 +559,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_bankruptcy`,
       type: "radio_group",
-      eim: hasEim("parents_bankruptcy", fragment_params),
       title: "Within the past 5 years, have the parents or guardians been insolvent, applied for or declared bankruptcy, or submitted a formal consumer proposal to seek protection from creditors?",
       options: [
         {
@@ -608,7 +590,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_bankruptcy_details`,
       type: "free_text_field",
-      eim: hasEim("parents_bankruptcy_details", fragment_params),
       label: "If yes, provide details",
       required: required,
       display_if: {
@@ -638,7 +619,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_bankruptcy_discharged`,
       type: "radio_group",
-      eim: hasEim("parents_bankruptcy_discharged", fragment_params),
       title: "In the case of bankruptcy, has it been discharged?",
       options: [
         {
@@ -677,7 +657,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_discharge_date`,
       type: "date_field",
-      eim: hasEim("parents_discharge_date", fragment_params),
       label: "If yes, date discharged",
       required: required,
       display_if: {
@@ -714,7 +693,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_not_discharged_reason`,
       type: "free_text_field",
-      eim: hasEim("parents_not_discharged_reason", fragment_params),
       label: "If no, explain why not",
       required: required,
       display_if: {
@@ -751,7 +729,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_have_insurance`,
       type: "radio_group",
-      eim: hasEim("parents_have_insurance", fragment_params),
       title: "For any child to be insured, do the parents also have individual life insurance in force or have any applications pending?",
       options: [
         {
@@ -783,7 +760,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parent_1_policy_status`,
       type: "radio_group",
-      eim: hasEim("parent_1_policy_status", fragment_params),
       title: "Status of policy (parent or guardian 1)",
       options: [
         {
@@ -822,7 +798,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parent_1_insurance_amount`,
       type: "currency_field",
-      eim: hasEim("parent_1_insurance_amount", fragment_params),
       label: "Amount of insurance (parent or guardian 1)",
       currency: "CAD",
       required: required,
@@ -852,7 +827,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parent_2_policy_status`,
       type: "radio_group",
-      eim: hasEim("parent_2_policy_status", fragment_params),
       title: "Status of policy (parent or guardian 2)",
       options: [
         {
@@ -887,7 +861,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parent_2_insurance_amount`,
       type: "currency_field",
-      eim: hasEim("parent_2_insurance_amount", fragment_params),
       label: "Amount of insurance (parent or guardian 2)",
       currency: "CAD",
       display_if: {
@@ -913,7 +886,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-parents_no_insurance_reason`,
       type: "free_text_field",
-      eim: hasEim("parents_no_insurance_reason", fragment_params),
       label: "If no, state why not",
       required: required,
       display_if: {
@@ -943,7 +915,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-children_have_siblings`,
       type: "radio_group",
-      eim: hasEim("children_have_siblings", fragment_params),
       title: "For any child to be insured, do they have brothers or sisters?",
       options: [
         {
@@ -975,7 +946,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-siblings_same_coverage`,
       type: "radio_group",
-      eim: hasEim("siblings_same_coverage", fragment_params),
       title: "If yes, do all of the brothers and sisters have (or will they have) the same amount of insurance?",
       options: [
         {
@@ -1014,7 +984,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-siblings_coverage_reason`,
       type: "free_text_field",
-      eim: hasEim("siblings_coverage_reason", fragment_params),
       label: "If no, state why not",
       required: required,
       display_if: {
@@ -1311,7 +1280,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_1`,
       type: "radio_group",
-      eim: hasEim("a8908_15_1", fragment_params),
       title: "Is the parent or legal guardian, who has sufficient knowledge about the child and is providing the information, physically present as the advisor is recording all the answers to the questions?",
       options: [
         {
@@ -1588,7 +1556,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_1_if_no`,
       type: "free_text_field",
-      eim: hasEim("a8908_15_1_if_no", fragment_params),
       label: "If no, provide reason",
       required: required,
       display_if: {
@@ -1863,7 +1830,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_2`,
       type: "radio_group",
-      eim: hasEim("a8908_15_2", fragment_params),
       title: "Do either or both parents, or the legal guardian have any critical illness, long-term care, or any individual, association, group or other life, disability income or overhead expense insurance in force or pending?",
       options: [
         {
@@ -2140,7 +2106,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_2_if_no`,
       type: "free_text_field",
-      eim: hasEim("a8908_15_2_if_no", fragment_params),
       label: "If no, provide full details",
       required: required,
       display_if: {
@@ -2423,7 +2388,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "insured",
           type: "checkbox_group",
-          eim: hasEim("a8908_parents_insurance_insured", fragment_params),
           title: "Insured person",
           options: [
             {
@@ -2447,7 +2411,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "company",
           type: "free_text_field",
-          eim: hasEim("a8908_parents_insurance_company", fragment_params),
           label: "Name of company",
           required: required,
           errors: {
@@ -2457,7 +2420,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "type",
           type: "free_text_field",
-          eim: hasEim("a8908_parents_insurance_type", fragment_params),
           label: "Type of insurance",
           required: required,
           errors: {
@@ -2467,7 +2429,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "amount",
           type: "number_field",
-          eim: hasEim("a8908_parents_insurance_amount", fragment_params),
           label: "Amount of insurance ($)",
           min: 0,
           required: required,
@@ -2479,7 +2440,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "policy_number",
           type: "free_text_field",
-          eim: hasEim("a8908_parents_insurance_policy_number", fragment_params),
           label: "Policy number"
         }
       ],
@@ -2756,7 +2716,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_3_1`,
       type: "radio_group",
-      eim: hasEim("a8908_15_3_1", fragment_params),
       title: "Is the parent or legal guardian a Canadian citizen or permanent resident?",
       options: [
         {
@@ -3033,7 +2992,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_3_2`,
       type: "radio_group",
-      eim: hasEim("a8908_15_3_2", fragment_params),
       title: "If no, has the parent or legal guardian applied for permanent resident status? Yes, provide a copy or acknowledgement of the application and date of application: (day/month/year) No, provide full details: 15.4 Annual earned income of the parent or legal guardian ($) 15.5 Does the child have in force, pending or contemplated life or critical illness (CI) insurance? Yes, provide details below No Child: 1 2 3 4 Name of company: Canada Life Other: Type of insurance: Amount of insurance ($) (for CI, see note below) Status of policy: In force, year issued: Pending or contemplated Will coverage be changed or replaced? No Changed (provide details): Replaced (if replacing Canada Life, London Life or Great-West Life policy, provide policy number): For critical illness insurance, if the coverage amount automatically increases, provide the ultimate amount.     15. Personal/medical information for pr",
       options: [
         {
@@ -3317,7 +3275,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_3_day_month_year`,
       type: "date_field",
-      eim: hasEim("a8908_15_3_day_month_year", fragment_params),
       label: "",
       required: required,
       display_if: {
@@ -3593,7 +3550,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_3_provide_full_details`,
       type: "free_text_field",
-      eim: hasEim("a8908_15_3_provide_full_details", fragment_params),
       label: "Provide full details",
       required: required,
       display_if: {
@@ -3869,7 +3825,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_4_annual_earned_income_of`,
       type: "free_text_field",
-      eim: hasEim("a8908_15_4_annual_earned_income_of", fragment_params),
       label: "Annual earned income of the parent or legal guardian (in dollars)",
       required: required,
       display_if: {
@@ -4137,7 +4092,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_5_1`,
       type: "radio_group",
-      eim: hasEim("a8908_15_5_1", fragment_params),
       title: "Does the child have in force, pending or contemplated life or critical illness (CI) insurance? Yes, provide details below No Child: 1 2 3 4 Name of company: Canada Life Other: Type of insurance: Amount of insurance ($) (for CI, see note below) Status of policy: In force, year issued: Pending or contemplated Will coverage be changed or replaced? No Changed (provide details): Replaced (if replacing Canada Life, London Life or Great-West Life policy, provide policy number): For critical illness insurance, if the coverage amount automatically increases, provide the ultimate amount.     15. Personal/medical information for proposed insured children (continued) 15.5 (continued) Child: 1 2 3 4 Name of company: Canada Life Other: Type of insurance: Amount of insurance ($) (for CI, see note below) Status of policy: In force, year issued: Pending or contemplated Will coverage be changed or replace",
       options: [
         {
@@ -4422,7 +4376,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "which_child",
           type: "radio_group",
-          eim: hasEim("a8908_child_insurance_which_child", fragment_params),
           title: "Which child",
           options: [
             {
@@ -4450,7 +4403,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "status_of_policy",
           type: "radio_group",
-          eim: hasEim("a8908_child_insurance_status_of_policy", fragment_params),
           title: "Status of policy",
           options: [
             {
@@ -4470,7 +4422,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "year_issued",
           type: "free_text_field",
-          eim: hasEim("a8908_child_insurance_year_issued", fragment_params),
           label: "Year issued",
           required: required,
           errors: {
@@ -4481,7 +4432,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "name_of_company",
           type: "radio_group",
-          eim: hasEim("a8908_child_insurance_name_of_company", fragment_params),
           title: "Name of company",
           options: [
             {
@@ -4501,7 +4451,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "other",
           type: "free_text_field",
-          eim: hasEim("a8908_child_insurance_other", fragment_params),
           label: "Other",
           required: required,
           errors: {
@@ -4512,7 +4461,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "will_coverage_be",
           type: "radio_group",
-          eim: hasEim("a8908_child_insurance_will_coverage_be", fragment_params),
           title: "Will coverage be changed or replaced?",
           options: [
             {
@@ -4536,7 +4484,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "type_of_insurance",
           type: "free_text_field",
-          eim: hasEim("a8908_child_insurance_type_of_insurance", fragment_params),
           label: "Type of insurance",
           required: required,
           errors: {
@@ -4547,7 +4494,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "details",
           type: "free_text_field",
-          eim: hasEim("a8908_child_insurance_details", fragment_params),
           label: "Details",
           required: required,
           errors: {
@@ -4558,7 +4504,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "amount_of_insurance",
           type: "free_text_field",
-          eim: hasEim("a8908_child_insurance_amount_of_insurance", fragment_params),
           label: "Amount of insurance (in dollars): For critical illness insurance, if the coverage amount automatically increases, provide the ultimate amount",
           required: required,
           errors: {
@@ -4569,7 +4514,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "policy_number",
           type: "free_text_field",
-          eim: hasEim("a8908_child_insurance_policy_number", fragment_params),
           label: "Policy number",
           required: required,
           errors: {
@@ -4851,7 +4795,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_7_1`,
       type: "radio_group",
-      eim: hasEim("a8908_15_7_1", fragment_params),
       title: "Does the child have any siblings?",
       options: [
         {
@@ -5128,7 +5071,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_7_2`,
       type: "radio_group",
-      eim: hasEim("a8908_15_7_2", fragment_params),
       title: "Do the siblings have any critical illness or life insurance in force or pending?",
       options: [
         {
@@ -5412,7 +5354,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_7_2_if_no`,
       type: "free_text_field",
-      eim: hasEim("a8908_15_7_2_if_no", fragment_params),
       label: "If no, explain why",
       required: required,
       display_if: {
@@ -5694,7 +5635,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_7_3`,
       type: "radio_group",
-      eim: hasEim("a8908_15_7_3", fragment_params),
       title: "If yes, is the type of coverage (critical illness or life insurance) on the sibling(s) basically equal, i.e., the same face amount or premium?",
       options: [
         {
@@ -5978,7 +5918,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_7_3_details`,
       type: "free_text_field",
-      eim: hasEim("a8908_15_7_3_details", fragment_params),
       label: "If yes, provide amounts: Life insurance (in dollars)",
       required: required,
       display_if: {
@@ -6253,7 +6192,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_15_7_critical_illness_insurance_in`,
       type: "free_text_field",
-      eim: hasEim("a8908_15_7_critical_illness_insurance_in", fragment_params),
       label: "Critical illness insurance (in dollars)",
       required: required,
       display_if: {
@@ -6529,7 +6467,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_child_family_history`,
       type: "radio_group",
-      eim: hasEim("a8908_child_family_history", fragment_params),
       title: "Have any of the child’s biological immediate family members (father, mother, brothers or sisters) had heart disease, stroke, cancer, diabetes, kidney disease or any other hereditary disease or disorder?",
       options: [
         {
@@ -7266,7 +7203,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "member",
           type: "radio_group",
-          eim: hasEim("a8908_child_family_member", fragment_params),
           title: "Family member",
           options: [
             {
@@ -7294,7 +7230,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "related",
           type: "checkbox_group",
-          eim: hasEim("a8908_child_family_related", fragment_params),
           title: "Biologically related to child",
           options: [
             {
@@ -7322,7 +7257,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "condition",
           type: "free_text_field",
-          eim: hasEim("a8908_child_family_condition", fragment_params),
           label: "Conditions (full details)",
           required: required,
           errors: {
@@ -7332,7 +7266,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_onset",
           type: "number_field",
-          eim: hasEim("a8908_child_family_age_onset", fragment_params),
           label: "Age at onset",
           min: 0,
           max: 120,
@@ -7345,7 +7278,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_living",
           type: "number_field",
-          eim: hasEim("a8908_child_family_age_living", fragment_params),
           label: "Age if living",
           min: 0,
           max: 120,
@@ -7356,7 +7288,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_death",
           type: "number_field",
-          eim: hasEim("a8908_child_family_age_death", fragment_params),
           label: "Age at death",
           min: 0,
           max: 120,
@@ -7367,7 +7298,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "cause_death",
           type: "free_text_field",
-          eim: hasEim("a8908_child_family_cause_death", fragment_params),
           label: "Cause of death"
         }
       ],
@@ -8096,7 +8026,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_parent_under_40`,
       type: "radio_group",
-      eim: hasEim("a8908_parent_under_40", fragment_params),
       title: "Is either parent under age 40? If so, complete the grandparents’ family history, as it applies to the children.",
       options: [
         {
@@ -8607,7 +8536,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "member",
           type: "radio_group",
-          eim: hasEim("a8908_child_grandparents_member", fragment_params),
           title: "Family member",
           options: [
             {
@@ -8635,7 +8563,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "related",
           type: "checkbox_group",
-          eim: hasEim("a8908_child_grandparents_related", fragment_params),
           title: "Biologically related to child",
           options: [
             {
@@ -8663,7 +8590,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "condition",
           type: "free_text_field",
-          eim: hasEim("a8908_child_grandparents_condition", fragment_params),
           label: "Conditions (full details)",
           required: true,
           errors: {
@@ -8673,7 +8599,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_onset",
           type: "number_field",
-          eim: hasEim("a8908_child_grandparents_age_onset", fragment_params),
           label: "Age at onset",
           min: 0,
           max: 120,
@@ -8686,7 +8611,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_living",
           type: "number_field",
-          eim: hasEim("a8908_child_grandparents_age_living", fragment_params),
           label: "Age if living",
           min: 0,
           max: 120,
@@ -8697,7 +8621,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "age_death",
           type: "number_field",
-          eim: hasEim("a8908_child_grandparents_age_death", fragment_params),
           label: "Age at death",
           min: 0,
           max: 120,
@@ -8708,7 +8631,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "cause_death",
           type: "free_text_field",
-          eim: hasEim("a8908_child_grandparents_cause_death", fragment_params),
           label: "Cause of death"
         }
       ],
@@ -9218,7 +9140,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "which_child",
           type: "radio_group",
-          eim: hasEim("a8908_child_details_which_child", fragment_params),
           title: "Which child",
           options: [
             {
@@ -9246,7 +9167,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "question_number",
           type: "free_text_field",
-          eim: hasEim("a8908_child_details_question_number", fragment_params),
           label: "Question number",
           required: true,
           errors: {
@@ -9256,7 +9176,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "details",
           type: "free_text_field",
-          eim: hasEim("a8908_child_details_details", fragment_params),
           label: "Details",
           required: true,
           errors: {
@@ -9266,7 +9185,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "which_child_10",
           type: "radio_group",
-          eim: hasEim("a8908_child_details_which_child_10", fragment_params),
           title: "Which child (10)",
           options: [
             {
@@ -9294,7 +9212,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "question_number_10",
           type: "free_text_field",
-          eim: hasEim("a8908_child_details_question_number_10", fragment_params),
           label: "Question number (10)",
           required: true,
           errors: {
@@ -9304,7 +9221,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "details_10",
           type: "free_text_field",
-          eim: hasEim("a8908_child_details_details_10", fragment_params),
           label: "Details (10)",
           required: true,
           errors: {
@@ -9314,7 +9230,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "which_child_11",
           type: "radio_group",
-          eim: hasEim("a8908_child_details_which_child_11", fragment_params),
           title: "Which child (11)",
           options: [
             {
@@ -9342,7 +9257,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "question_number_11",
           type: "free_text_field",
-          eim: hasEim("a8908_child_details_question_number_11", fragment_params),
           label: "Question number (11)",
           required: true,
           errors: {
@@ -9352,7 +9266,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "details_11",
           type: "free_text_field",
-          eim: hasEim("a8908_child_details_details_11", fragment_params),
           label: "Details (11)",
           required: true,
           errors: {
@@ -9362,7 +9275,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "which_child_12",
           type: "radio_group",
-          eim: hasEim("a8908_child_details_which_child_12", fragment_params),
           title: "Which child (12)",
           options: [
             {
@@ -9390,7 +9302,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "question_number_12",
           type: "free_text_field",
-          eim: hasEim("a8908_child_details_question_number_12", fragment_params),
           label: "Question number (12)",
           required: true,
           errors: {
@@ -9400,7 +9311,6 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "details_12",
           type: "free_text_field",
-          eim: hasEim("a8908_child_details_details_12", fragment_params),
           label: "Details (12)",
           required: true,
           errors: {
@@ -9899,7 +9809,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_children_purposes`,
       type: "checkbox_group",
-      eim: hasEim("a8908_children_purposes", fragment_params),
       title: "Why are you applying for this insurance for the children? Check all that apply:",
       options: [
         {
@@ -10636,7 +10545,6 @@ export default ({ fragment_params, display_if }) => {
     {
       id: `${draft ? "draft-" : ""}policy-a8908_children_purposes_other`,
       type: "free_text_field",
-      eim: hasEim("a8908_children_purposes_other", fragment_params),
       label: "Other purpose (specify)",
       required: required,
       display_if: {
