@@ -942,7 +942,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Employment and finances",
-      sidebar_section: "Investor 2 Financial Information",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Employment and finances",
       fields: [
         {
@@ -984,7 +984,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Insurance history",
-      sidebar_section: "Investor 2 Financial Information",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Insurance history",
       fields: [
         {
@@ -1011,7 +1011,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Tobacco, alcohol and drugs",
-      sidebar_section: "Investor 2 Lifestyle",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Tobacco, alcohol and drugs",
       fields: [
         {
@@ -1038,7 +1038,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Healthcare provider",
-      sidebar_section: "Investor 2 Medical History",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Healthcare provider",
       fields: [
         {
@@ -1260,7 +1260,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Health questions",
-      sidebar_section: "Investor 2 Medical History",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Health questions",
       fields: [
         {
@@ -1328,7 +1328,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Build and family history",
-      sidebar_section: "Investor 2 Medical History",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Build and family history",
       fields: [
         {
@@ -1405,7 +1405,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Build and family history",
-      sidebar_section: "Investor 2 Medical History",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Build and family history",
       fields: [
         {
@@ -4095,7 +4095,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Employment and finances",
-      sidebar_section: "Investor 2 Financial Information",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Employment and finances",
       fields: [
         {
@@ -4137,7 +4137,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Insurance history",
-      sidebar_section: "Investor 2 Financial Information",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Insurance history",
       fields: [
         {
@@ -4164,7 +4164,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Tobacco, alcohol and drugs",
-      sidebar_section: "Investor 2 Lifestyle",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Tobacco, alcohol and drugs",
       fields: [
         {
@@ -4191,7 +4191,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Healthcare provider",
-      sidebar_section: "Investor 2 Medical History",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Healthcare provider",
       fields: [
         {
@@ -4413,7 +4413,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Health questions",
-      sidebar_section: "Investor 2 Medical History",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Health questions",
       fields: [
         {
@@ -4481,7 +4481,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Build and family history",
-      sidebar_section: "Investor 2 Medical History",
+      sidebar_section: "Investor 2 Personal Information",
       sidebar_title: "Build and family history",
       fields: [
         {
