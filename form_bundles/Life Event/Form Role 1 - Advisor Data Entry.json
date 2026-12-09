@@ -1,0 +1,10 @@
+[
+  {
+    "id": "data_entry_fragment",
+    "type": "fragment_inclusion",
+    "fragment_name": "local-fragments/life_event_form_role",
+    "fragment_params": {
+      "role_key": "data_entry"
+    }
+  }
+]

@@ -1,0 +1,310 @@
+/**
+ * The Life Event data entry pages (Advisor Data Entry, or Investor 1 when client-led) and Investor 1's signature,
+ * built from the Life Event fragment and the onboarding's shared fragments.
+ *
+ * fragment_params:
+ *
+ * @param {String} role_key - data_entry or investor_1
+ */
+import { removeShouldCompile } from "fragment-utils/removeShouldCompile/index.js";
+
+export default ({ fragment_params }) => {
+  const { role_key } = fragment_params;
+  const is_client = role_key === "investor_1";
+
+  let pages = [
+    {
+      id: "investor_1_entry_jump",
+      type: "jump",
+      branches: [
+        {
+          condition: {
+            "context.advisor_or_client_driven": "client_led"
+          },
+          next: "life_event_page"
+        },
+        {
+          next: "investor_1_signing_location_page"
+        }
+      ],
+      should_compile: role_key === "investor_1"
+    },
+    {
+      id: "life_event_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Life event update for {context.investor_1-record_name.first_name} {context.investor_1-record_name.last_name}",
+      sidebar_section: "Life Event",
+      sidebar_title: "Life event details",
+      fields: [
+        {
+          id: "life_event-details_event_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/life_event_details",
+          fragment_params: {
+            pipeline: "Investor 1",
+            eim_prefix: "investor",
+            has_eim: true,
+            required: true,
+            key: "event"
+          }
+        }
+      ],
+      next: "contact_jump"
+    },
+    {
+      id: "contact_jump",
+      type: "jump",
+      branches: [
+        {
+          condition: {
+            "life_event-contact_change": "yes"
+          },
+          next: "contact_page"
+        },
+        {
+          next: "policy_page"
+        }
+      ]
+    },
+    {
+      id: "contact_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Contact information",
+      sidebar_section: "Life Event",
+      sidebar_title: "Contact information",
+      fields: [
+        {
+          id: "investor_1-contact_information_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/contact_information",
+          fragment_params: {
+            prefix: "investor_1",
+            pipeline: "Investor 1",
+            eim_prefix: "investor",
+            has_eim: true,
+            required: true,
+            draft: false,
+            is_client: is_client,
+            is_joint_insured: false
+          }
+        }
+      ],
+      next: "policy_page"
+    },
+    {
+      id: "policy_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Policy review",
+      sidebar_section: "Policy",
+      sidebar_title: "Policy review",
+      fields: [
+        {
+          id: "life_event-details_policy_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/life_event_details",
+          fragment_params: {
+            pipeline: "Investor 1",
+            eim_prefix: "investor",
+            has_eim: true,
+            required: true,
+            key: "policy"
+          }
+        }
+      ],
+      next: "beneficiaries_jump"
+    },
+    {
+      id: "beneficiaries_jump",
+      type: "jump",
+      branches: [
+        {
+          condition: {
+            "life_event-beneficiary_change": "yes"
+          },
+          next: "beneficiaries_page"
+        },
+        {
+          next: role_key === "data_entry" ? "life_event_review_page" : "investor_1_signing_location_page"
+        }
+      ]
+    },
+    {
+      id: "beneficiaries_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Beneficiaries",
+      sidebar_section: "Policy",
+      sidebar_title: "Beneficiaries",
+      fields: [
+        {
+          id: "policy-beneficiary_options_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/beneficiary_options",
+          fragment_params: {
+            prefix: "policy",
+            pipeline: "Policy",
+            eim_prefix: "policy",
+            has_eim: true,
+            required: true,
+            draft: false,
+            is_client: is_client
+          }
+        },
+        {
+          id: "policy-beneficiary_list_primary_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/beneficiary_list",
+          fragment_params: {
+            prefix: "policy",
+            pipeline: "Policy",
+            eim_prefix: "policy",
+            has_eim: true,
+            required: true,
+            draft: false,
+            is_client: is_client,
+            key: "primary"
+          }
+        },
+        {
+          id: "policy-beneficiary_list_contingent_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/beneficiary_list",
+          fragment_params: {
+            prefix: "policy",
+            pipeline: "Policy",
+            eim_prefix: "policy",
+            has_eim: true,
+            required: true,
+            draft: false,
+            is_client: is_client,
+            key: "contingent"
+          }
+        },
+        {
+          id: "policy-beneficiary_list_add_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/beneficiary_list",
+          fragment_params: {
+            prefix: "policy",
+            pipeline: "Policy",
+            eim_prefix: "policy",
+            has_eim: true,
+            required: true,
+            draft: false,
+            is_client: is_client,
+            key: "add"
+          }
+        },
+        {
+          id: "policy-beneficiary_list_rider_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/beneficiary_list",
+          fragment_params: {
+            prefix: "policy",
+            pipeline: "Policy",
+            eim_prefix: "policy",
+            has_eim: true,
+            required: true,
+            draft: false,
+            is_client: is_client,
+            key: "rider"
+          }
+        },
+        {
+          id: "policy-beneficiary_list_ul_account_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/beneficiary_list",
+          fragment_params: {
+            prefix: "policy",
+            pipeline: "Policy",
+            eim_prefix: "policy",
+            has_eim: true,
+            required: true,
+            draft: false,
+            is_client: is_client,
+            key: "ul_account"
+          }
+        },
+        {
+          id: "trustee-person_identity_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/person_identity",
+          fragment_params: {
+            prefix: "trustee",
+            party: "trustee",
+            pipeline: "Policy",
+            eim_prefix: "policy",
+            has_eim: true,
+            required: true,
+            draft: false,
+            is_client: is_client
+          }
+        }
+      ],
+      next: role_key === "data_entry" ? "life_event_review_page" : "investor_1_signing_location_page"
+    },
+    {
+      id: "life_event_review_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Advisor Data Entry Review",
+      sidebar_section: "Advisor Data Entry Review",
+      fullsize: true,
+      fields: [
+        {
+          id: "review",
+          type: "data_injector",
+          value: "Internal"
+        },
+        {
+          id: "advisor_entry-review_note",
+          type: "form_paragraph",
+          value: "Review the update. Your confirmation sends it to the client to review and sign."
+        },
+        {
+          id: "advisor_entry-sig",
+          type: "reviewable_e_signature",
+          apply_all: false,
+          display_if: {
+            review: "Internal"
+          },
+          date_format: {
+            day: "D",
+            month: "M",
+            year: "YYYY",
+            year_2_digits: "YY",
+            month_word: "MMMM",
+            day_mmm_year: "DD/MMM/YYYY",
+            day_month_year: "DD/MM/YYYY",
+            month_day_year: "MM/DD/YYYY",
+            year_month_day: "YYYY/MM/DD",
+            year_month_day_time: "YYYY/MM/DD h:mm",
+            date_formatter: "YYYY-MM-DD",
+            "month-day-year": "MM-DD-YYYY",
+            month_word_day_year: "MMMM/D/YYYY"
+          },
+          required: true,
+          errors: {
+            field_required: "Required"
+          }
+        }
+      ],
+      should_compile: role_key === "data_entry"
+    },
+    {
+      id: "investor_1-review_and_sign_fragment",
+      type: "fragment_inclusion",
+      fragment_name: "local-fragments/review_and_sign",
+      fragment_params: {
+        role_key: "investor_1"
+      },
+      should_compile: role_key === "investor_1"
+    }
+  ].filter(({ should_compile }) => should_compile || should_compile === undefined);
+
+  removeShouldCompile(pages);
+  return pages;
+};

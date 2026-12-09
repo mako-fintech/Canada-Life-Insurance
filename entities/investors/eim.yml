@@ -598,3 +598,19 @@
   first_name_field: false
   last_name_field: false
   entity_name_field: false
+- field_key: investor-marital_status_effective_date
+  field_label: Investor Marital status effective date
+  entity_type: Investor
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-spouse_investor_id
+  field_label: Investor Spouse investor id
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
