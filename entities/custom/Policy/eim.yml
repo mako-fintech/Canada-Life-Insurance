@@ -2614,3 +2614,43 @@
   first_name_field: false
   last_name_field: false
   entity_name_field: false
+- field_key: policy-a8908_add_rider
+  field_label: Policy A8908 add rider
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_1_a8908_term_rider
+  field_label: Policy Child 1 a8908 term rider
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_2_a8908_term_rider
+  field_label: Policy Child 2 a8908 term rider
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_3_a8908_term_rider
+  field_label: Policy Child 3 a8908 term rider
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-child_4_a8908_term_rider
+  field_label: Policy Child 4 a8908 term rider
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false

@@ -530,6 +530,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: hasEim("child_1_a8908_term_rider", fragment_params),
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-child_1-a8908_term_rider` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -1635,6 +1636,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: hasEim("child_2_a8908_term_rider", fragment_params),
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-child_2-a8908_term_rider` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -2813,6 +2815,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: hasEim("child_3_a8908_term_rider", fragment_params),
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-child_3-a8908_term_rider` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -3963,6 +3966,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: hasEim("child_4_a8908_term_rider", fragment_params),
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-child_4-a8908_term_rider` }] : undefined,
       editable: is_client ? true : undefined
     },

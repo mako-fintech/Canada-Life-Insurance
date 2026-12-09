@@ -1,6 +1,8 @@
 /**
  * The Life Event data entry pages (Advisor Data Entry, or Investor 1 when client-led) and Investor 1's signature,
- * built from the Life Event fragment and the onboarding's shared fragments.
+ * built from the Life Event fragment and the onboarding's shared fragments. The beneficiaries page copies the
+ * policy's rider answers (accidental death rider, children and child term riders) from the launch form, under the
+ * ids the shared beneficiary lists read, so the rider beneficiary lists show for policies that have them.
  *
  * fragment_params:
  *
@@ -139,6 +141,97 @@ export default ({ fragment_params }) => {
       sidebar_section: "Policy",
       sidebar_title: "Beneficiaries",
       fields: [
+        {
+          id: "policy-a8908_add_rider",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            value: "context.policy-a8908_add_rider_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';",
+            onUpdated: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';"
+          }
+        },
+        {
+          id: "policy-children_added",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            value: "context.policy-children_added_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';",
+            onUpdated: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';"
+          }
+        },
+        {
+          id: "policy-children_count",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            value: "context.policy-children_count_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';",
+            onUpdated: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';"
+          }
+        },
+        {
+          id: "child_1-a8908_term_rider",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            value: "context.child_1-a8908_term_rider_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';",
+            onUpdated: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';"
+          }
+        },
+        {
+          id: "child_2-a8908_term_rider",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            value: "context.child_2-a8908_term_rider_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';",
+            onUpdated: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';"
+          }
+        },
+        {
+          id: "child_3-a8908_term_rider",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            value: "context.child_3-a8908_term_rider_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';",
+            onUpdated: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';"
+          }
+        },
+        {
+          id: "child_4-a8908_term_rider",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            value: "context.child_4-a8908_term_rider_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';",
+            onUpdated: "inputData = inputData || {}; return inputData.value ? String(inputData.value) : '';"
+          }
+        },
         {
           id: "policy-beneficiary_options_fragment",
           type: "fragment_inclusion",

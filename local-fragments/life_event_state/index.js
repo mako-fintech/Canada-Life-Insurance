@@ -1,7 +1,7 @@
 /**
- * The Life Event launch form: client, policy, spouse and household selections, the life event,
- * who completes the update, and the policy context the shared beneficiary fragments read
- * (coverage, policy-plan_type, second_insured, application_form), taken from the picked Policy.
+ * The Life Event launch form: client, policy, spouse and household selections, the life events (several
+ * can be checked), who completes the update, and the policy context the shared beneficiary fragments read
+ * (coverage, policy-plan_type, second_insured, application_form and the rider answers), taken from the picked Policy.
  *
  * fragment_params:
  *
@@ -243,6 +243,69 @@ export default ({ fragment_params }) => {
           }
         },
         {
+          id: "policy-a8908_add_rider_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-a8908_add_rider",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "policy-children_added_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-children_added",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "policy-children_count_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-children_count",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "child_1-a8908_term_rider_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-child_1_a8908_term_rider",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "child_2-a8908_term_rider_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-child_2_a8908_term_rider",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "child_3-a8908_term_rider_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-child_3_a8908_term_rider",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "child_4-a8908_term_rider_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-child_4_a8908_term_rider",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
           id: "spouse-investor_id_sync",
           type: "eim_sync_field",
           eim: {
@@ -423,8 +486,8 @@ export default ({ fragment_params }) => {
         },
         {
           id: "life_event",
-          type: "radio_group",
-          title: "What life event is being recorded?",
+          type: "checkbox_group",
+          title: "What life events are being recorded? Check all that apply.",
           options: [
             {
               value: "marriage",
@@ -500,17 +563,25 @@ export default ({ fragment_params }) => {
         {
           id: "life_event-not_implemented_note",
           type: "form_note",
-          value: "This life event isn’t available yet. Choose another life event to launch the workflow.",
+          value: "Life events marked (Not yet implemented) aren’t available yet. Uncheck them to launch the workflow.",
           display_if: {
-            life_event: {
-              $in: [
-                "birth_adoption",
-                "move",
-                "employment_change",
-                "leaving_canada",
-                "beneficiary_death"
-              ]
-            }
+            $or: [
+              {
+                "life_event.birth_adoption": "birth_adoption"
+              },
+              {
+                "life_event.move": "move"
+              },
+              {
+                "life_event.employment_change": "employment_change"
+              },
+              {
+                "life_event.leaving_canada": "leaving_canada"
+              },
+              {
+                "life_event.beneficiary_death": "beneficiary_death"
+              }
+            ]
           }
         },
         {
@@ -522,12 +593,12 @@ export default ({ fragment_params }) => {
             event: "life_event"
           },
           meta_data: {
-            onRegistered: "inputData = inputData || {}; var e = inputData.event; if (!e) { return true; } return ['marriage', 'separation_divorce', 'spouse_death', 'name_change'].indexOf(e) !== -1;",
-            onUpdated: "inputData = inputData || {}; var e = inputData.event; if (!e) { return true; } return ['marriage', 'separation_divorce', 'spouse_death', 'name_change'].indexOf(e) !== -1;"
+            onRegistered: "inputData = inputData || {}; var e = inputData.event || {}; return ['birth_adoption', 'move', 'employment_change', 'leaving_canada', 'beneficiary_death'].filter(function (k) { return !!e[k]; }).length === 0;",
+            onUpdated: "inputData = inputData || {}; var e = inputData.event || {}; return ['birth_adoption', 'move', 'employment_change', 'leaving_canada', 'beneficiary_death'].filter(function (k) { return !!e[k]; }).length === 0;"
           },
           required: true,
           errors: {
-            field_required: "This life event isn’t available yet."
+            field_required: "Uncheck the life events that aren’t available yet."
           }
         },
         {
@@ -644,7 +715,7 @@ export default ({ fragment_params }) => {
           display_if: {
             $and: [
               {
-                life_event: "marriage"
+                "life_event.marriage": "marriage"
               },
               {
                 "household-household_id_sync": {
@@ -682,7 +753,7 @@ export default ({ fragment_params }) => {
           display_if: {
             $and: [
               {
-                life_event: "marriage"
+                "life_event.marriage": "marriage"
               },
               {
                 "household-household_id_sync": {
@@ -720,7 +791,7 @@ export default ({ fragment_params }) => {
             field_required: "Could not add the client and their spouse or partner to the household"
           },
           display_if: {
-            life_event: "marriage"
+            "life_event.marriage": "marriage"
           },
           eim: {
             pipeline_association_label: "Household",
@@ -750,7 +821,7 @@ export default ({ fragment_params }) => {
             field_required: "Could not link the policy to the household"
           },
           display_if: {
-            life_event: "marriage"
+            "life_event.marriage": "marriage"
           },
           eim: {
             pipeline_association_label: "Policy",
@@ -781,7 +852,7 @@ export default ({ fragment_params }) => {
           display_if: {
             $and: [
               {
-                life_event: "marriage"
+                "life_event.marriage": "marriage"
               },
               {
                 "spouse-investor_id_sync": {
@@ -819,7 +890,7 @@ export default ({ fragment_params }) => {
           display_if: {
             $and: [
               {
-                life_event: "marriage"
+                "life_event.marriage": "marriage"
               },
               {
                 "spouse-investor_id_sync": {

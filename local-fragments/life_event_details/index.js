@@ -1,6 +1,6 @@
 /**
  * The Life Event questions, chosen by key: the event itself (marital status, dates, spouse or partner,
- * legal name change, household) or the policy review (policy number, Quebec law, joint owner,
+ * legal name change, household, clearing the spouse link on separation or divorce) or the policy review (policy number, Quebec law, joint owner,
  * beneficiary change and irrevocable beneficiaries). Reads the launch form through context.
  *
  * fragment_params:
@@ -25,7 +25,7 @@ export default ({ fragment_params, display_if }) => {
       value: "Marriage or common-law relationship",
       style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
-        "context.life_event": "marriage"
+        "context.life_event.marriage": "marriage"
       },
       should_compile: key === "event"
     },
@@ -35,7 +35,7 @@ export default ({ fragment_params, display_if }) => {
       value: "Separation or divorce",
       style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
-        "context.life_event": "separation_divorce"
+        "context.life_event.separation_divorce": "separation_divorce"
       },
       should_compile: key === "event"
     },
@@ -45,7 +45,7 @@ export default ({ fragment_params, display_if }) => {
       value: "Death of a spouse or partner",
       style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
-        "context.life_event": "spouse_death"
+        "context.life_event.spouse_death": "spouse_death"
       },
       should_compile: key === "event"
     },
@@ -54,7 +54,7 @@ export default ({ fragment_params, display_if }) => {
       type: "form_paragraph",
       value: "We’re sorry for your loss. This update records the change in marital status and lets you review your beneficiaries. A death claim is made separately.",
       display_if: {
-        "context.life_event": "spouse_death"
+        "context.life_event.spouse_death": "spouse_death"
       },
       should_compile: key === "event"
     },
@@ -67,14 +67,14 @@ export default ({ fragment_params, display_if }) => {
           value: "married",
           label: "Married",
           display_if: {
-            "context.life_event": "marriage"
+            "context.life_event.marriage": "marriage"
           }
         },
         {
           value: "common_law",
           label: "Common-law",
           display_if: {
-            "context.life_event": "marriage"
+            "context.life_event.marriage": "marriage"
           }
         },
         {
@@ -83,7 +83,7 @@ export default ({ fragment_params, display_if }) => {
           display_if: {
             $and: [
               {
-                "context.life_event": "separation_divorce"
+                "context.life_event.separation_divorce": "separation_divorce"
               },
               {
                 "context.investor_1-current_marital_status": {
@@ -97,14 +97,14 @@ export default ({ fragment_params, display_if }) => {
           value: "divorced",
           label: "Divorced",
           display_if: {
-            "context.life_event": "separation_divorce"
+            "context.life_event.separation_divorce": "separation_divorce"
           }
         },
         {
           value: "widowed",
           label: "Widow or widower",
           display_if: {
-            "context.life_event": "spouse_death"
+            "context.life_event.spouse_death": "spouse_death"
           }
         }
       ],
@@ -113,13 +113,17 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        "context.life_event": {
-          $in: [
-            "marriage",
-            "separation_divorce",
-            "spouse_death"
-          ]
-        }
+        $or: [
+          {
+            "context.life_event.marriage": "marriage"
+          },
+          {
+            "context.life_event.separation_divorce": "separation_divorce"
+          },
+          {
+            "context.life_event.spouse_death": "spouse_death"
+          }
+        ]
       },
       eim: hasEim("marital_status", fragment_params),
       should_compile: key === "event"
@@ -134,7 +138,7 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        "context.life_event": "marriage"
+        "context.life_event.marriage": "marriage"
       },
       eim: hasEim("marital_status_effective_date", fragment_params),
       should_compile: key === "event"
@@ -149,7 +153,7 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        "context.life_event": "separation_divorce"
+        "context.life_event.separation_divorce": "separation_divorce"
       },
       eim: hasEim("marital_status_effective_date", fragment_params),
       should_compile: key === "event"
@@ -164,7 +168,7 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        "context.life_event": "spouse_death"
+        "context.life_event.spouse_death": "spouse_death"
       },
       eim: hasEim("marital_status_effective_date", fragment_params),
       should_compile: key === "event"
@@ -175,13 +179,17 @@ export default ({ fragment_params, display_if }) => {
       value: "Spouse or partner",
       style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
       display_if: {
-        "context.life_event": {
-          $in: [
-            "marriage",
-            "separation_divorce",
-            "spouse_death"
-          ]
-        }
+        $or: [
+          {
+            "context.life_event.marriage": "marriage"
+          },
+          {
+            "context.life_event.separation_divorce": "separation_divorce"
+          },
+          {
+            "context.life_event.spouse_death": "spouse_death"
+          }
+        ]
       },
       should_compile: key === "event"
     },
@@ -192,13 +200,17 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $and: [
           {
-            "context.life_event": {
-              $in: [
-                "marriage",
-                "separation_divorce",
-                "spouse_death"
-              ]
-            }
+            $or: [
+              {
+                "context.life_event.marriage": "marriage"
+              },
+              {
+                "context.life_event.separation_divorce": "separation_divorce"
+              },
+              {
+                "context.life_event.spouse_death": "spouse_death"
+              }
+            ]
           },
           {
             "context.spouse-investor_id_sync": {
@@ -224,13 +236,17 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        "context.life_event": {
-          $in: [
-            "marriage",
-            "separation_divorce",
-            "spouse_death"
-          ]
-        }
+        $or: [
+          {
+            "context.life_event.marriage": "marriage"
+          },
+          {
+            "context.life_event.separation_divorce": "separation_divorce"
+          },
+          {
+            "context.life_event.spouse_death": "spouse_death"
+          }
+        ]
       },
       binding: [{ condition: { "context.spouse-investor_id_sync": { $truthy: true } }, copy_value: "context.spouse-record_name" }],
       editable: false,
@@ -249,13 +265,17 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        "context.life_event": {
-          $in: [
-            "marriage",
-            "separation_divorce",
-            "spouse_death"
-          ]
-        }
+        $or: [
+          {
+            "context.life_event.marriage": "marriage"
+          },
+          {
+            "context.life_event.separation_divorce": "separation_divorce"
+          },
+          {
+            "context.life_event.spouse_death": "spouse_death"
+          }
+        ]
       },
       binding: [{ condition: { "context.spouse-investor_id_sync": { $truthy: true } }, copy_value: "context.spouse-record_birthdate" }],
       editable: false,
@@ -290,12 +310,14 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $and: [
           {
-            "context.life_event": {
-              $in: [
-                "marriage",
-                "separation_divorce"
-              ]
-            }
+            $or: [
+              {
+                "context.life_event.marriage": "marriage"
+              },
+              {
+                "context.life_event.separation_divorce": "separation_divorce"
+              }
+            ]
           },
           {
             "context.spouse-investor_id_sync": {
@@ -309,6 +331,63 @@ export default ({ fragment_params, display_if }) => {
       eim: has_eim ? {
         field_key: "investor-marital_status",
         pipeline_association_label: "Spouse"
+      } : undefined,
+      should_compile: key === "event"
+    },
+    {
+      id: "investor_1-spouse_link_clear_ifl",
+      type: "iframe_loader",
+      src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+      height: "0px",
+      input_mapping: {},
+      meta_data: {
+        onRegistered: "return {code: 'N/A'};",
+        onUpdated: "return {code: 'N/A'};"
+      },
+      display_if: {
+        "context.life_event.separation_divorce": "separation_divorce"
+      },
+      eim: has_eim ? {
+        pipeline_association_label: "Investor 1",
+        field_keys: {
+          code: {
+            field_key: "investor-spouse_investor_id",
+            primitive_type: "EIM::String"
+          }
+        }
+      } : undefined,
+      should_compile: key === "event"
+    },
+    {
+      id: "spouse-spouse_link_clear_ifl",
+      type: "iframe_loader",
+      src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+      height: "0px",
+      input_mapping: {},
+      meta_data: {
+        onRegistered: "return {code: 'N/A'};",
+        onUpdated: "return {code: 'N/A'};"
+      },
+      display_if: {
+        $and: [
+          {
+            "context.life_event.separation_divorce": "separation_divorce"
+          },
+          {
+            "context.spouse-investor_id_sync": {
+              $truthy: true
+            }
+          }
+        ]
+      },
+      eim: has_eim ? {
+        pipeline_association_label: "Spouse",
+        field_keys: {
+          code: {
+            field_key: "investor-spouse_investor_id",
+            primitive_type: "EIM::String"
+          }
+        }
       } : undefined,
       should_compile: key === "event"
     },
@@ -333,7 +412,7 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $and: [
           {
-            "context.life_event": "separation_divorce"
+            "context.life_event.separation_divorce": "separation_divorce"
           },
           {
             "context.household-household_id_sync": {
@@ -365,7 +444,7 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $and: [
           {
-            "context.life_event": "separation_divorce"
+            "context.life_event.separation_divorce": "separation_divorce"
           },
           {
             "life_event-remove_spouse_from_household": "yes"
@@ -388,40 +467,17 @@ export default ({ fragment_params, display_if }) => {
       type: "form_paragraph",
       value: "Legal name",
       style: "background: #D5E8F9; padding: 8px; border-radius: 4px; border-left: 3px solid #2D8DE2; margin-bottom: 12px; display: inline-block; font-weight: bold; font-size: 14px;",
+      display_if: {
+        "context.life_event.name_change": "name_change"
+      },
       should_compile: key === "event"
     },
     {
       id: "investor_1-name_on_file",
       type: "form_paragraph",
       value: "Name on file: {context.investor_1-record_name.first_name} {context.investor_1-record_name.last_name}",
-      should_compile: key === "event"
-    },
-    {
-      id: "life_event-name_change",
-      type: "radio_group",
-      title: "Is the client also changing their legal name?",
-      options: [
-        {
-          value: "yes",
-          label: "Yes"
-        },
-        {
-          value: "no",
-          label: "No"
-        }
-      ],
-      required: required,
-      errors: {
-        field_required: "Required"
-      },
       display_if: {
-        "context.life_event": {
-          $in: [
-            "marriage",
-            "separation_divorce",
-            "spouse_death"
-          ]
-        }
+        "context.life_event.name_change": "name_change"
       },
       should_compile: key === "event"
     },
@@ -440,14 +496,7 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        $or: [
-          {
-            "context.life_event": "name_change"
-          },
-          {
-            "life_event-name_change": "yes"
-          }
-        ]
+        "context.life_event.name_change": "name_change"
       },
       eim: hasEim("name", fragment_params),
       should_compile: key === "event"
@@ -458,14 +507,7 @@ export default ({ fragment_params, display_if }) => {
       label: "New middle name (if any)",
       required: false,
       display_if: {
-        $or: [
-          {
-            "context.life_event": "name_change"
-          },
-          {
-            "life_event-name_change": "yes"
-          }
-        ]
+        "context.life_event.name_change": "name_change"
       },
       eim: hasEim("middle_name", fragment_params),
       should_compile: key === "event"
@@ -480,14 +522,7 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        $or: [
-          {
-            "context.life_event": "name_change"
-          },
-          {
-            "life_event-name_change": "yes"
-          }
-        ]
+        "context.life_event.name_change": "name_change"
       },
       should_compile: key === "event"
     },
@@ -500,7 +535,7 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       display_if: {
-        "context.life_event": "name_change"
+        "context.life_event.name_change": "name_change"
       },
       should_compile: key === "event"
     },
@@ -509,14 +544,7 @@ export default ({ fragment_params, display_if }) => {
       type: "form_note",
       value: "Canada Life may ask for proof of the name change, such as a marriage certificate or a change of name certificate.",
       display_if: {
-        $or: [
-          {
-            "context.life_event": "name_change"
-          },
-          {
-            "life_event-name_change": "yes"
-          }
-        ]
+        "context.life_event.name_change": "name_change"
       },
       should_compile: key === "event"
     },
@@ -581,7 +609,7 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $and: [
           {
-            "context.life_event": "marriage"
+            "context.life_event.marriage": "marriage"
           },
           {
             "life_event-quebec_law": "yes"
@@ -597,7 +625,7 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $and: [
           {
-            "context.life_event": "separation_divorce"
+            "context.life_event.separation_divorce": "separation_divorce"
           },
           {
             "life_event-quebec_law": "yes"
@@ -611,12 +639,14 @@ export default ({ fragment_params, display_if }) => {
       type: "form_note",
       value: "Check whether the spouse or partner is named on this policy as a beneficiary, contingent owner or joint owner, and update the beneficiaries below if needed.",
       display_if: {
-        "context.life_event": {
-          $in: [
-            "separation_divorce",
-            "spouse_death"
-          ]
-        }
+        $or: [
+          {
+            "context.life_event.separation_divorce": "separation_divorce"
+          },
+          {
+            "context.life_event.spouse_death": "spouse_death"
+          }
+        ]
       },
       should_compile: key === "policy"
     },
@@ -693,12 +723,14 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $and: [
           {
-            "context.life_event": {
-              $in: [
-                "separation_divorce",
-                "spouse_death"
-              ]
-            }
+            $or: [
+              {
+                "context.life_event.separation_divorce": "separation_divorce"
+              },
+              {
+                "context.life_event.spouse_death": "spouse_death"
+              }
+            ]
           },
           {
             "policy-joint_owner": "yes"
