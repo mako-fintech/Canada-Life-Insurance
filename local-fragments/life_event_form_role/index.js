@@ -1,6 +1,6 @@
 /**
  * The Life Event data entry pages (Advisor Data Entry, or Investor 1 when client-led) and Investor 1's signature.
- * Data entry ends on a submit page; Investor 1 signs only when the beneficiaries change (the one update with a document).
+ * Every role ends on a signature page. The Core application is only filled when the beneficiaries change.
  * Built from the Life Event fragment and the onboarding's shared fragments. The beneficiaries page copies the
  * policy's rider answers (accidental death rider, children and child term riders) from the launch form, under the
  * ids the shared beneficiary lists read, so the rider beneficiary lists show for policies that have them.
@@ -53,6 +53,29 @@ export default ({ fragment_params }) => {
           }
         }
       ],
+      next: "policy_page"
+    },
+    {
+      id: "policy_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Policy review",
+      sidebar_section: "Policy",
+      sidebar_title: "Policy review",
+      fields: [
+        {
+          id: "life_event-details_policy_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/life_event_details",
+          fragment_params: {
+            pipeline: "Investor 1",
+            eim_prefix: "investor",
+            has_eim: true,
+            required: true,
+            key: "policy"
+          }
+        }
+      ],
       next: "contact_jump"
     },
     {
@@ -70,6 +93,12 @@ export default ({ fragment_params }) => {
               },
               {
                 "context.life_event.leaving_canada": "leaving_canada"
+              },
+              {
+                "life_event-beneficiary_change": "yes"
+              },
+              {
+                "context.life_event.beneficiary_death": "beneficiary_death"
               }
             ]
           },
@@ -85,7 +114,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Contact information",
-      sidebar_section: "Life Event",
+      sidebar_section: "Client details",
       sidebar_title: "Contact information",
       fields: [
         {
@@ -112,7 +141,17 @@ export default ({ fragment_params }) => {
       branches: [
         {
           condition: {
-            "context.life_event.leaving_canada": "leaving_canada"
+            $or: [
+              {
+                "context.life_event.leaving_canada": "leaving_canada"
+              },
+              {
+                "life_event-beneficiary_change": "yes"
+              },
+              {
+                "context.life_event.beneficiary_death": "beneficiary_death"
+              }
+            ]
           },
           next: "tax_page"
         },
@@ -126,7 +165,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Tax residency",
-      sidebar_section: "Life Event",
+      sidebar_section: "Client details",
       sidebar_title: "Tax residency",
       fields: [
         {
@@ -163,12 +202,22 @@ export default ({ fragment_params }) => {
       branches: [
         {
           condition: {
-            "context.life_event.employment_change": "employment_change"
+            $or: [
+              {
+                "context.life_event.employment_change": "employment_change"
+              },
+              {
+                "life_event-beneficiary_change": "yes"
+              },
+              {
+                "context.life_event.beneficiary_death": "beneficiary_death"
+              }
+            ]
           },
           next: "employment_page"
         },
         {
-          next: "policy_page"
+          next: "beneficiaries_jump"
         }
       ]
     },
@@ -177,7 +226,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Employment",
-      sidebar_section: "Life Event",
+      sidebar_section: "Client details",
       sidebar_title: "Employment",
       fields: [
         {
@@ -193,29 +242,6 @@ export default ({ fragment_params }) => {
             draft: false,
             is_client: false,
             is_joint_insured: false
-          }
-        }
-      ],
-      next: "policy_page"
-    },
-    {
-      id: "policy_page",
-      type: "page",
-      title: "Canada Life",
-      subtitle: "Policy review",
-      sidebar_section: "Policy",
-      sidebar_title: "Policy review",
-      fields: [
-        {
-          id: "life_event-details_policy_fragment",
-          type: "fragment_inclusion",
-          fragment_name: "local-fragments/life_event_details",
-          fragment_params: {
-            pipeline: "Investor 1",
-            eim_prefix: "investor",
-            has_eim: true,
-            required: true,
-            key: "policy"
           }
         }
       ],
@@ -239,7 +265,7 @@ export default ({ fragment_params }) => {
           next: "beneficiaries_page"
         },
         {
-          next: "life_event_submit_page"
+          next: role_key === "data_entry" ? "life_event_review_page" : "investor_1_signing_location_page"
         }
       ]
     },
@@ -248,7 +274,7 @@ export default ({ fragment_params }) => {
       type: "page",
       title: "Canada Life",
       subtitle: "Beneficiaries",
-      sidebar_section: "Policy",
+      sidebar_section: "Beneficiaries",
       sidebar_title: "Beneficiaries",
       fields: [
         {
@@ -447,25 +473,55 @@ export default ({ fragment_params }) => {
           }
         }
       ],
-      next: role_key === "data_entry" ? "life_event_submit_page" : "investor_1_signing_location_page"
+      next: role_key === "data_entry" ? "life_event_review_page" : "investor_1_signing_location_page"
     },
     {
-      id: "life_event_submit_page",
+      id: "life_event_review_page",
       type: "page",
       title: "Canada Life",
-      subtitle: "Submit the update",
-      sidebar_section: "Submit",
-      submit: true,
-      display_files: false,
+      subtitle: "Advisor Data Entry Review",
+      sidebar_section: "Advisor Data Entry Review",
+      fullsize: true,
       fields: [
         {
-          id: "life_event-submit_note",
+          id: "review",
+          type: "data_injector",
+          value: "Internal"
+        },
+        {
+          id: "advisor_entry-review_note",
           type: "form_paragraph",
-          value: role_key === "data_entry"
-            ? "Submit to save the update to the client’s record and policy. If the beneficiaries changed, the client (and any joint owner) is then asked to sign the beneficiary change."
-            : "Submit to save the update to your record and policy. No signature is needed."
+          value: "Review the update and sign to confirm it. If the beneficiaries change, the client (and any joint owner) is then sent the update to sign."
+        },
+        {
+          id: "advisor_entry-sig",
+          type: "reviewable_e_signature",
+          apply_all: false,
+          display_if: {
+            review: "Internal"
+          },
+          date_format: {
+            day: "D",
+            month: "M",
+            year: "YYYY",
+            year_2_digits: "YY",
+            month_word: "MMMM",
+            day_mmm_year: "DD/MMM/YYYY",
+            day_month_year: "DD/MM/YYYY",
+            month_day_year: "MM/DD/YYYY",
+            year_month_day: "YYYY/MM/DD",
+            year_month_day_time: "YYYY/MM/DD h:mm",
+            date_formatter: "YYYY-MM-DD",
+            "month-day-year": "MM-DD-YYYY",
+            month_word_day_year: "MMMM/D/YYYY"
+          },
+          required: true,
+          errors: {
+            field_required: "Required"
+          }
         }
-      ]
+      ],
+      should_compile: role_key === "data_entry"
     },
     {
       id: "investor_1-review_and_sign_fragment",

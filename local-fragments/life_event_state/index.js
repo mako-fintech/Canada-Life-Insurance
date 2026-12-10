@@ -136,6 +136,34 @@ export default ({ fragment_params }) => {
           eager_loading: true
         },
         {
+          id: "investor_2",
+          type: "fpa_field",
+          label: "Second insured (optional: joint policies only)",
+          entity_type: "Investor",
+          entity_label: "Investor 2",
+          headers: [
+            {
+              id: "first_name",
+              label: "First name",
+              translation_mapping_key: "investor-name.first_name"
+            },
+            {
+              id: "last_name",
+              label: "Last name",
+              translation_mapping_key: "investor-name.last_name"
+            },
+            {
+              id: "investor-birthdate",
+              label: "Date of birth"
+            },
+            {
+              id: "investor_id",
+              label: "Investor ID"
+            }
+          ],
+          eager_loading: true
+        },
+        {
           id: "household",
           type: "fpa_field",
           label: "Household (optional)",
@@ -417,6 +445,34 @@ export default ({ fragment_params }) => {
           required: true,
           errors: {
             field_required: "Pick a policy (with a Policy ID) that the client is insured under."
+          }
+        },
+        {
+          id: "investor_2-investor_id_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "investor_id",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Investor 2"
+          }
+        },
+        {
+          id: "investor_2-record_check",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            investor_1_id: "investor_1-investor_id_sync",
+            investor_2_id: "investor_2-investor_id_sync",
+            related: "policy-related_investor_ids_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; if (!inputData.investor_2_id) { return true; } if (String(inputData.investor_2_id) === String(inputData.investor_1_id || '')) { return false; } var r = inputData.related; var list = Array.isArray(r) ? r.filter(function (x) { return !!x; }).map(String) : (r ? [String(r)] : []); return list.indexOf(String(inputData.investor_2_id)) !== -1;",
+            onUpdated: "inputData = inputData || {}; if (!inputData.investor_2_id) { return true; } if (String(inputData.investor_2_id) === String(inputData.investor_1_id || '')) { return false; } var r = inputData.related; var list = Array.isArray(r) ? r.filter(function (x) { return !!x; }).map(String) : (r ? [String(r)] : []); return list.indexOf(String(inputData.investor_2_id)) !== -1;"
+          },
+          required: true,
+          errors: {
+            field_required: "The second insured must be another person insured under this policy."
           }
         },
         {
@@ -879,6 +935,12 @@ export default ({ fragment_params }) => {
               }
             }
           }
+        },
+        {
+          id: "life_event-record_sync_fragment",
+          type: "fragment_inclusion",
+          fragment_name: "local-fragments/life_event_record_sync",
+          fragment_params: {}
         }
       ],
       submit: true,
