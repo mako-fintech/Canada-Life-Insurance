@@ -5669,3 +5669,6 @@
 - field_key: policy-a8908_notify_location
   field_label: Policy A8908 Notify Location
   primitive_type: EIM::String
+- field_key: policy-a8908_di_purposes
+  field_label: Policy A8908 DI Purposes
+  primitive_type: EIM::StringArray

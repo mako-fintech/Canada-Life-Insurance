@@ -10,10 +10,94 @@
  * @param {String} role_key - data_entry or investor_1
  */
 import { removeShouldCompile } from "fragment-utils/removeShouldCompile/index.js";
+import insuranceFormRole from "../insurance_form_role/index.js";
+import personIdentity from "../person_identity/index.js";
+import contactInformation from "../contact_information/index.js";
+import languageAndPresence from "../language_and_presence/index.js";
+import residency from "../residency/index.js";
+import employmentAndIncome from "../employment_and_income/index.js";
+import financialProfile from "../financial_profile/index.js";
+import ownershipDetails from "../ownership_details/index.js";
+import taxResidency from "../tax_residency/index.js";
+import entityInformation from "../entity_information/index.js";
+import ownershipSuccession from "../ownership_succession/index.js";
+import advisorConsent from "../advisor_consent/index.js";
+import generalInformation from "../general_information/index.js";
+import disabilityProfile from "../disability_profile/index.js";
+
+const FRAGMENTS = {
+  "local-fragments/person_identity": personIdentity,
+  "local-fragments/contact_information": contactInformation,
+  "local-fragments/language_and_presence": languageAndPresence,
+  "local-fragments/residency": residency,
+  "local-fragments/employment_and_income": employmentAndIncome,
+  "local-fragments/financial_profile": financialProfile,
+  "local-fragments/ownership_details": ownershipDetails,
+  "local-fragments/tax_residency": taxResidency,
+  "local-fragments/entity_information": entityInformation,
+  "local-fragments/ownership_succession": ownershipSuccession,
+  "local-fragments/advisor_consent": advisorConsent
+};
+
+// Field types that hold no answer of their own, so they're never locked.
+const NOT_INPUTS = new Set(["form_paragraph", "form_note", "iframe_loader", "data_injector", "fragment_inclusion", "eim_sync_field", "multi_eim_sync_field"]);
+const LIFE_EVENT = { "context.workflow_pathway": "life_event" };
+const BENEFICIARY = ["beneficiary_death", "beneficiary_change"];
+const anyEvent = (events) => ({ $or: events.map((e) => ({ [`context.life_event.${e}`]: e })) });
+// Locked in the Life Event unless one of these events is being reported (it's what the event changes).
+const lockedUnless = (events) => (events.length ? { $and: [LIFE_EVENT, ...events.map((e) => ({ [`context.life_event.${e}`]: { $ne: e } }))] } : LIFE_EVENT);
+
+const ONBOARDING_PAGES = insuranceFormRole({ fragment_params: { role_key: "data_entry" } });
+
+/**
+ * One of the onboarding's pages, as it is there: same id, titles and fields, with each field reading the record
+ * through its own eim. Answers the event doesn't change are locked: `lock` maps a fragment name to the disabled
+ * condition for its fields (no entry: editable). `patch` adjusts single fields by id.
+ */
+const onboardingPage = (id, next, lock = {}, patch = {}) => {
+  const { fields, next: _next, display_if: _display_if, ...page } = ONBOARDING_PAGES.find((p) => p.id === id);
+  return {
+    ...page,
+    fields: fields.flatMap((inclusion) => {
+      const disabled = lock[inclusion.fragment_name];
+      return FRAGMENTS[inclusion.fragment_name]({ fragment_params: inclusion.fragment_params, display_if: inclusion.display_if }).map((field) => {
+        const locked = disabled && !NOT_INPUTS.has(field.type) ? { ...field, disabled } : field;
+        return patch[field.id] ? { ...locked, ...patch[field.id] } : locked;
+      });
+    }),
+    next
+  };
+};
+
+/**
+ * Single onboarding fields the reused pages' conditions read, from pages the Life Event doesn't include. Shown locked
+ * on the policy review page (always reached), each reading the record through its own eim.
+ */
+const conditionFields = () => {
+  const params = { prefix: "policy", pipeline: "Policy", eim_prefix: "policy", has_eim: true, required: true, draft: false, is_client: false };
+  const pick = (fields, id) => ({ ...fields.find((f) => f.id === id), disabled: LIFE_EVENT });
+  return [
+    pick(generalInformation({ fragment_params: params }), "policy-insurance_type"),
+    {
+      ...pick(disabilityProfile({ fragment_params: { ...params, prefix: "investor_1", pipeline: "Investor 1", eim_prefix: "investor" } }), "policy-a8908_di_purposes"),
+      // Asked on the onboarding's disability page, which only shows for 17-8908 with disability coverage.
+      display_if: { $and: [{ "context.application_form": "17-8908" }, { "context.coverage.disability": "disability" }] }
+    }
+  ];
+};
+
+const jump = (id, events, page, next) => ({
+  id,
+  type: "jump",
+  branches: [{ condition: anyEvent(events), next: page }, { next }]
+});
 
 export default ({ fragment_params }) => {
   const { role_key } = fragment_params;
   const is_client = role_key === "investor_1";
+  const end = role_key === "data_entry" ? "life_event_review_page" : "investor_1_signing_location_page";
+  const CONTACT = ["contact_change", "move", "leaving_canada"];
+  const RESIDENCY = ["move", "leaving_canada"];
 
   let pages = [
     {
@@ -117,179 +201,37 @@ export default ({ fragment_params }) => {
             required: true,
             key: "policy"
           }
-        }
+        },
+        ...conditionFields()
       ],
-      next: "contact_jump"
+      next: "identity_jump"
     },
-    {
-      id: "contact_jump",
-      type: "jump",
-      branches: [
-        {
-          condition: {
-            $or: [
-              {
-                "context.life_event.contact_change": "contact_change"
-              },
-              {
-                "context.life_event.move": "move"
-              },
-              {
-                "context.life_event.leaving_canada": "leaving_canada"
-              },
-              {
-                "context.life_event.beneficiary_death": "beneficiary_death"
-              },
-              {
-                "context.life_event.beneficiary_change": "beneficiary_change"
-              }
-            ]
-          },
-          next: "contact_page"
-        },
-        {
-          next: "tax_jump"
-        }
-      ]
-    },
-    {
-      id: "contact_page",
-      type: "page",
-      title: "Canada Life",
-      subtitle: "Contact information",
-      sidebar_section: "Client details",
-      sidebar_title: "Contact information",
-      fields: [
-        {
-          id: "investor_1-contact_information_fragment",
-          type: "fragment_inclusion",
-          fragment_name: "local-fragments/contact_information",
-          fragment_params: {
-            prefix: "investor_1",
-            pipeline: "Investor 1",
-            eim_prefix: "investor",
-            has_eim: true,
-            required: true,
-            draft: false,
-            is_client: is_client,
-            is_joint_insured: false
-          }
-        }
-      ],
-      next: "tax_jump"
-    },
-    {
-      id: "tax_jump",
-      type: "jump",
-      branches: [
-        {
-          condition: {
-            $or: [
-              {
-                "context.life_event.leaving_canada": "leaving_canada"
-              },
-              {
-                "context.life_event.beneficiary_death": "beneficiary_death"
-              },
-              {
-                "context.life_event.beneficiary_change": "beneficiary_change"
-              }
-            ]
-          },
-          next: "tax_page"
-        },
-        {
-          next: "employment_jump"
-        }
-      ]
-    },
-    {
-      id: "tax_page",
-      type: "page",
-      title: "Canada Life",
-      subtitle: "Tax residency",
-      sidebar_section: "Client details",
-      sidebar_title: "Tax residency",
-      fields: [
-        {
-          id: "policy-owner_kind",
-          type: "data_injector",
-          value: "person"
-        },
-        {
-          id: "owner-type",
-          type: "data_injector",
-          value: "as_named"
-        },
-        {
-          id: "owner-tax_residency_fragment",
-          type: "fragment_inclusion",
-          fragment_name: "local-fragments/tax_residency",
-          fragment_params: {
-            prefix: "owner",
-            party: "owner",
-            pipeline: "Policy",
-            eim_prefix: "policy",
-            has_eim: true,
-            required: true,
-            draft: false,
-            is_client: false
-          }
-        }
-      ],
-      next: "employment_jump"
-    },
-    {
-      id: "employment_jump",
-      type: "jump",
-      branches: [
-        {
-          condition: {
-            $or: [
-              {
-                "context.life_event.employment_change": "employment_change"
-              },
-              {
-                "context.life_event.beneficiary_death": "beneficiary_death"
-              },
-              {
-                "context.life_event.beneficiary_change": "beneficiary_change"
-              }
-            ]
-          },
-          next: "employment_page"
-        },
-        {
-          next: "beneficiaries_jump"
-        }
-      ]
-    },
-    {
-      id: "employment_page",
-      type: "page",
-      title: "Canada Life",
-      subtitle: "Employment",
-      sidebar_section: "Client details",
-      sidebar_title: "Employment",
-      fields: [
-        {
-          id: "investor_1-employment_and_income_fragment",
-          type: "fragment_inclusion",
-          fragment_name: "local-fragments/employment_and_income",
-          fragment_params: {
-            prefix: "investor_1",
-            pipeline: "Investor 1",
-            eim_prefix: "investor",
-            has_eim: true,
-            required: true,
-            draft: false,
-            is_client: false,
-            is_joint_insured: false
-          }
-        }
-      ],
-      next: "beneficiaries_jump"
-    },
+    jump("identity_jump", [...CONTACT, ...BENEFICIARY], "investor_1_identity_page", "background_jump"),
+    onboardingPage("investor_1_identity_page", "background_jump", {
+      "local-fragments/person_identity": LIFE_EVENT,
+      "local-fragments/contact_information": lockedUnless(CONTACT)
+    }, {
+      // The event's new name and marital status replace the ones on record (same EIM keys), shown locked.
+      "investor_1-name": { binding: [{ condition: { "context.life_event.name_change": "name_change" }, copy_value: "investor_1-new_name" }] },
+      "investor_1-middle_name": { binding: [{ condition: { "context.life_event.name_change": "name_change" }, copy_value: "investor_1-new_middle_name" }] },
+      "investor_1-marital_status": { binding: [{ condition: { "investor_1-new_marital_status": { $truthy: true } }, copy_value: "investor_1-new_marital_status" }] }
+    }),
+    jump("background_jump", [...RESIDENCY, ...BENEFICIARY], "investor_1_background_page", "employment_jump"),
+    onboardingPage("investor_1_background_page", "employment_jump", {
+      "local-fragments/language_and_presence": LIFE_EVENT,
+      "local-fragments/residency": lockedUnless(RESIDENCY)
+    }),
+    jump("employment_jump", ["employment_change", ...BENEFICIARY], "investor_1_employment_page", "ownership_jump"),
+    onboardingPage("investor_1_employment_page", "ownership_jump", {
+      "local-fragments/employment_and_income": lockedUnless(["employment_change"]),
+      "local-fragments/financial_profile": lockedUnless(["employment_change"])
+    }),
+    jump("ownership_jump", BENEFICIARY, "ownership_page", end),
+    onboardingPage("ownership_page", "beneficiaries_jump", Object.fromEntries([
+      "local-fragments/ownership_details", "local-fragments/person_identity", "local-fragments/contact_information",
+      "local-fragments/tax_residency", "local-fragments/financial_profile", "local-fragments/entity_information",
+      "local-fragments/ownership_succession"
+    ].map((name) => [name, LIFE_EVENT]))),
     {
       id: "beneficiaries_jump",
       type: "jump",
@@ -518,337 +460,7 @@ export default ({ fragment_params }) => {
       ],
       next: "consents_page"
     },
-    {
-      id: "consents_page",
-      type: "page",
-      title: "Canada Life",
-      subtitle: "Consents and witness",
-      sidebar_section: "Beneficiaries",
-      sidebar_title: "Consents and witness",
-      fields: [
-        {
-          id: "investor_1-pdf_marital_status",
-          type: "iframe_loader",
-          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
-          height: "0px",
-          input_mapping: {
-            new_status: "investor_1-new_marital_status",
-            on_file: "context.investor_1-marital_status"
-          },
-          meta_data: {
-            onRegistered: "inputData = inputData || {}; return inputData.new_status || inputData.on_file || null;",
-            onUpdated: "inputData = inputData || {}; return inputData.new_status || inputData.on_file || null;"
-          }
-        },
-        {
-          id: "life_event-saved_answers_note",
-          type: "form_note",
-          value: "Answers saved when the policy was applied for are filled in. Check them and update any that have changed."
-        },
-        {
-          id: "policy-consent_heading",
-          type: "form_paragraph",
-          value: "Consent to disclose additional information to your advisor. By signing, the insureds give consent to share additional information about them and their insurance application with the advisor, and the advisor agrees to use it only to help discuss insurance options and explain underwriting decisions."
-        },
-        {
-          id: "investor_1-advisor_info_consent",
-          type: "radio_group",
-          title: "First insured: indicate whether additional information may be shared with your advisor",
-          options: [
-            {
-              value: "yes",
-              label: "Yes"
-            },
-            {
-              value: "no",
-              label: "No"
-            }
-          ],
-          required: true,
-          errors: {
-            field_required: "Required"
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-investor_1_advisor_info_consent"
-          }
-        },
-        {
-          id: "investor_2-advisor_info_consent",
-          type: "radio_group",
-          title: "Joint insured: indicate whether additional information may be shared with your advisor",
-          options: [
-            {
-              value: "yes",
-              label: "Yes"
-            },
-            {
-              value: "no",
-              label: "No"
-            }
-          ],
-          required: true,
-          errors: {
-            field_required: "Required"
-          },
-          display_if: {
-            $and: [
-              {
-                "context.second_insured": "yes"
-              },
-              {
-                "context.advisor_or_client_driven": "advisor_led"
-              }
-            ]
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-investor_2_advisor_info_consent"
-          }
-        },
-        {
-          id: "policy-minor_child_advisor_info_consent",
-          type: "radio_group",
-          title: "Minor child insured: indicate whether additional information may be shared with the advisor (the parent or legal guardian signing for the child chooses)",
-          options: [
-            {
-              value: "yes",
-              label: "Yes"
-            },
-            {
-              value: "no",
-              label: "No"
-            }
-          ],
-          required: true,
-          errors: {
-            field_required: "Required"
-          },
-          display_if: {
-            "policy-children_added": "yes"
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-minor_child_advisor_info_consent"
-          }
-        },
-        {
-          id: "investor_1-translator",
-          type: "radio_group",
-          title: "Who translated the application into the language the client reads, speaks and understands?",
-          options: [
-            {
-              value: "advisor",
-              label: "The advisor"
-            },
-            {
-              value: "other_person",
-              label: "The following person:"
-            }
-          ],
-          required: true,
-          errors: {
-            field_required: "Required"
-          },
-          display_if: {
-            "context.investor_1-understands_english": "no"
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-investor_1_translator"
-          }
-        },
-        {
-          id: "investor_1-translator_name",
-          type: "name_field",
-          title: "Translator’s name",
-          label: {
-            first_name: "First name",
-            last_name: "Last name"
-          },
-          required: true,
-          errors: {
-            first_name_required: "Required",
-            last_name_required: "Required",
-            field_required: "Required"
-          },
-          display_if: {
-            $and: [
-              {
-                "context.investor_1-understands_english": "no"
-              },
-              {
-                "investor_1-translator": "other_person"
-              }
-            ]
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-investor_1_translator_name"
-          }
-        },
-        {
-          id: "investor_1-translator_relationship",
-          type: "free_text_field",
-          label: "Translator’s relationship to the client",
-          required: true,
-          errors: {
-            field_required: "Required"
-          },
-          max_length: 53,
-          display_if: {
-            $and: [
-              {
-                "context.investor_1-understands_english": "no"
-              },
-              {
-                "investor_1-translator": "other_person"
-              }
-            ]
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-investor_1_translator_relationship"
-          }
-        },
-        {
-          id: "policy-a8908_notify_address_option",
-          type: "radio_group",
-          title: "Address for future notifications",
-          options: [
-            {
-              value: "first_insured",
-              label: "Same as first insured’s home address"
-            },
-            {
-              value: "first_owner",
-              label: "Same as first owner’s address"
-            },
-            {
-              value: "other",
-              label: "Another address"
-            }
-          ],
-          required: true,
-          errors: {
-            field_required: "Required"
-          },
-          display_if: {
-            "context.application_form": "17-8908"
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-a8908_notify_address_option"
-          }
-        },
-        {
-          id: "policy-a8908_notify_address",
-          type: "address_field",
-          title: "Address for future notifications",
-          required: true,
-          errors: {
-            field_required: "Required"
-          },
-          display_if: {
-            $and: [
-              {
-                "context.application_form": "17-8908"
-              },
-              {
-                "policy-a8908_notify_address_option": "other"
-              }
-            ]
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-a8908_notify_address"
-          }
-        },
-        {
-          id: "policy-a8908_notify_address_line",
-          type: "iframe_loader",
-          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
-          height: "0px",
-          input_mapping: {
-            address: "policy-a8908_notify_address"
-          },
-          meta_data: {
-            onRegistered: "inputData = inputData || {}; var a = inputData.address || {}; var num = [a.unit_number, a.building_number].filter(function (x) { return !!x; }).join('-'); var line = [num, a.street_name].filter(function (x) { return !!x; }).join(' '); return line || null;",
-            onUpdated: "inputData = inputData || {}; var a = inputData.address || {}; var num = [a.unit_number, a.building_number].filter(function (x) { return !!x; }).join('-'); var line = [num, a.street_name].filter(function (x) { return !!x; }).join(' '); return line || null;"
-          }
-        },
-        {
-          id: "policy-a8908_notify_location",
-          type: "free_text_field",
-          label: "The physical location of the residence or principal place of business, if the address is a P.O. box",
-          max_length: 101,
-          display_if: {
-            $and: [
-              {
-                "context.application_form": "17-8908"
-              },
-              {
-                "policy-a8908_notify_address_option": "other"
-              }
-            ]
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-a8908_notify_location"
-          }
-        },
-        {
-          id: "policy-advisor_is_witness",
-          type: "radio_group",
-          title: "Is the advisor the witness?",
-          options: [
-            {
-              value: "yes",
-              label: "Yes"
-            },
-            {
-              value: "no",
-              label: "No"
-            }
-          ],
-          required: true,
-          errors: {
-            field_required: "Required"
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-advisor_is_witness"
-          }
-        },
-        {
-          id: "witness-email",
-          type: "free_text_field",
-          label: "Witness’s email address",
-          validation: "email",
-          required: true,
-          errors: {
-            invalid_value: "Enter a valid value",
-            field_required: "Required"
-          },
-          display_if: {
-            "policy-advisor_is_witness": "no"
-          },
-          eim: {
-            pipeline_association_label: "Policy",
-            field_key: "policy-witness_email"
-          }
-        },
-        {
-          id: "policy-witness_note",
-          type: "form_note",
-          value: "The witness gets their own link to sign as witness, after the client.",
-          display_if: {
-            "policy-advisor_is_witness": "no"
-          }
-        }
-      ],
-      next: role_key === "data_entry" ? "life_event_review_page" : "investor_1_signing_location_page"
-    },
+    onboardingPage("consents_page", end),
     {
       id: "life_event_review_page",
       type: "page",

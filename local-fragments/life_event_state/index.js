@@ -192,6 +192,15 @@ export default ({ fragment_params }) => {
           }
         },
         {
+          id: "policy-joint_owner_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-joint_owner",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
           id: "policy-policy_id_sync",
           type: "eim_sync_field",
           eim: {

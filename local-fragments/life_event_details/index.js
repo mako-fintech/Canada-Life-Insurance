@@ -911,87 +911,6 @@ export default ({ fragment_params, display_if }) => {
       should_compile: key === "policy"
     },
     {
-      id: "policy-joint_owner",
-      type: "radio_group",
-      title: "Does this policy have a joint owner?",
-      options: [
-        {
-          value: "yes",
-          label: "Yes"
-        },
-        {
-          value: "no",
-          label: "No"
-        }
-      ],
-      required: required,
-      errors: {
-        field_required: "Required"
-      },
-      eim: has_eim ? {
-        field_key: "policy-joint_owner",
-        pipeline_association_label: "Policy"
-      } : undefined,
-      should_compile: key === "policy"
-    },
-    {
-      id: "joint_owner-name",
-      type: "name_field",
-      title: "Joint owner’s name",
-      label: {
-        first_name: "First name",
-        last_name: "Last name"
-      },
-      required: required,
-      errors: {
-        first_name_required: "Required",
-        last_name_required: "Required",
-        field_required: "Required"
-      },
-      display_if: {
-        "policy-joint_owner": "yes"
-      },
-      eim: has_eim ? {
-        field_key: "policy-owner_2_name",
-        pipeline_association_label: "Policy"
-      } : undefined,
-      should_compile: key === "policy"
-    },
-    {
-      id: "joint_owner-email",
-      type: "free_text_field",
-      label: "Joint owner’s email address (they sign if the beneficiaries change)",
-      validation: "email",
-      required: required,
-      errors: {
-        invalid_value: "Enter a valid value",
-        field_required: "Required"
-      },
-      display_if: {
-        "policy-joint_owner": "yes"
-      },
-      eim: has_eim ? {
-        field_key: "policy-owner_2_email",
-        pipeline_association_label: "Policy"
-      } : undefined,
-      should_compile: key === "policy"
-    },
-    {
-      id: "policy-investor_1_signs_as_owner",
-      type: "data_injector",
-      value: "yes",
-      should_compile: key === "policy"
-    },
-    {
-      id: "policy-joint_owner_signs_as_owner",
-      type: "data_injector",
-      value: "yes",
-      display_if: {
-        "policy-joint_owner": "yes"
-      },
-      should_compile: key === "policy"
-    },
-    {
       id: "life_event-ownership_note",
       type: "form_note",
       value: "Changing or removing an owner needs a separate transfer of ownership request. It isn’t part of this update.",
@@ -1008,7 +927,7 @@ export default ({ fragment_params, display_if }) => {
             ]
           },
           {
-            "policy-joint_owner": "yes"
+            "context.policy-joint_owner_sync": "yes"
           }
         ]
       },
