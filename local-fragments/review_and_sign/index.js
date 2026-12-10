@@ -789,6 +789,15 @@ export default ({ fragment_params }) => {
           required: true,
           errors: {
             field_required: "Required"
+          },
+          display_if: {
+            "context.investor_2-advisor_info_consent_saved": {
+              $truthy: false
+            }
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-investor_2_advisor_info_consent"
           }
         },
         {

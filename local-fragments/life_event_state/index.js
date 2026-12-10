@@ -1101,6 +1101,167 @@ export default ({ fragment_params }) => {
           }
         },
         {
+          id: "investor_1-advisor_info_consent_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-investor_1_advisor_info_consent",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "investor_2-advisor_info_consent_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-investor_2_advisor_info_consent",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "policy-minor_child_advisor_info_consent_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-minor_child_advisor_info_consent",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "investor_1-translator_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-investor_1_translator",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "investor_1-translator_name_saved",
+          type: "multi_eim_sync_field",
+          eim: {
+            pipeline_association_label: "Policy",
+            field_keys: {
+              first_name: {
+                field_key: "policy-investor_1_translator_name.first_name",
+                primitive_type: "EIM::String"
+              },
+              last_name: {
+                field_key: "policy-investor_1_translator_name.last_name",
+                primitive_type: "EIM::String"
+              }
+            }
+          }
+        },
+        {
+          id: "investor_1-translator_name_saved_has",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "investor_1-translator_name_saved"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved || {}; return Object.keys(s).some(function (k) { return !!s[k]; }) ? 'yes' : null;",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved || {}; return Object.keys(s).some(function (k) { return !!s[k]; }) ? 'yes' : null;"
+          }
+        },
+        {
+          id: "investor_1-translator_relationship_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-investor_1_translator_relationship",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "policy-a8908_notify_address_option_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-a8908_notify_address_option",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "policy-a8908_notify_address_saved",
+          type: "multi_eim_sync_field",
+          eim: {
+            pipeline_association_label: "Policy",
+            field_keys: {
+              building_number: {
+                field_key: "policy-a8908_notify_address.building_number",
+                primitive_type: "EIM::String"
+              },
+              city: {
+                field_key: "policy-a8908_notify_address.city",
+                primitive_type: "EIM::String"
+              },
+              country: {
+                field_key: "policy-a8908_notify_address.country",
+                primitive_type: "EIM::String"
+              },
+              postal_code: {
+                field_key: "policy-a8908_notify_address.postal_code",
+                primitive_type: "EIM::String"
+              },
+              state_province_code: {
+                field_key: "policy-a8908_notify_address.state_province_code",
+                primitive_type: "EIM::String"
+              },
+              street_name: {
+                field_key: "policy-a8908_notify_address.street_name",
+                primitive_type: "EIM::String"
+              },
+              unit_number: {
+                field_key: "policy-a8908_notify_address.unit_number",
+                primitive_type: "EIM::String"
+              }
+            }
+          }
+        },
+        {
+          id: "policy-a8908_notify_address_saved_has",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "policy-a8908_notify_address_saved"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved || {}; return Object.keys(s).some(function (k) { return !!s[k]; }) ? 'yes' : null;",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved || {}; return Object.keys(s).some(function (k) { return !!s[k]; }) ? 'yes' : null;"
+          }
+        },
+        {
+          id: "policy-a8908_notify_location_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-a8908_notify_location",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "policy-advisor_is_witness_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-advisor_is_witness",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "witness-email_saved",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-witness_email",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
           id: "life_event-record_sync_fragment",
           type: "fragment_inclusion",
           fragment_name: "local-fragments/life_event_record_sync",

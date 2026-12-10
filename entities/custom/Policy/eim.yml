@@ -5615,3 +5615,57 @@
 - field_key: policy-second_insured_id
   field_label: Policy Second Insured ID
   primitive_type: EIM::String
+- field_key: policy-investor_1_advisor_info_consent
+  field_label: Policy Investor 1 Advisor Info Consent
+  primitive_type: EIM::String
+- field_key: policy-investor_2_advisor_info_consent
+  field_label: Policy Investor 2 Advisor Info Consent
+  primitive_type: EIM::String
+- field_key: policy-minor_child_advisor_info_consent
+  field_label: Policy Minor Child Advisor Info Consent
+  primitive_type: EIM::String
+- field_key: policy-advisor_is_witness
+  field_label: Policy Advisor Is Witness
+  primitive_type: EIM::String
+- field_key: policy-witness_email
+  field_label: Policy Witness Email
+  primitive_type: EIM::String
+- field_key: policy-investor_1_translator
+  field_label: Policy Investor 1 Translator
+  primitive_type: EIM::String
+- field_key: policy-investor_1_translator_name.first_name
+  field_label: Policy Investor 1 Translator Name - First Name
+  primitive_type: EIM::String
+- field_key: policy-investor_1_translator_name.last_name
+  field_label: Policy Investor 1 Translator Name - Last Name
+  primitive_type: EIM::String
+- field_key: policy-investor_1_translator_relationship
+  field_label: Policy Investor 1 Translator Relationship
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_address_option
+  field_label: Policy A8908 Notify Address Option
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_address.building_number
+  field_label: Policy A8908 Notify Address - Building Number
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_address.city
+  field_label: Policy A8908 Notify Address - City
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_address.country
+  field_label: Policy A8908 Notify Address - Country
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_address.postal_code
+  field_label: Policy A8908 Notify Address - Postal Code
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_address.state_province_code
+  field_label: Policy A8908 Notify Address - State Province Code
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_address.street_name
+  field_label: Policy A8908 Notify Address - Street Name
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_address.unit_number
+  field_label: Policy A8908 Notify Address - Unit Number
+  primitive_type: EIM::String
+- field_key: policy-a8908_notify_location
+  field_label: Policy A8908 Notify Location
+  primitive_type: EIM::String

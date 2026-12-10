@@ -541,12 +541,22 @@ export default ({ fragment_params }) => {
           }
         },
         {
+          id: "life_event-saved_answers_note",
+          type: "form_note",
+          value: "Answers saved when the policy was applied for are used for this update. Only questions without a saved answer are shown."
+        },
+        {
           id: "policy-consent_heading",
           type: "form_paragraph",
+          display_if: {
+            "context.investor_1-advisor_info_consent_saved": {
+              $truthy: false
+            }
+          },
           value: "Consent to disclose additional information to your advisor. By signing, the insureds give consent to share additional information about them and their insurance application with the advisor, and the advisor agrees to use it only to help discuss insurance options and explain underwriting decisions."
         },
         {
-          id: "investor_1-advisor_info_consent",
+          id: "investor_1-advisor_info_consent_entry",
           type: "radio_group",
           title: "First insured: indicate whether additional information may be shared with your advisor",
           options: [
@@ -562,10 +572,33 @@ export default ({ fragment_params }) => {
           required: true,
           errors: {
             field_required: "Required"
+          },
+          display_if: {
+            "context.investor_1-advisor_info_consent_saved": {
+              $truthy: false
+            }
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-investor_1_advisor_info_consent"
           }
         },
         {
-          id: "investor_2-advisor_info_consent",
+          id: "investor_1-advisor_info_consent",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.investor_1-advisor_info_consent_saved",
+            entry: "investor_1-advisor_info_consent_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "investor_2-advisor_info_consent_entry",
           type: "radio_group",
           title: "Joint insured: indicate whether additional information may be shared with your advisor",
           options: [
@@ -579,6 +612,9 @@ export default ({ fragment_params }) => {
             }
           ],
           required: true,
+          errors: {
+            field_required: "Required"
+          },
           display_if: {
             $and: [
               {
@@ -586,15 +622,35 @@ export default ({ fragment_params }) => {
               },
               {
                 "context.advisor_or_client_driven": "advisor_led"
+              },
+              {
+                "context.investor_2-advisor_info_consent_saved": {
+                  $truthy: false
+                }
               }
             ]
           },
-          errors: {
-            field_required: "Required"
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-investor_2_advisor_info_consent"
           }
         },
         {
-          id: "policy-minor_child_advisor_info_consent",
+          id: "investor_2-advisor_info_consent",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.investor_2-advisor_info_consent_saved",
+            entry: "investor_2-advisor_info_consent_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "policy-minor_child_advisor_info_consent_entry",
           type: "radio_group",
           title: "Minor child insured: indicate whether additional information may be shared with the advisor (the parent or legal guardian signing for the child chooses)",
           options: [
@@ -608,17 +664,44 @@ export default ({ fragment_params }) => {
             }
           ],
           required: true,
-          display_if: {
-            "policy-children_added": "yes"
-          },
           errors: {
             field_required: "Required"
+          },
+          display_if: {
+            $and: [
+              {
+                "policy-children_added": "yes"
+              },
+              {
+                "context.policy-minor_child_advisor_info_consent_saved": {
+                  $truthy: false
+                }
+              }
+            ]
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-minor_child_advisor_info_consent"
           }
         },
         {
-          id: "investor_1-translator",
+          id: "policy-minor_child_advisor_info_consent",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.policy-minor_child_advisor_info_consent_saved",
+            entry: "policy-minor_child_advisor_info_consent_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "investor_1-translator_entry",
           type: "radio_group",
-          title: "Who translated this update into the language the client reads, speaks and understands?",
+          title: "Who translated the application into the language the client reads, speaks and understands?",
           options: [
             {
               value: "advisor",
@@ -630,43 +713,54 @@ export default ({ fragment_params }) => {
             }
           ],
           required: true,
-          display_if: {
-            "context.investor_1-understands_english": "no"
-          },
           errors: {
             field_required: "Required"
+          },
+          display_if: {
+            $and: [
+              {
+                "context.investor_1-understands_english": "no"
+              },
+              {
+                "context.investor_1-translator_saved": {
+                  $truthy: false
+                }
+              }
+            ]
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-investor_1_translator"
           }
         },
         {
-          id: "investor_1-translator_name",
+          id: "investor_1-translator",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.investor_1-translator_saved",
+            entry: "investor_1-translator_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "investor_1-translator_name_entry",
           type: "name_field",
-          title: "Name",
+          title: "Translator’s name",
           label: {
             first_name: "First name",
             last_name: "Last name"
           },
           required: true,
-          display_if: {
-            $and: [
-              {
-                "context.investor_1-understands_english": "no"
-              },
-              {
-                "investor_1-translator": "other_person"
-              }
-            ]
-          },
           errors: {
             first_name_required: "Required",
             last_name_required: "Required",
             field_required: "Required"
-          }
-        },
-        {
-          id: "investor_1-translator_relationship",
-          type: "free_text_field",
-          label: "Relationship to the client",
-          required: true,
+          },
           display_if: {
             $and: [
               {
@@ -674,16 +768,78 @@ export default ({ fragment_params }) => {
               },
               {
                 "investor_1-translator": "other_person"
+              },
+              {
+                "context.investor_1-translator_name_saved_has": {
+                  $truthy: false
+                }
               }
             ]
           },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-investor_1_translator_name"
+          }
+        },
+        {
+          id: "investor_1-translator_name",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.investor_1-translator_name_saved",
+            entry: "investor_1-translator_name_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "investor_1-translator_relationship_entry",
+          type: "free_text_field",
+          label: "Translator’s relationship to the client",
+          required: true,
           errors: {
             field_required: "Required"
           },
-          max_length: 53
+          max_length: 53,
+          display_if: {
+            $and: [
+              {
+                "context.investor_1-understands_english": "no"
+              },
+              {
+                "investor_1-translator": "other_person"
+              },
+              {
+                "context.investor_1-translator_relationship_saved": {
+                  $truthy: false
+                }
+              }
+            ]
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-investor_1_translator_relationship"
+          }
         },
         {
-          id: "policy-a8908_notify_address_option",
+          id: "investor_1-translator_relationship",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.investor_1-translator_relationship_saved",
+            entry: "investor_1-translator_relationship_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "policy-a8908_notify_address_option_entry",
           type: "radio_group",
           title: "Address for future notifications",
           options: [
@@ -701,18 +857,48 @@ export default ({ fragment_params }) => {
             }
           ],
           required: true,
-          display_if: {
-            "context.application_form": "17-8908"
-          },
           errors: {
             field_required: "Required"
+          },
+          display_if: {
+            $and: [
+              {
+                "context.application_form": "17-8908"
+              },
+              {
+                "context.policy-a8908_notify_address_option_saved": {
+                  $truthy: false
+                }
+              }
+            ]
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-a8908_notify_address_option"
           }
         },
         {
-          id: "policy-a8908_notify_address",
+          id: "policy-a8908_notify_address_option",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.policy-a8908_notify_address_option_saved",
+            entry: "policy-a8908_notify_address_option_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "policy-a8908_notify_address_entry",
           type: "address_field",
           title: "Address for future notifications",
           required: true,
+          errors: {
+            field_required: "Required"
+          },
           display_if: {
             $and: [
               {
@@ -720,11 +906,31 @@ export default ({ fragment_params }) => {
               },
               {
                 "policy-a8908_notify_address_option": "other"
+              },
+              {
+                "context.policy-a8908_notify_address_saved_has": {
+                  $truthy: false
+                }
               }
             ]
           },
-          errors: {
-            field_required: "Required"
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-a8908_notify_address"
+          }
+        },
+        {
+          id: "policy-a8908_notify_address",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.policy-a8908_notify_address_saved",
+            entry: "policy-a8908_notify_address_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
           }
         },
         {
@@ -741,9 +947,10 @@ export default ({ fragment_params }) => {
           }
         },
         {
-          id: "policy-a8908_notify_location",
+          id: "policy-a8908_notify_location_entry",
           type: "free_text_field",
           label: "The physical location of the residence or principal place of business, if the address is a P.O. box",
+          max_length: 101,
           display_if: {
             $and: [
               {
@@ -751,13 +958,35 @@ export default ({ fragment_params }) => {
               },
               {
                 "policy-a8908_notify_address_option": "other"
+              },
+              {
+                "context.policy-a8908_notify_location_saved": {
+                  $truthy: false
+                }
               }
             ]
           },
-          max_length: 101
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-a8908_notify_location"
+          }
         },
         {
-          id: "policy-advisor_is_witness",
+          id: "policy-a8908_notify_location",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.policy-a8908_notify_location_saved",
+            entry: "policy-a8908_notify_location_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "policy-advisor_is_witness_entry",
           type: "radio_group",
           title: "Is the advisor the witness?",
           options: [
@@ -773,20 +1002,70 @@ export default ({ fragment_params }) => {
           required: true,
           errors: {
             field_required: "Required"
+          },
+          display_if: {
+            "context.policy-advisor_is_witness_saved": {
+              $truthy: false
+            }
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-advisor_is_witness"
           }
         },
         {
-          id: "witness-email",
+          id: "policy-advisor_is_witness",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.policy-advisor_is_witness_saved",
+            entry: "policy-advisor_is_witness_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
+          }
+        },
+        {
+          id: "witness-email_entry",
           type: "free_text_field",
           label: "Witness’s email address",
           validation: "email",
           required: true,
-          display_if: {
-            "policy-advisor_is_witness": "no"
-          },
           errors: {
             invalid_value: "Enter a valid value",
             field_required: "Required"
+          },
+          display_if: {
+            $and: [
+              {
+                "policy-advisor_is_witness": "no"
+              },
+              {
+                "context.witness-email_saved": {
+                  $truthy: false
+                }
+              }
+            ]
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_key: "policy-witness_email"
+          }
+        },
+        {
+          id: "witness-email",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            saved: "context.witness-email_saved",
+            entry: "witness-email_entry"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);",
+            onUpdated: "inputData = inputData || {}; var s = inputData.saved; var has = s && (typeof s !== 'object' || Object.keys(s).some(function (k) { return !!s[k]; })); return has ? s : (inputData.entry || null);"
           }
         },
         {
