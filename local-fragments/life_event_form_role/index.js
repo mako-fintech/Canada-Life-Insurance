@@ -54,6 +54,11 @@ const ONBOARDING_PAGES = insuranceFormRole({ fragment_params: { role_key: "data_
  * through its own eim. Answers the event doesn't change are locked: `lock` maps a fragment name to the disabled
  * condition for its fields (no entry: editable). `patch` adjusts single fields by id.
  */
+// Questions about this signing, not the client: asked again every workflow, so never locked.
+const PER_SIGNING = /-(translator|translator_name|translator_relationship)$/;
+// Only saved answers (fields with their own eim) are locked; anything else can't be pulled in and is asked each time.
+const lockable = (field) => !NOT_INPUTS.has(field.type) && Boolean(field.eim) && !PER_SIGNING.test(field.id);
+
 const onboardingPage = (id, next, lock = {}, patch = {}) => {
   const { fields, next: _next, display_if: _display_if, ...page } = ONBOARDING_PAGES.find((p) => p.id === id);
   return {
@@ -61,7 +66,7 @@ const onboardingPage = (id, next, lock = {}, patch = {}) => {
     fields: fields.flatMap((inclusion) => {
       const disabled = lock[inclusion.fragment_name];
       return FRAGMENTS[inclusion.fragment_name]({ fragment_params: inclusion.fragment_params, display_if: inclusion.display_if }).map((field) => {
-        const locked = disabled && !NOT_INPUTS.has(field.type) ? { ...field, disabled } : field;
+        const locked = disabled && lockable(field) ? { ...field, disabled } : field;
         return patch[field.id] ? { ...locked, ...patch[field.id] } : locked;
       });
     }),
