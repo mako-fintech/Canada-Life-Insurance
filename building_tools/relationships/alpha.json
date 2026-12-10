@@ -5,11 +5,11 @@
         "cardinality": "ONE_TO_MANY",
         "entity_type": "Investor",
         "custom_entity_type_id": null,
-        "entity_identity_field_id": null, //Investor related_policy_ids
+        "entity_identity_field_id": 5146688, //Investor related_policy_ids
         "target_entity_type": "CustomEntityInstance",
-        "target_custom_entity_type_id": null, //Policy
-        "target_entity_identity_field_id": null, //Policy policy_id
-        "value_source_id": null, //Policy policy_id
+        "target_custom_entity_type_id": 716, //Policy
+        "target_entity_identity_field_id": 5146999, //Policy policy_id
+        "value_source_id": 5146999, //Policy policy_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
@@ -52,19 +52,19 @@
         "description": "Policy to Investors",
         "cardinality": "ONE_TO_MANY",
         "entity_type": "CustomEntityInstance",
-        "custom_entity_type_id": null, //Policy
-        "entity_identity_field_id": null, //Policy related_investor_ids
+        "custom_entity_type_id": 716, //Policy
+        "entity_identity_field_id": 5147000, //Policy related_investor_ids
         "target_entity_type": "Investor",
         "target_custom_entity_type_id": null,
-        "target_entity_identity_field_id": null, //Investor investor_id
-        "value_source_id": null, //Investor investor_id
+        "target_entity_identity_field_id": 5146687, //Investor investor_id
+        "value_source_id": 5146687, //Investor investor_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
                     "context_params": {
                         "source": {
                             "entity_type": "CustomEntityInstance",
-                            "custom_entity_type_id": null //Policy
+                            "custom_entity_type_id": 716 //Policy
                         }
                     },
                     "filter_mappings": [
@@ -100,19 +100,19 @@
         "description": "Policy to first insured",
         "cardinality": "ONE_TO_MANY",
         "entity_type": "CustomEntityInstance",
-        "custom_entity_type_id": null, //Policy
+        "custom_entity_type_id": 716, //Policy
         "entity_identity_field_id": null, //Policy policy-first_insured_id
         "target_entity_type": "Investor",
         "target_custom_entity_type_id": null,
-        "target_entity_identity_field_id": null, //Investor investor_id
-        "value_source_id": null, //Investor investor_id
+        "target_entity_identity_field_id": 5146687, //Investor investor_id
+        "value_source_id": 5146687, //Investor investor_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
                     "context_params": {
                         "source": {
                             "entity_type": "CustomEntityInstance",
-                            "custom_entity_type_id": null //Policy
+                            "custom_entity_type_id": 716 //Policy
                         }
                     },
                     "filter_mappings": [
@@ -148,19 +148,19 @@
         "description": "Policy to second insured",
         "cardinality": "ONE_TO_MANY",
         "entity_type": "CustomEntityInstance",
-        "custom_entity_type_id": null, //Policy
+        "custom_entity_type_id": 716, //Policy
         "entity_identity_field_id": null, //Policy policy-second_insured_id
         "target_entity_type": "Investor",
         "target_custom_entity_type_id": null,
-        "target_entity_identity_field_id": null, //Investor investor_id
-        "value_source_id": null, //Investor investor_id
+        "target_entity_identity_field_id": 5146687, //Investor investor_id
+        "value_source_id": 5146687, //Investor investor_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
                     "context_params": {
                         "source": {
                             "entity_type": "CustomEntityInstance",
-                            "custom_entity_type_id": null //Policy
+                            "custom_entity_type_id": 716 //Policy
                         }
                     },
                     "filter_mappings": [
@@ -197,11 +197,11 @@
         "cardinality": "ONE_TO_MANY",
         "entity_type": "Investor",
         "custom_entity_type_id": null,
-        "entity_identity_field_id": null, //Investor investor-spouse_investor_id
+        "entity_identity_field_id": 5180400, //Investor investor-spouse_investor_id
         "target_entity_type": "Investor",
         "target_custom_entity_type_id": null,
-        "target_entity_identity_field_id": null, //Investor investor_id
-        "value_source_id": null, //Investor investor_id
+        "target_entity_identity_field_id": 5146687, //Investor investor_id
+        "value_source_id": 5146687, //Investor investor_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
@@ -245,11 +245,11 @@
         "cardinality": "ONE_TO_MANY",
         "entity_type": "Investor",
         "custom_entity_type_id": null,
-        "entity_identity_field_id": null, //Investor investor_id
+        "entity_identity_field_id": 5146687, //Investor investor_id
         "target_entity_type": "CustomEntityInstance",
-        "target_custom_entity_type_id": null, //Household
-        "target_entity_identity_field_id": null, //Household related_investor_ids
-        "value_source_id": null, //Investor investor_id
+        "target_custom_entity_type_id": 717, //Household
+        "target_entity_identity_field_id": 5147003, //Household related_investor_ids
+        "value_source_id": 5146687, //Investor investor_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
@@ -292,19 +292,19 @@
         "description": "Household to Investors",
         "cardinality": "ONE_TO_MANY",
         "entity_type": "CustomEntityInstance",
-        "custom_entity_type_id": null, //Household
-        "entity_identity_field_id": null, //Household related_investor_ids
+        "custom_entity_type_id": 717, //Household
+        "entity_identity_field_id": 5147003, //Household related_investor_ids
         "target_entity_type": "Investor",
         "target_custom_entity_type_id": null,
-        "target_entity_identity_field_id": null, //Investor investor_id
-        "value_source_id": null, //Investor investor_id
+        "target_entity_identity_field_id": 5146687, //Investor investor_id
+        "value_source_id": 5146687, //Investor investor_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
                     "context_params": {
                         "source": {
                             "entity_type": "CustomEntityInstance",
-                            "custom_entity_type_id": null //Household
+                            "custom_entity_type_id": 717 //Household
                         }
                     },
                     "filter_mappings": [
@@ -340,19 +340,19 @@
         "description": "Policy to Household",
         "cardinality": "ONE_TO_MANY",
         "entity_type": "CustomEntityInstance",
-        "custom_entity_type_id": null, //Policy
-        "entity_identity_field_id": null, //Policy household_id
+        "custom_entity_type_id": 716, //Policy
+        "entity_identity_field_id": 5146694, //Policy household_id
         "target_entity_type": "CustomEntityInstance",
-        "target_custom_entity_type_id": null, //Household
-        "target_entity_identity_field_id": null, //Household household_id
-        "value_source_id": null, //Household household_id
+        "target_custom_entity_type_id": 717, //Household
+        "target_entity_identity_field_id": 5147002, //Household household_id
+        "value_source_id": 5147002, //Household household_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
                     "context_params": {
                         "source": {
                             "entity_type": "CustomEntityInstance",
-                            "custom_entity_type_id": null //Policy
+                            "custom_entity_type_id": 716 //Policy
                         }
                     },
                     "filter_mappings": [
@@ -388,19 +388,19 @@
         "description": "Household to Policies",
         "cardinality": "ONE_TO_MANY",
         "entity_type": "CustomEntityInstance",
-        "custom_entity_type_id": null, //Household
-        "entity_identity_field_id": null, //Household household_id
+        "custom_entity_type_id": 717, //Household
+        "entity_identity_field_id": 5147002, //Household household_id
         "target_entity_type": "CustomEntityInstance",
-        "target_custom_entity_type_id": null, //Policy
-        "target_entity_identity_field_id": null, //Policy household_id
-        "value_source_id": null, //Household household_id
+        "target_custom_entity_type_id": 716, //Policy
+        "target_entity_identity_field_id": 5146694, //Policy household_id
+        "value_source_id": 5147002, //Household household_id
         "relationship_filter": {
             "filter_schema": {
                 "dynamic": {
                     "context_params": {
                         "source": {
                             "entity_type": "CustomEntityInstance",
-                            "custom_entity_type_id": null //Household
+                            "custom_entity_type_id": 717 //Household
                         }
                     },
                     "filter_mappings": [
