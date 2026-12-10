@@ -101,7 +101,7 @@
         "cardinality": "ONE_TO_MANY",
         "entity_type": "CustomEntityInstance",
         "custom_entity_type_id": 716, //Policy
-        "entity_identity_field_id": null, //Policy policy-first_insured_id
+        "entity_identity_field_id": 5180414, //Policy policy-first_insured_id
         "target_entity_type": "Investor",
         "target_custom_entity_type_id": null,
         "target_entity_identity_field_id": 5146687, //Investor investor_id
@@ -149,7 +149,7 @@
         "cardinality": "ONE_TO_MANY",
         "entity_type": "CustomEntityInstance",
         "custom_entity_type_id": 716, //Policy
-        "entity_identity_field_id": null, //Policy policy-second_insured_id
+        "entity_identity_field_id": 5180415, //Policy policy-second_insured_id
         "target_entity_type": "Investor",
         "target_custom_entity_type_id": null,
         "target_entity_identity_field_id": 5146687, //Investor investor_id
