@@ -1,7 +1,8 @@
 /**
- * Generated: syncs the client's, second insured's, policy's and advisor's saved record data into the Life Event,
- * under the onboarding's field ids, so the Life Event's Core UPDATE mapping prints what's already on record.
- * Built from the onboarding schemas and the 17-8921 / 17-8908 Core mappings; regenerate rather than edit.
+ * Syncs the client's, second insured's, policy's and advisor's saved record data into the Life Event, under the
+ * onboarding's field ids, so the Beneficiary Update PDFs print what's already on record. Checkbox groups are synced
+ * as arrays and turned back into the checkbox shape by an iframe_loader. Generated once from the onboarding schemas
+ * and the 17-8921 / 17-8908 Core mappings; edit by hand from here on.
  */
 export default () => [
   {
