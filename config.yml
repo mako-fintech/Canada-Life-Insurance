@@ -488,6 +488,22 @@ organization:
             send_if: {}
             dynamic_send_if: {"$and": [{"investor_1-signer_email": {"$truthy": true}}, {"$or": [{"advisor_or_client_driven": "client_led"}, {"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
             email_field_key: investor_1-signer_email
+          - role_name: Investor 2
+            signatory: investor_2
+            display_name: Second Insured
+            entry_point: investor_2_consent_page
+            form_schema: form_bundles/Life Event/Form Role 4 - Investor 2.json
+            default_email: skip@example.com
+            email_editable: false
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if: {"$and": [{"investor_2-email": {"$truthy": true}}, {"second_insured": "yes"}, {"$or": [{"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
+            email_field_key: investor_2-email
           - role_name: Joint Owner
             signatory: joint_owner
             display_name: Joint Owner
@@ -504,3 +520,33 @@ organization:
             send_if: {}
             dynamic_send_if: {"$and": [{"joint_owner-email": {"$truthy": true}}, {"policy-joint_owner": "yes"}, {"$or": [{"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
             email_field_key: joint_owner-email
+          - role_name: Witness
+            signatory: witness
+            display_name: Witness
+            entry_point: witness_details_page
+            form_schema: form_bundles/Life Event/Form Role 5 - Witness.json
+            default_email: skip@example.com
+            email_editable: false
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if: {"$and": [{"witness-email": {"$truthy": true}}, {"policy-advisor_is_witness": "no"}, {"$or": [{"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
+            email_field_key: witness-email
+          - role_name: Advisor
+            signatory: advisor
+            display_name: Advisor
+            entry_point: advisor_signing_location_page
+            form_schema: form_bundles/Life Event/Form Role 6 - Advisor.json
+            default_email: '{context.advisor-employee_record.email}'
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {"$or": [{"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}

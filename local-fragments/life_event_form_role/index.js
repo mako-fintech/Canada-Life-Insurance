@@ -516,6 +516,288 @@ export default ({ fragment_params }) => {
           }
         }
       ],
+      next: "consents_page"
+    },
+    {
+      id: "consents_page",
+      type: "page",
+      title: "Canada Life",
+      subtitle: "Consents and witness",
+      sidebar_section: "Beneficiaries",
+      sidebar_title: "Consents and witness",
+      fields: [
+        {
+          id: "investor_1-pdf_marital_status",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            new_status: "investor_1-new_marital_status",
+            on_file: "context.investor_1-marital_status"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; return inputData.new_status || inputData.on_file || null;",
+            onUpdated: "inputData = inputData || {}; return inputData.new_status || inputData.on_file || null;"
+          }
+        },
+        {
+          id: "policy-consent_heading",
+          type: "form_paragraph",
+          value: "Consent to disclose additional information to your advisor. By signing, the insureds give consent to share additional information about them and their insurance application with the advisor, and the advisor agrees to use it only to help discuss insurance options and explain underwriting decisions."
+        },
+        {
+          id: "investor_1-advisor_info_consent",
+          type: "radio_group",
+          title: "First insured: indicate whether additional information may be shared with your advisor",
+          options: [
+            {
+              value: "yes",
+              label: "Yes"
+            },
+            {
+              value: "no",
+              label: "No"
+            }
+          ],
+          required: true,
+          errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "investor_2-advisor_info_consent",
+          type: "radio_group",
+          title: "Joint insured: indicate whether additional information may be shared with your advisor",
+          options: [
+            {
+              value: "yes",
+              label: "Yes"
+            },
+            {
+              value: "no",
+              label: "No"
+            }
+          ],
+          required: true,
+          display_if: {
+            $and: [
+              {
+                "context.second_insured": "yes"
+              },
+              {
+                "context.advisor_or_client_driven": "advisor_led"
+              }
+            ]
+          },
+          errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "policy-minor_child_advisor_info_consent",
+          type: "radio_group",
+          title: "Minor child insured: indicate whether additional information may be shared with the advisor (the parent or legal guardian signing for the child chooses)",
+          options: [
+            {
+              value: "yes",
+              label: "Yes"
+            },
+            {
+              value: "no",
+              label: "No"
+            }
+          ],
+          required: true,
+          display_if: {
+            "policy-children_added": "yes"
+          },
+          errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "investor_1-translator",
+          type: "radio_group",
+          title: "Who translated this update into the language the client reads, speaks and understands?",
+          options: [
+            {
+              value: "advisor",
+              label: "The advisor"
+            },
+            {
+              value: "other_person",
+              label: "The following person:"
+            }
+          ],
+          required: true,
+          display_if: {
+            "context.investor_1-understands_english": "no"
+          },
+          errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "investor_1-translator_name",
+          type: "name_field",
+          title: "Name",
+          label: {
+            first_name: "First name",
+            last_name: "Last name"
+          },
+          required: true,
+          display_if: {
+            $and: [
+              {
+                "context.investor_1-understands_english": "no"
+              },
+              {
+                "investor_1-translator": "other_person"
+              }
+            ]
+          },
+          errors: {
+            first_name_required: "Required",
+            last_name_required: "Required",
+            field_required: "Required"
+          }
+        },
+        {
+          id: "investor_1-translator_relationship",
+          type: "free_text_field",
+          label: "Relationship to the client",
+          required: true,
+          display_if: {
+            $and: [
+              {
+                "context.investor_1-understands_english": "no"
+              },
+              {
+                "investor_1-translator": "other_person"
+              }
+            ]
+          },
+          errors: {
+            field_required: "Required"
+          },
+          max_length: 53
+        },
+        {
+          id: "policy-a8908_notify_address_option",
+          type: "radio_group",
+          title: "Address for future notifications",
+          options: [
+            {
+              value: "first_insured",
+              label: "Same as first insured’s home address"
+            },
+            {
+              value: "first_owner",
+              label: "Same as first owner’s address"
+            },
+            {
+              value: "other",
+              label: "Another address"
+            }
+          ],
+          required: true,
+          display_if: {
+            "context.application_form": "17-8908"
+          },
+          errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "policy-a8908_notify_address",
+          type: "address_field",
+          title: "Address for future notifications",
+          required: true,
+          display_if: {
+            $and: [
+              {
+                "context.application_form": "17-8908"
+              },
+              {
+                "policy-a8908_notify_address_option": "other"
+              }
+            ]
+          },
+          errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "policy-a8908_notify_address_line",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            address: "policy-a8908_notify_address"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var a = inputData.address || {}; var num = [a.unit_number, a.building_number].filter(function (x) { return !!x; }).join('-'); var line = [num, a.street_name].filter(function (x) { return !!x; }).join(' '); return line || null;",
+            onUpdated: "inputData = inputData || {}; var a = inputData.address || {}; var num = [a.unit_number, a.building_number].filter(function (x) { return !!x; }).join('-'); var line = [num, a.street_name].filter(function (x) { return !!x; }).join(' '); return line || null;"
+          }
+        },
+        {
+          id: "policy-a8908_notify_location",
+          type: "free_text_field",
+          label: "The physical location of the residence or principal place of business, if the address is a P.O. box",
+          display_if: {
+            $and: [
+              {
+                "context.application_form": "17-8908"
+              },
+              {
+                "policy-a8908_notify_address_option": "other"
+              }
+            ]
+          },
+          max_length: 101
+        },
+        {
+          id: "policy-advisor_is_witness",
+          type: "radio_group",
+          title: "Is the advisor the witness?",
+          options: [
+            {
+              value: "yes",
+              label: "Yes"
+            },
+            {
+              value: "no",
+              label: "No"
+            }
+          ],
+          required: true,
+          errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "witness-email",
+          type: "free_text_field",
+          label: "Witness’s email address",
+          validation: "email",
+          required: true,
+          display_if: {
+            "policy-advisor_is_witness": "no"
+          },
+          errors: {
+            invalid_value: "Enter a valid value",
+            field_required: "Required"
+          }
+        },
+        {
+          id: "policy-witness_note",
+          type: "form_note",
+          value: "The witness gets their own link to sign as witness, after the client.",
+          display_if: {
+            "policy-advisor_is_witness": "no"
+          }
+        }
+      ],
       next: role_key === "data_entry" ? "life_event_review_page" : "investor_1_signing_location_page"
     },
     {

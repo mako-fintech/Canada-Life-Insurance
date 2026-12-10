@@ -8,8 +8,11 @@
         {
           "review": {
             "$in": [
+              "Internal",
               "Investor 1",
-              "Joint Owner"
+              "Investor 2",
+              "Joint Owner",
+              "Witness"
             ]
           }
         },
@@ -184,8 +187,11 @@
         {
           "review": {
             "$in": [
+              "Internal",
               "Investor 1",
-              "Joint Owner"
+              "Investor 2",
+              "Joint Owner",
+              "Witness"
             ]
           }
         },
@@ -333,7 +339,7 @@
       "insured_1_mailing_city": "investor_1-mailing_address.city",
       "insured_1_mailing_postal_code": "investor_1-mailing_address.postal_code",
       "insured_1_mailing_province": "investor_1-mailing_address.state_province_code",
-      "insured_1_marital_status": "investor_1-new_marital_status",
+      "insured_1_marital_status": "investor_1-pdf_marital_status",
       "insured_1_middle_name": "investor_1-middle_name",
       "insured_1_residence_jurisdiction": "investor_1-residence_jurisdiction",
       "insured_1_residence_location": "investor_1-residence_location",

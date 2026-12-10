@@ -1,0 +1,10 @@
+[
+  {
+    "id": "investor_2_fragment",
+    "type": "fragment_inclusion",
+    "fragment_name": "local-fragments/review_and_sign",
+    "fragment_params": {
+      "role_key": "investor_2"
+    }
+  }
+]
