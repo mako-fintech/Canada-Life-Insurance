@@ -535,70 +535,29 @@ export default ({ fragment_params }) => {
             },
             {
               value: "birth_adoption",
-              label: "Birth or adoption of a child (Not yet implemented)"
+              label: "Birth or adoption of a child"
             },
             {
               value: "move",
-              label: "Move to a new address or province (Not yet implemented)"
+              label: "Move to a new address or province"
             },
             {
               value: "employment_change",
-              label: "Change of job or retirement (Not yet implemented)"
+              label: "Change of job or retirement"
             },
             {
               value: "leaving_canada",
-              label: "Moving outside Canada (Not yet implemented)"
+              label: "Moving outside Canada"
             },
             {
               value: "beneficiary_death",
-              label: "Death of a beneficiary (Not yet implemented)"
+              label: "Death of a beneficiary"
             }
           ],
           pre_fill_required: true,
           required: true,
           errors: {
             field_required: "Required"
-          }
-        },
-        {
-          id: "life_event-not_implemented_note",
-          type: "form_note",
-          value: "Life events marked (Not yet implemented) aren’t available yet. Uncheck them to launch the workflow.",
-          display_if: {
-            $or: [
-              {
-                "life_event.birth_adoption": "birth_adoption"
-              },
-              {
-                "life_event.move": "move"
-              },
-              {
-                "life_event.employment_change": "employment_change"
-              },
-              {
-                "life_event.leaving_canada": "leaving_canada"
-              },
-              {
-                "life_event.beneficiary_death": "beneficiary_death"
-              }
-            ]
-          }
-        },
-        {
-          id: "life_event-implemented_check",
-          type: "iframe_loader",
-          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
-          height: "0px",
-          input_mapping: {
-            event: "life_event"
-          },
-          meta_data: {
-            onRegistered: "inputData = inputData || {}; var e = inputData.event || {}; return ['birth_adoption', 'move', 'employment_change', 'leaving_canada', 'beneficiary_death'].filter(function (k) { return !!e[k]; }).length === 0;",
-            onUpdated: "inputData = inputData || {}; var e = inputData.event || {}; return ['birth_adoption', 'move', 'employment_change', 'leaving_canada', 'beneficiary_death'].filter(function (k) { return !!e[k]; }).length === 0;"
-          },
-          required: true,
-          errors: {
-            field_required: "Uncheck the life events that aren’t available yet."
           }
         },
         {
@@ -625,16 +584,28 @@ export default ({ fragment_params }) => {
           options: [
             {
               value: "advisor_led",
-              label: "The advisor enters the update, then the client reviews and signs"
+              label: "The advisor enters the update; the client signs only if a document is needed"
             },
             {
               value: "client_led",
-              label: "The client enters the update and signs"
+              label: "The client enters the update, and signs if a document is needed"
             }
           ],
           pre_fill_required: true,
           required: true,
           errors: {
+            field_required: "Required"
+          }
+        },
+        {
+          id: "investor_1-signer_email",
+          type: "free_text_field",
+          label: "Client’s email address (for entering the update or signing)",
+          validation: "email",
+          binding: [{ condition: { "investor_1-record_email": { $truthy: true } }, copy_value: "investor_1-record_email" }],
+          required: true,
+          errors: {
+            invalid_value: "Enter a valid value",
             field_required: "Required"
           }
         },

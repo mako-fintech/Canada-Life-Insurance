@@ -614,3 +614,51 @@
   first_name_field: false
   last_name_field: false
   entity_name_field: false
+- field_key: investor-new_child_relationship
+  field_label: Investor New child relationship
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-new_child_name.first_name
+  field_label: Investor New child name first name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-new_child_name.last_name
+  field_label: Investor New child name last name
+  entity_type: Investor
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-new_child_birthdate
+  field_label: Investor New child birthdate
+  entity_type: Investor
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-address_effective_date
+  field_label: Investor Address effective date
+  entity_type: Investor
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: investor-departure_date
+  field_label: Investor Departure date
+  entity_type: Investor
+  primitive_type: EIM::Date
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
