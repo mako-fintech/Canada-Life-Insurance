@@ -486,7 +486,7 @@ organization:
             ignore_validation: false
             min: 0
             send_if: {}
-            dynamic_send_if: {"$and": [{"investor_1-signer_email": {"$truthy": true}}, {"$or": [{"advisor_or_client_driven": "client_led"}, {"life_event-beneficiary_change": "yes"}, {"life_event.beneficiary_death": "beneficiary_death"}]}]}
+            dynamic_send_if: {"$and": [{"investor_1-signer_email": {"$truthy": true}}, {"$or": [{"advisor_or_client_driven": "client_led"}, {"life_event-beneficiary_change": "yes"}, {"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
             email_field_key: investor_1-signer_email
           - role_name: Joint Owner
             signatory: joint_owner
@@ -502,5 +502,5 @@ organization:
             ignore_validation: false
             min: 0
             send_if: {}
-            dynamic_send_if: {"$and": [{"joint_owner-email": {"$truthy": true}}, {"policy-joint_owner": "yes"}, {"$or": [{"life_event-beneficiary_change": "yes"}, {"life_event.beneficiary_death": "beneficiary_death"}]}]}
+            dynamic_send_if: {"$and": [{"joint_owner-email": {"$truthy": true}}, {"policy-joint_owner": "yes"}, {"$or": [{"life_event-beneficiary_change": "yes"}, {"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
             email_field_key: joint_owner-email

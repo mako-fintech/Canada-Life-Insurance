@@ -23,6 +23,9 @@
             },
             {
               "life_event.beneficiary_death": "beneficiary_death"
+            },
+            {
+              "life_event.beneficiary_change": "beneficiary_change"
             }
           ]
         }
@@ -199,6 +202,9 @@
             },
             {
               "life_event.beneficiary_death": "beneficiary_death"
+            },
+            {
+              "life_event.beneficiary_change": "beneficiary_change"
             }
           ]
         }

@@ -1062,9 +1062,18 @@ export default ({ fragment_params, display_if }) => {
       type: "radio_group",
       title: "Do you want to change the beneficiaries on this policy?",
       display_if: {
-        "context.life_event.beneficiary_death": {
-          $ne: "beneficiary_death"
-        }
+        $and: [
+          {
+            "context.life_event.beneficiary_death": {
+              $ne: "beneficiary_death"
+            }
+          },
+          {
+            "context.life_event.beneficiary_change": {
+              $ne: "beneficiary_change"
+            }
+          }
+        ]
       },
       options: [
         {
@@ -1093,6 +1102,9 @@ export default ({ fragment_params, display_if }) => {
           },
           {
             "context.life_event.beneficiary_death": "beneficiary_death"
+          },
+          {
+            "context.life_event.beneficiary_change": "beneficiary_change"
           }
         ]
       },
@@ -1123,6 +1135,9 @@ export default ({ fragment_params, display_if }) => {
           },
           {
             "context.life_event.beneficiary_death": "beneficiary_death"
+          },
+          {
+            "context.life_event.beneficiary_change": "beneficiary_change"
           }
         ]
       },
@@ -1141,6 +1156,9 @@ export default ({ fragment_params, display_if }) => {
               },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
+              },
+              {
+                "context.life_event.beneficiary_change": "beneficiary_change"
               }
             ]
           },

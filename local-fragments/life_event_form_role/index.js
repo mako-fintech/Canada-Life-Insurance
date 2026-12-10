@@ -99,6 +99,9 @@ export default ({ fragment_params }) => {
               },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
+              },
+              {
+                "context.life_event.beneficiary_change": "beneficiary_change"
               }
             ]
           },
@@ -150,6 +153,9 @@ export default ({ fragment_params }) => {
               },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
+              },
+              {
+                "context.life_event.beneficiary_change": "beneficiary_change"
               }
             ]
           },
@@ -211,6 +217,9 @@ export default ({ fragment_params }) => {
               },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
+              },
+              {
+                "context.life_event.beneficiary_change": "beneficiary_change"
               }
             ]
           },
@@ -259,6 +268,9 @@ export default ({ fragment_params }) => {
               },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
+              },
+              {
+                "context.life_event.beneficiary_change": "beneficiary_change"
               }
             ]
           },

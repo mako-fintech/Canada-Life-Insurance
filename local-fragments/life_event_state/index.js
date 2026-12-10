@@ -750,6 +750,10 @@ export default ({ fragment_params }) => {
               label: "Moving outside Canada"
             },
             {
+              value: "beneficiary_change",
+              label: "Change of beneficiary"
+            },
+            {
               value: "beneficiary_death",
               label: "Death of a beneficiary"
             }
