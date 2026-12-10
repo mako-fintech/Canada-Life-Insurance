@@ -2504,47 +2504,6 @@ const FIELDS = [
     }
   },
   {
-    "id": "policy-a8908_owners_ifl",
-    "type": "iframe_loader",
-    "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
-    "height": "0px",
-    "input_mapping": {
-      "kind": "policy-owner_kind",
-      "t1": "owner-type",
-      "joint": "policy-joint_owner",
-      "t2": "joint_owner-type",
-      "etype": "entity-type",
-      "ename": "entity-legal_name",
-      "ea": "entity-mailing_address",
-      "el": "entity-physical_location",
-      "ebn": "entity-business_number",
-      "eneq": "entity-neq_or_ein",
-      "sopt": "policy-owner_survivorship_option",
-      "snq": "policy-survivorship_non_quebec",
-      "sq": "policy-survivorship_quebec",
-      "n1": "owner-name",
-      "n1m": "owner-middle_name",
-      "n1b": "owner-birthdate",
-      "n1s": "owner-sex",
-      "n1r": "owner-relationship",
-      "n1a": "owner-mailing_address",
-      "n1l": "owner-residence_location",
-      "n1sin": "owner-sin",
-      "n2": "joint_owner-name",
-      "n2m": "joint_owner-middle_name",
-      "n2b": "joint_owner-birthdate",
-      "n2s": "joint_owner-sex",
-      "n2r": "joint_owner-relationship",
-      "n2a": "joint_owner-mailing_address",
-      "n2l": "joint_owner-residence_location",
-      "n2sin": "joint_owner-sin"
-    },
-    "meta_data": {
-      "onRegistered": "inputData = inputData || {}; function nm(n, m) { n = n || {}; return [n.first_name, m, n.last_name].filter(function (x) { return !!x; }).join(' '); }\nfunction ln(a) { a = a || {}; var num = [a.unit_number, a.building_number].filter(function (x) { return !!x; }).join('-'); return [num, a.street_name].filter(function (x) { return !!x; }).join(' '); }\nvar d = inputData, o = {};\nvar person = d.kind === 'person', entity = d.kind === 'entity', joint = person && d.joint === 'yes';\nvar o1ins = person && d.t1 === 'same_as_insured', o2ins = joint && d.t2 === 'same_as_joint_insured';\nif (o1ins && !joint) { o.all_products = 'first_insured'; } else if (o1ins && o2ins) { o.life = 'both_insureds'; o.ci = 'first_insured'; } else if (person || entity) { o.all_products = 'other_named'; }\nfunction person_block(p, n, m, b, s, r, a, l, sin) { o[p + 'name'] = nm(n, m); o[p + 'birthdate'] = b || ''; o[p + 'sex'] = s || ''; o[p + 'relationship'] = r || '';\n  a = a || {}; o[p + 'address'] = ln(a); o[p + 'city'] = a.city || ''; o[p + 'province'] = a.state_province_code || ''; o[p + 'postal'] = a.postal_code || ''; o[p + 'location'] = l || ''; o[p + 'sin'] = sin || ''; }\nif (person && d.t1 === 'as_named') { person_block('o1_', d.n1, d.n1m, d.n1b, d.n1s, d.n1r, d.n1a, d.n1l, d.n1sin); }\nif (entity) { o.o1_name = d.ename || ''; var ea = d.ea || {}; o.o1_address = ln(ea); o.o1_city = ea.city || ''; o.o1_province = ea.state_province_code || '';\n  o.o1_postal = ea.postal_code || ''; o.o1_location = d.el || ''; o.o1_bn = d.ebn || ''; o.o1_neq = d.eneq || ''; }\nif (joint && d.t2 === 'as_named') { person_block('o2_', d.n2, d.n2m, d.n2b, d.n2s, d.n2r, d.n2a, d.n2l, d.n2sin); }\nif (d.sopt === 'as_indicated') { o.survivorship = d.snq === 'to_surviving_owner' ? 'nq_surviving' : d.snq === 'to_estate' ? 'nq_estate' : d.sq === 'to_estate' ? 'q_estate' : d.sq === 'to_surviving_owner' ? 'q_surviving' : ''; }\nreturn o;",
-      "onUpdated": "inputData = inputData || {}; function nm(n, m) { n = n || {}; return [n.first_name, m, n.last_name].filter(function (x) { return !!x; }).join(' '); }\nfunction ln(a) { a = a || {}; var num = [a.unit_number, a.building_number].filter(function (x) { return !!x; }).join('-'); return [num, a.street_name].filter(function (x) { return !!x; }).join(' '); }\nvar d = inputData, o = {};\nvar person = d.kind === 'person', entity = d.kind === 'entity', joint = person && d.joint === 'yes';\nvar o1ins = person && d.t1 === 'same_as_insured', o2ins = joint && d.t2 === 'same_as_joint_insured';\nif (o1ins && !joint) { o.all_products = 'first_insured'; } else if (o1ins && o2ins) { o.life = 'both_insureds'; o.ci = 'first_insured'; } else if (person || entity) { o.all_products = 'other_named'; }\nfunction person_block(p, n, m, b, s, r, a, l, sin) { o[p + 'name'] = nm(n, m); o[p + 'birthdate'] = b || ''; o[p + 'sex'] = s || ''; o[p + 'relationship'] = r || '';\n  a = a || {}; o[p + 'address'] = ln(a); o[p + 'city'] = a.city || ''; o[p + 'province'] = a.state_province_code || ''; o[p + 'postal'] = a.postal_code || ''; o[p + 'location'] = l || ''; o[p + 'sin'] = sin || ''; }\nif (person && d.t1 === 'as_named') { person_block('o1_', d.n1, d.n1m, d.n1b, d.n1s, d.n1r, d.n1a, d.n1l, d.n1sin); }\nif (entity) { o.o1_name = d.ename || ''; var ea = d.ea || {}; o.o1_address = ln(ea); o.o1_city = ea.city || ''; o.o1_province = ea.state_province_code || '';\n  o.o1_postal = ea.postal_code || ''; o.o1_location = d.el || ''; o.o1_bn = d.ebn || ''; o.o1_neq = d.eneq || ''; }\nif (joint && d.t2 === 'as_named') { person_block('o2_', d.n2, d.n2m, d.n2b, d.n2s, d.n2r, d.n2a, d.n2l, d.n2sin); }\nif (d.sopt === 'as_indicated') { o.survivorship = d.snq === 'to_surviving_owner' ? 'nq_surviving' : d.snq === 'to_estate' ? 'nq_estate' : d.sq === 'to_estate' ? 'q_estate' : d.sq === 'to_surviving_owner' ? 'q_surviving' : ''; }\nreturn o;"
-    }
-  },
-  {
     "id": "third_party-address_line",
     "type": "iframe_loader",
     "src": "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
