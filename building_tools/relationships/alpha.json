@@ -96,6 +96,102 @@
         }
     },
     {
+        "name": "First Insured",
+        "description": "Policy to first insured",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "CustomEntityInstance",
+        "custom_entity_type_id": null, //Policy
+        "entity_identity_field_id": null, //Policy policy-first_insured_id
+        "target_entity_type": "Investor",
+        "target_custom_entity_type_id": null,
+        "target_entity_identity_field_id": null, //Investor investor_id
+        "value_source_id": null, //Investor investor_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "CustomEntityInstance",
+                            "custom_entity_type_id": null //Policy
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.policy-first_insured_id",
+                            "target_field_key": "indexed_eim_values.investor_id"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.investor_id": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    },
+    {
+        "name": "Second Insured",
+        "description": "Policy to second insured",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "CustomEntityInstance",
+        "custom_entity_type_id": null, //Policy
+        "entity_identity_field_id": null, //Policy policy-second_insured_id
+        "target_entity_type": "Investor",
+        "target_custom_entity_type_id": null,
+        "target_entity_identity_field_id": null, //Investor investor_id
+        "value_source_id": null, //Investor investor_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "CustomEntityInstance",
+                            "custom_entity_type_id": null //Policy
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.policy-second_insured_id",
+                            "target_field_key": "indexed_eim_values.investor_id"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.investor_id": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    },
+    {
         "name": "Spouse",
         "description": "Investor to Spouse",
         "cardinality": "ONE_TO_MANY",

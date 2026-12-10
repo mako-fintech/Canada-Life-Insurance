@@ -587,6 +587,50 @@ export default ({ fragment_params }) => {
           }
         },
         {
+          id: "policy-first_insured_id_ifl",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            investor_1_id: "investor_1-investor_id_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; if (!inputData.investor_1_id) { return null; } return {code: String(inputData.investor_1_id)};",
+            onUpdated: "inputData = inputData || {}; if (!inputData.investor_1_id) { return null; } return {code: String(inputData.investor_1_id)};"
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_keys: {
+              code: {
+                field_key: "policy-first_insured_id",
+                primitive_type: "EIM::String"
+              }
+            }
+          }
+        },
+        {
+          id: "policy-second_insured_id_ifl",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            investor_2_id: "investor_2-investor_id_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; if (!inputData.investor_2_id) { return null; } return {code: String(inputData.investor_2_id)};",
+            onUpdated: "inputData = inputData || {}; if (!inputData.investor_2_id) { return null; } return {code: String(inputData.investor_2_id)};"
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_keys: {
+              code: {
+                field_key: "policy-second_insured_id",
+                primitive_type: "EIM::String"
+              }
+            }
+          }
+        },
+        {
           id: "household-related_investor_ids_ifl",
           type: "iframe_loader",
           src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",

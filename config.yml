@@ -416,16 +416,6 @@ organization:
           selectable: true
           automatic: false
           hidden: {}
-        investor_2:
-          entity_type: Investor
-          label: Investor 2
-          required: false
-          optional: true
-          primary: false
-          upsertable: true
-          selectable: true
-          automatic: false
-          hidden: {}
         spouse:
           entity_type: Investor
           label: Spouse

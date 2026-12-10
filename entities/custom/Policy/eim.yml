@@ -2654,3 +2654,19 @@
   first_name_field: false
   last_name_field: false
   entity_name_field: false
+- field_key: policy-first_insured_id
+  field_label: Policy First insured id
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false
+- field_key: policy-second_insured_id
+  field_label: Policy Second insured id
+  entity_type: CustomEntityInstance
+  primitive_type: EIM::String
+  primary_key: false
+  first_name_field: false
+  last_name_field: false
+  entity_name_field: false

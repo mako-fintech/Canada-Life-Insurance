@@ -139,34 +139,6 @@ export default ({ fragment_params }) => {
           eager_loading: true
         },
         {
-          id: "investor_2",
-          type: "fpa_field",
-          label: "Second insured (optional: joint policies only)",
-          entity_type: "Investor",
-          entity_label: "Investor 2",
-          headers: [
-            {
-              id: "first_name",
-              label: "First name",
-              translation_mapping_key: "investor-name.first_name"
-            },
-            {
-              id: "last_name",
-              label: "Last name",
-              translation_mapping_key: "investor-name.last_name"
-            },
-            {
-              id: "investor-birthdate",
-              label: "Date of birth"
-            },
-            {
-              id: "investor_id",
-              label: "Investor ID"
-            }
-          ],
-          eager_loading: true
-        },
-        {
           id: "investor_1-investor_id_sync",
           type: "eim_sync_field",
           eim: {
@@ -533,31 +505,118 @@ export default ({ fragment_params }) => {
           }
         },
         {
-          id: "investor_2-investor_id_sync",
+          id: "insured_pos0-investor_id_sync",
           type: "eim_sync_field",
           eim: {
             field_key: "investor_id",
             primitive_type: "EIM::String",
-            pipeline_association_label: "Investor 2"
+            pipeline_association_label: "Policy",
+            relationship: {
+              name: "Insured Investors",
+              position: 0
+            }
           }
         },
         {
-          id: "investor_2-record_check",
+          id: "insured_pos1-investor_id_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "investor_id",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy",
+            relationship: {
+              name: "Insured Investors",
+              position: 1
+            }
+          }
+        },
+        {
+          id: "policy-first_insured_id_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-first_insured_id",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "policy-second_insured_id_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "policy-second_insured_id",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Policy"
+          }
+        },
+        {
+          id: "investor_2-investor_id_sync",
           type: "iframe_loader",
           src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
           height: "0px",
           input_mapping: {
-            investor_1_id: "investor_1-investor_id_sync",
-            investor_2_id: "investor_2-investor_id_sync",
-            related: "policy-related_investor_ids_sync"
+            client: "investor_1-investor_id_sync",
+            saved: "policy-second_insured_id_sync",
+            saved_first: "policy-first_insured_id_sync",
+            id0: "insured_pos0-investor_id_sync",
+            id1: "insured_pos1-investor_id_sync"
           },
           meta_data: {
-            onRegistered: "inputData = inputData || {}; if (!inputData.investor_2_id) { return true; } if (String(inputData.investor_2_id) === String(inputData.investor_1_id || '')) { return false; } var r = inputData.related; var list = Array.isArray(r) ? r.filter(function (x) { return !!x; }).map(String) : (r ? [String(r)] : []); return list.indexOf(String(inputData.investor_2_id)) !== -1;",
-            onUpdated: "inputData = inputData || {}; if (!inputData.investor_2_id) { return true; } if (String(inputData.investor_2_id) === String(inputData.investor_1_id || '')) { return false; } var r = inputData.related; var list = Array.isArray(r) ? r.filter(function (x) { return !!x; }).map(String) : (r ? [String(r)] : []); return list.indexOf(String(inputData.investor_2_id)) !== -1;"
+            onRegistered: "inputData = inputData || {}; var c = String(inputData.client || ''); if (inputData.saved && String(inputData.saved) !== c) { return String(inputData.saved); } if (inputData.saved_first && String(inputData.saved_first) !== c) { return String(inputData.saved_first); } if (inputData.id0 && String(inputData.id0) !== c) { return String(inputData.id0); } if (inputData.id1 && String(inputData.id1) !== c) { return String(inputData.id1); } return null;",
+            onUpdated: "inputData = inputData || {}; var c = String(inputData.client || ''); if (inputData.saved && String(inputData.saved) !== c) { return String(inputData.saved); } if (inputData.saved_first && String(inputData.saved_first) !== c) { return String(inputData.saved_first); } if (inputData.id0 && String(inputData.id0) !== c) { return String(inputData.id0); } if (inputData.id1 && String(inputData.id1) !== c) { return String(inputData.id1); } return null;"
+          }
+        },
+        {
+          id: "policy-first_insured_id_ifl",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            investor_1_id: "investor_1-investor_id_sync"
           },
-          required: true,
-          errors: {
-            field_required: "The second insured must be another person insured under this policy."
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; if (!inputData.investor_1_id) { return null; } return {code: String(inputData.investor_1_id)};",
+            onUpdated: "inputData = inputData || {}; if (!inputData.investor_1_id) { return null; } return {code: String(inputData.investor_1_id)};"
+          },
+          display_if: {
+            "policy-first_insured_id_sync": {
+              $truthy: false
+            }
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_keys: {
+              code: {
+                field_key: "policy-first_insured_id",
+                primitive_type: "EIM::String"
+              }
+            }
+          }
+        },
+        {
+          id: "policy-second_insured_id_ifl",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            investor_2_id: "investor_2-investor_id_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; if (!inputData.investor_2_id) { return null; } return {code: String(inputData.investor_2_id)};",
+            onUpdated: "inputData = inputData || {}; if (!inputData.investor_2_id) { return null; } return {code: String(inputData.investor_2_id)};"
+          },
+          display_if: {
+            "policy-second_insured_id_sync": {
+              $truthy: false
+            }
+          },
+          eim: {
+            pipeline_association_label: "Policy",
+            field_keys: {
+              code: {
+                field_key: "policy-second_insured_id",
+                primitive_type: "EIM::String"
+              }
+            }
           }
         },
         {
