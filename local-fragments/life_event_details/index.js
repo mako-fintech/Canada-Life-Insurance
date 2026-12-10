@@ -960,6 +960,21 @@ export default ({ fragment_params, display_if }) => {
       should_compile: key === "policy"
     },
     {
+      id: "policy-investor_1_signs_as_owner",
+      type: "data_injector",
+      value: "yes",
+      should_compile: key === "policy"
+    },
+    {
+      id: "policy-joint_owner_signs_as_owner",
+      type: "data_injector",
+      value: "yes",
+      display_if: {
+        "policy-joint_owner": "yes"
+      },
+      should_compile: key === "policy"
+    },
+    {
       id: "life_event-ownership_note",
       type: "form_note",
       value: "Changing or removing an owner needs a separate transfer of ownership request. It isn’t part of this update.",
