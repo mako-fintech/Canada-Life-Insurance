@@ -829,40 +829,6 @@ export default ({ fragment_params, display_if }) => {
       should_compile: key === "event"
     },
     {
-      id: "life_event-contact_change",
-      type: "radio_group",
-      title: "Has the client’s address, phone number or email changed?",
-      display_if: {
-        $and: [
-          {
-            "context.life_event.move": {
-              $ne: "move"
-            }
-          },
-          {
-            "context.life_event.leaving_canada": {
-              $ne: "leaving_canada"
-            }
-          }
-        ]
-      },
-      options: [
-        {
-          value: "yes",
-          label: "Yes"
-        },
-        {
-          value: "no",
-          label: "No"
-        }
-      ],
-      required: required,
-      errors: {
-        field_required: "Required"
-      },
-      should_compile: key === "event"
-    },
-    {
       id: "policy-policy_number",
       type: "free_text_field",
       label: "Canada Life policy number",
@@ -1058,48 +1024,11 @@ export default ({ fragment_params, display_if }) => {
       should_compile: key === "policy"
     },
     {
-      id: "life_event-beneficiary_change",
-      type: "radio_group",
-      title: "Do you want to change the beneficiaries on this policy?",
-      display_if: {
-        $and: [
-          {
-            "context.life_event.beneficiary_death": {
-              $ne: "beneficiary_death"
-            }
-          },
-          {
-            "context.life_event.beneficiary_change": {
-              $ne: "beneficiary_change"
-            }
-          }
-        ]
-      },
-      options: [
-        {
-          value: "yes",
-          label: "Yes"
-        },
-        {
-          value: "no",
-          label: "No"
-        }
-      ],
-      required: required,
-      errors: {
-        field_required: "Required"
-      },
-      should_compile: key === "policy"
-    },
-    {
       id: "life_event-irrevocable_paragraph",
       type: "form_paragraph",
       value: "An irrevocable beneficiary must consent to any change that affects their designation. In Quebec, a married or civil union spouse named as beneficiary is irrevocable unless the designation was made revocable.",
       display_if: {
         $or: [
-          {
-            "life_event-beneficiary_change": "yes"
-          },
           {
             "context.life_event.beneficiary_death": "beneficiary_death"
           },
@@ -1131,9 +1060,6 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $or: [
           {
-            "life_event-beneficiary_change": "yes"
-          },
-          {
             "context.life_event.beneficiary_death": "beneficiary_death"
           },
           {
@@ -1151,9 +1077,6 @@ export default ({ fragment_params, display_if }) => {
         $and: [
           {
             $or: [
-              {
-                "life_event-beneficiary_change": "yes"
-              },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
               },

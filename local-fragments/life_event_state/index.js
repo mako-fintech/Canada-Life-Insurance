@@ -742,6 +742,10 @@ export default ({ fragment_params }) => {
               label: "Move to a new address or province"
             },
             {
+              value: "contact_change",
+              label: "Change of address, phone number or email"
+            },
+            {
               value: "employment_change",
               label: "Change of job or retirement"
             },

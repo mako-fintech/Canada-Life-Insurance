@@ -24,13 +24,56 @@ export default ({ fragment_params }) => {
           condition: {
             "context.advisor_or_client_driven": "client_led"
           },
-          next: "life_event_page"
+          next: "life_event_jump"
         },
         {
           next: "investor_1_signing_location_page"
         }
       ],
       should_compile: role_key === "investor_1"
+    },
+    {
+      id: "life_event_jump",
+      type: "jump",
+      branches: [
+        {
+          condition: {
+            $or: [
+              {
+                "context.life_event.marriage": "marriage"
+              },
+              {
+                "context.life_event.separation_divorce": "separation_divorce"
+              },
+              {
+                "context.life_event.spouse_death": "spouse_death"
+              },
+              {
+                "context.life_event.name_change": "name_change"
+              },
+              {
+                "context.life_event.birth_adoption": "birth_adoption"
+              },
+              {
+                "context.life_event.move": "move"
+              },
+              {
+                "context.life_event.leaving_canada": "leaving_canada"
+              },
+              {
+                "context.life_event.employment_change": "employment_change"
+              },
+              {
+                "context.life_event.beneficiary_death": "beneficiary_death"
+              }
+            ]
+          },
+          next: "life_event_page"
+        },
+        {
+          next: "policy_page"
+        }
+      ]
     },
     {
       id: "life_event_page",
@@ -86,16 +129,13 @@ export default ({ fragment_params }) => {
           condition: {
             $or: [
               {
-                "life_event-contact_change": "yes"
+                "context.life_event.contact_change": "contact_change"
               },
               {
                 "context.life_event.move": "move"
               },
               {
                 "context.life_event.leaving_canada": "leaving_canada"
-              },
-              {
-                "life_event-beneficiary_change": "yes"
               },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
@@ -147,9 +187,6 @@ export default ({ fragment_params }) => {
             $or: [
               {
                 "context.life_event.leaving_canada": "leaving_canada"
-              },
-              {
-                "life_event-beneficiary_change": "yes"
               },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
@@ -213,9 +250,6 @@ export default ({ fragment_params }) => {
                 "context.life_event.employment_change": "employment_change"
               },
               {
-                "life_event-beneficiary_change": "yes"
-              },
-              {
                 "context.life_event.beneficiary_death": "beneficiary_death"
               },
               {
@@ -263,9 +297,6 @@ export default ({ fragment_params }) => {
         {
           condition: {
             $or: [
-              {
-                "life_event-beneficiary_change": "yes"
-              },
               {
                 "context.life_event.beneficiary_death": "beneficiary_death"
               },

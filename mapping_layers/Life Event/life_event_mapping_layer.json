@@ -19,9 +19,6 @@
         {
           "$or": [
             {
-              "life_event-beneficiary_change": "yes"
-            },
-            {
               "life_event.beneficiary_death": "beneficiary_death"
             },
             {
@@ -197,9 +194,6 @@
         },
         {
           "$or": [
-            {
-              "life_event-beneficiary_change": "yes"
-            },
             {
               "life_event.beneficiary_death": "beneficiary_death"
             },
