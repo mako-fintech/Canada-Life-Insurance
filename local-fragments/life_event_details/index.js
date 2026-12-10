@@ -311,14 +311,7 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $and: [
           {
-            $or: [
-              {
-                "context.life_event.marriage": "marriage"
-              },
-              {
-                "context.life_event.separation_divorce": "separation_divorce"
-              }
-            ]
+            "context.life_event.marriage": "marriage"
           },
           {
             "context.spouse-investor_id_sync": {
@@ -332,6 +325,56 @@ export default ({ fragment_params, display_if }) => {
       eim: has_eim ? {
         field_key: "investor-marital_status",
         pipeline_association_label: "Spouse"
+      } : undefined,
+      should_compile: key === "event"
+    },
+    {
+      id: "spouse-new_marital_status_related",
+      type: "radio_group",
+      title: "Spouse or partner’s new marital status (saved to their record)",
+      options: [
+        {
+          value: "married",
+          label: "Married"
+        },
+        {
+          value: "common_law",
+          label: "Common-law"
+        },
+        {
+          value: "separated",
+          label: "Separated"
+        },
+        {
+          value: "divorced",
+          label: "Divorced"
+        },
+        {
+          value: "widowed",
+          label: "Widow or widower"
+        }
+      ],
+      display_if: {
+        $and: [
+          {
+            "context.life_event.separation_divorce": "separation_divorce"
+          },
+          {
+            "context.spouse-investor_id_sync": {
+              $truthy: true
+            }
+          }
+        ]
+      },
+      binding: [{ copy_value: "investor_1-new_marital_status" }],
+      editable: false,
+      eim: has_eim ? {
+        field_key: "investor-marital_status",
+        pipeline_association_label: "Investor 1",
+        relationship: {
+          name: "Spouse",
+          position: 0
+        }
       } : undefined,
       should_compile: key === "event"
     },
@@ -382,7 +425,11 @@ export default ({ fragment_params, display_if }) => {
         ]
       },
       eim: has_eim ? {
-        pipeline_association_label: "Spouse",
+        pipeline_association_label: "Investor 1",
+        relationship: {
+          name: "Spouse",
+          position: 0
+        },
         field_keys: {
           code: {
             field_key: "investor-spouse_investor_id",
@@ -453,7 +500,11 @@ export default ({ fragment_params, display_if }) => {
         ]
       },
       eim: has_eim ? {
-        pipeline_association_label: "Household",
+        pipeline_association_label: "Policy",
+        relationship: {
+          name: "Policy Household",
+          position: 0
+        },
         field_keys: {
           list: {
             field_key: "related_investor_ids",

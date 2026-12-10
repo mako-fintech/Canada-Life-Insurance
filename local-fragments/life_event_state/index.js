@@ -110,7 +110,10 @@ export default ({ fragment_params }) => {
         {
           id: "spouse",
           type: "fpa_field",
-          label: "Spouse or partner (optional: pick them only if they already have an Investor record)",
+          label: "Spouse or partner they’re marrying (optional: pick them only if they already have an Investor record)",
+          display_if: {
+            "life_event.marriage": "marriage"
+          },
           entity_type: "Investor",
           entity_label: "Spouse",
           headers: [
@@ -159,24 +162,6 @@ export default ({ fragment_params }) => {
             {
               id: "investor_id",
               label: "Investor ID"
-            }
-          ],
-          eager_loading: true
-        },
-        {
-          id: "household",
-          type: "fpa_field",
-          label: "Household (optional)",
-          entity_type: "CustomEntityInstance",
-          entity_label: "Household",
-          headers: [
-            {
-              id: "entity_name",
-              label: "Household"
-            },
-            {
-              id: "household_id",
-              label: "Household ID"
             }
           ],
           eager_loading: true
@@ -334,7 +319,7 @@ export default ({ fragment_params }) => {
           }
         },
         {
-          id: "spouse-investor_id_sync",
+          id: "spouse-picked_investor_id_sync",
           type: "eim_sync_field",
           eim: {
             field_key: "investor_id",
@@ -343,7 +328,7 @@ export default ({ fragment_params }) => {
           }
         },
         {
-          id: "spouse-record_name",
+          id: "spouse-picked_record_name",
           type: "multi_eim_sync_field",
           eim: {
             pipeline_association_label: "Spouse",
@@ -360,7 +345,7 @@ export default ({ fragment_params }) => {
           }
         },
         {
-          id: "spouse-record_birthdate",
+          id: "spouse-picked_record_birthdate",
           type: "eim_sync_field",
           eim: {
             field_key: "investor-birthdate",
@@ -369,12 +354,108 @@ export default ({ fragment_params }) => {
           }
         },
         {
+          id: "spouse-related_investor_id_sync",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "investor_id",
+            primitive_type: "EIM::String",
+            pipeline_association_label: "Investor 1",
+            relationship: {
+              name: "Spouse",
+              position: 0
+            }
+          }
+        },
+        {
+          id: "spouse-related_record_name",
+          type: "multi_eim_sync_field",
+          eim: {
+            pipeline_association_label: "Investor 1",
+            relationship: {
+              name: "Spouse",
+              position: 0
+            },
+            field_keys: {
+              first_name: {
+                field_key: "investor-name.first_name",
+                primitive_type: "EIM::String"
+              },
+              last_name: {
+                field_key: "investor-name.last_name",
+                primitive_type: "EIM::String"
+              }
+            }
+          }
+        },
+        {
+          id: "spouse-related_record_birthdate",
+          type: "eim_sync_field",
+          eim: {
+            field_key: "investor-birthdate",
+            primitive_type: "EIM::Date",
+            pipeline_association_label: "Investor 1",
+            relationship: {
+              name: "Spouse",
+              position: 0
+            }
+          }
+        },
+        {
+          id: "spouse-investor_id_sync",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            event: "life_event",
+            picked: "spouse-picked_investor_id_sync",
+            related: "spouse-related_investor_id_sync"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var e = inputData.event || {}; var v = e.marriage ? inputData.picked : inputData.related; return v ? v : null;",
+            onUpdated: "inputData = inputData || {}; var e = inputData.event || {}; var v = e.marriage ? inputData.picked : inputData.related; return v ? v : null;"
+          }
+        },
+        {
+          id: "spouse-record_name",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            event: "life_event",
+            picked: "spouse-picked_record_name",
+            related: "spouse-related_record_name"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var e = inputData.event || {}; var v = e.marriage ? inputData.picked : inputData.related; return v ? v : null;",
+            onUpdated: "inputData = inputData || {}; var e = inputData.event || {}; var v = e.marriage ? inputData.picked : inputData.related; return v ? v : null;"
+          }
+        },
+        {
+          id: "spouse-record_birthdate",
+          type: "iframe_loader",
+          src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+          height: "0px",
+          input_mapping: {
+            event: "life_event",
+            picked: "spouse-picked_record_birthdate",
+            related: "spouse-related_record_birthdate"
+          },
+          meta_data: {
+            onRegistered: "inputData = inputData || {}; var e = inputData.event || {}; var v = e.marriage ? inputData.picked : inputData.related; return v ? v : null;",
+            onUpdated: "inputData = inputData || {}; var e = inputData.event || {}; var v = e.marriage ? inputData.picked : inputData.related; return v ? v : null;"
+          }
+        },
+        {
           id: "household-household_id_sync",
           type: "eim_sync_field",
           eim: {
             field_key: "household_id",
             primitive_type: "EIM::String",
-            pipeline_association_label: "Household"
+            pipeline_association_label: "Policy",
+            relationship: {
+              name: "Policy Household",
+              position: 0
+            }
           }
         },
         {
@@ -383,7 +464,11 @@ export default ({ fragment_params }) => {
           eim: {
             field_key: "related_investor_ids",
             primitive_type: "EIM::StringArray",
-            pipeline_association_label: "Household"
+            pipeline_association_label: "Policy",
+            relationship: {
+              name: "Policy Household",
+              position: 0
+            }
           }
         },
         {
@@ -752,7 +837,11 @@ export default ({ fragment_params }) => {
             ]
           },
           eim: {
-            pipeline_association_label: "Household",
+            pipeline_association_label: "Policy",
+            relationship: {
+              name: "Policy Household",
+              position: 0
+            },
             field_keys: {
               code: {
                 field_key: "household_id",
@@ -790,7 +879,11 @@ export default ({ fragment_params }) => {
             ]
           },
           eim: {
-            pipeline_association_label: "Household",
+            pipeline_association_label: "Policy",
+            relationship: {
+              name: "Policy Household",
+              position: 0
+            },
             field_keys: {
               name: {
                 field_key: "household-name",
@@ -821,7 +914,11 @@ export default ({ fragment_params }) => {
             "life_event.marriage": "marriage"
           },
           eim: {
-            pipeline_association_label: "Household",
+            pipeline_association_label: "Policy",
+            relationship: {
+              name: "Policy Household",
+              position: 0
+            },
             field_keys: {
               list: {
                 field_key: "related_investor_ids",

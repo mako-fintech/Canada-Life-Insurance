@@ -1,0 +1,338 @@
+[
+    {
+        "name": "Policies",
+        "description": "Investor to Policies",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "Investor",
+        "custom_entity_type_id": null,
+        "entity_identity_field_id": null, //Investor related_policy_ids
+        "target_entity_type": "CustomEntityInstance",
+        "target_custom_entity_type_id": null, //Policy
+        "target_entity_identity_field_id": null, //Policy policy_id
+        "value_source_id": null, //Policy policy_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "Investor",
+                            "custom_entity_type_id": null
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.related_policy_ids",
+                            "target_field_key": "indexed_eim_values.policy_id"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.policy_id": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    },
+    {
+        "name": "Insured Investors",
+        "description": "Policy to Investors",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "CustomEntityInstance",
+        "custom_entity_type_id": null, //Policy
+        "entity_identity_field_id": null, //Policy related_investor_ids
+        "target_entity_type": "Investor",
+        "target_custom_entity_type_id": null,
+        "target_entity_identity_field_id": null, //Investor investor_id
+        "value_source_id": null, //Investor investor_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "CustomEntityInstance",
+                            "custom_entity_type_id": null //Policy
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.related_investor_ids",
+                            "target_field_key": "indexed_eim_values.investor_id"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.investor_id": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    },
+    {
+        "name": "Spouse",
+        "description": "Investor to Spouse",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "Investor",
+        "custom_entity_type_id": null,
+        "entity_identity_field_id": null, //Investor investor-spouse_investor_id
+        "target_entity_type": "Investor",
+        "target_custom_entity_type_id": null,
+        "target_entity_identity_field_id": null, //Investor investor_id
+        "value_source_id": null, //Investor investor_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "Investor",
+                            "custom_entity_type_id": null
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.investor-spouse_investor_id",
+                            "target_field_key": "indexed_eim_values.investor_id"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.investor_id": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    },
+    {
+        "name": "Investor Household",
+        "description": "Investor to Household",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "Investor",
+        "custom_entity_type_id": null,
+        "entity_identity_field_id": null, //Investor investor_id
+        "target_entity_type": "CustomEntityInstance",
+        "target_custom_entity_type_id": null, //Household
+        "target_entity_identity_field_id": null, //Household related_investor_ids
+        "value_source_id": null, //Investor investor_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "Investor",
+                            "custom_entity_type_id": null
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.investor_id",
+                            "target_field_key": "indexed_eim_values.related_investor_ids"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.related_investor_ids": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    },
+    {
+        "name": "Household Members",
+        "description": "Household to Investors",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "CustomEntityInstance",
+        "custom_entity_type_id": null, //Household
+        "entity_identity_field_id": null, //Household related_investor_ids
+        "target_entity_type": "Investor",
+        "target_custom_entity_type_id": null,
+        "target_entity_identity_field_id": null, //Investor investor_id
+        "value_source_id": null, //Investor investor_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "CustomEntityInstance",
+                            "custom_entity_type_id": null //Household
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.related_investor_ids",
+                            "target_field_key": "indexed_eim_values.investor_id"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.investor_id": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    },
+    {
+        "name": "Policy Household",
+        "description": "Policy to Household",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "CustomEntityInstance",
+        "custom_entity_type_id": null, //Policy
+        "entity_identity_field_id": null, //Policy household_id
+        "target_entity_type": "CustomEntityInstance",
+        "target_custom_entity_type_id": null, //Household
+        "target_entity_identity_field_id": null, //Household household_id
+        "value_source_id": null, //Household household_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "CustomEntityInstance",
+                            "custom_entity_type_id": null //Policy
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.household_id",
+                            "target_field_key": "indexed_eim_values.household_id"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.household_id": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    },
+    {
+        "name": "Household Policies",
+        "description": "Household to Policies",
+        "cardinality": "ONE_TO_MANY",
+        "entity_type": "CustomEntityInstance",
+        "custom_entity_type_id": null, //Household
+        "entity_identity_field_id": null, //Household household_id
+        "target_entity_type": "CustomEntityInstance",
+        "target_custom_entity_type_id": null, //Policy
+        "target_entity_identity_field_id": null, //Policy household_id
+        "value_source_id": null, //Household household_id
+        "relationship_filter": {
+            "filter_schema": {
+                "dynamic": {
+                    "context_params": {
+                        "source": {
+                            "entity_type": "CustomEntityInstance",
+                            "custom_entity_type_id": null //Household
+                        }
+                    },
+                    "filter_mappings": [
+                        {
+                            "operator": "OR",
+                            "comparison": "eq",
+                            "context_param": "source",
+                            "source_field_key": "latest_eim_values.household_id",
+                            "target_field_key": "indexed_eim_values.household_id"
+                        }
+                    ]
+                }
+            },
+            "operator": "AND"
+        },
+        "availability_filter": {
+            "filter_schema": {
+                "indexed_eim_values.household_id": {
+                    "values": [
+                        {
+                            "value": "%blank",
+                            "comparison": "presence"
+                        }
+                    ],
+                    "operator": "OR"
+                }
+            },
+            "operator": "AND"
+        }
+    }
+]

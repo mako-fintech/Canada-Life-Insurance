@@ -447,17 +447,6 @@ organization:
           selectable: true
           automatic: false
           hidden: {}
-        household:
-          entity_type: CustomEntityInstance
-          custom_entity_type: Household
-          label: Household
-          required: false
-          optional: true
-          primary: false
-          upsertable: true
-          selectable: true
-          automatic: false
-          hidden: {}
         advisor:
           entity_type: Employee
           label: Advisor
