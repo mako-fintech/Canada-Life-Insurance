@@ -100,6 +100,7 @@ organization:
   - FEAT_EMPLOYEE_ACTIVATION_EMAIL # Existing employees in a new domain gets email invite instead of automatically added
   - FEAT_NAVIGATE_PAGE_WITHOUT_VALIDATION # allows page navigation without filling in required fields
   - FEAT_MERGE_RECORDS
+  - EXP_SIDEKIQ_REPORT_GENERATION
   entities:
     Investor:
       name: Investor
