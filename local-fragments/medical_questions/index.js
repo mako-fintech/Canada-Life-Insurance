@@ -1192,10 +1192,11 @@ export default ({ fragment_params, display_if }) => {
         {
           id: "question",
           type: "free_text_field",
-          label: "Question answered yes to (for example 8.7 a)",
+          label: "Question number you answered yes to (for example 8.10 a)",
           required: required,
           errors: {
-            field_required: "Required"
+            field_required: "Required",
+            invalid_value: "Enter only the question number, for example 8.10 a (9 characters max). Describe the condition, provider or treatment in the fields below."
           },
           max_length: 9
         },
