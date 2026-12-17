@@ -1568,7 +1568,21 @@ export default ({ fragment_params, display_if }) => {
       type: "form_paragraph",
       value: "Driver’s licence information. Complete if you answered yes to either driving question above, or if a Motor Vehicle Report Authorization is required.",
       display_if: {
-        "context.application_form": "17-8921"
+        $and: [
+          {
+            "context.application_form": "17-8921"
+          },
+          {
+            $or: [
+              {
+                [`${prefix}-impaired_driving`]: "yes"
+              },
+              {
+                [`${prefix}-traffic_violations`]: "yes"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1582,7 +1596,21 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $or: [
           {
-            "context.application_form": "17-8921"
+            $and: [
+              {
+                "context.application_form": "17-8921"
+              },
+              {
+                $or: [
+                  {
+                    [`${prefix}-impaired_driving`]: "yes"
+                  },
+                  {
+                    [`${prefix}-traffic_violations`]: "yes"
+                  }
+                ]
+              }
+            ]
           },
           {
             $and: [
@@ -1603,31 +1631,7 @@ export default ({ fragment_params, display_if }) => {
           }
         ]
       },
-      required: false,
-      required_if: {
-        $or: [
-          {
-            $and: [
-              {
-                "context.application_form": "17-8921"
-              },
-              {
-                $or: [
-                  {
-                    [`${prefix}-impaired_driving`]: "yes"
-                  },
-                  {
-                    [`${prefix}-traffic_violations`]: "yes"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "context.application_form": "17-8908"
-          }
-        ]
-      },
+      required: required,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-licence_number` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -1718,21 +1722,26 @@ export default ({ fragment_params, display_if }) => {
           label: "Yukon"
         }
       ],
-      required_if: {
-        $or: [
-          {
-            [`${prefix}-impaired_driving`]: "yes"
-          },
-          {
-            [`${prefix}-traffic_violations`]: "yes"
-          }
-        ]
-      },
+      required: required,
       errors: {
         field_required: "Required when you answer yes to either driving question"
       },
       display_if: {
-        "context.application_form": "17-8921"
+        $and: [
+          {
+            "context.application_form": "17-8921"
+          },
+          {
+            $or: [
+              {
+                [`${prefix}-impaired_driving`]: "yes"
+              },
+              {
+                [`${prefix}-traffic_violations`]: "yes"
+              }
+            ]
+          }
+        ]
       },
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-licence_province` }] : undefined,
       editable: is_client ? true : undefined
@@ -1748,7 +1757,21 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         $or: [
           {
-            "context.application_form": "17-8921"
+            $and: [
+              {
+                "context.application_form": "17-8921"
+              },
+              {
+                $or: [
+                  {
+                    [`${prefix}-impaired_driving`]: "yes"
+                  },
+                  {
+                    [`${prefix}-traffic_violations`]: "yes"
+                  }
+                ]
+              }
+            ]
           },
           {
             $and: [
@@ -1769,31 +1792,7 @@ export default ({ fragment_params, display_if }) => {
           }
         ]
       },
-      required: false,
-      required_if: {
-        $or: [
-          {
-            $and: [
-              {
-                "context.application_form": "17-8921"
-              },
-              {
-                $or: [
-                  {
-                    [`${prefix}-impaired_driving`]: "yes"
-                  },
-                  {
-                    [`${prefix}-traffic_violations`]: "yes"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "context.application_form": "17-8908"
-          }
-        ]
-      },
+      required: required,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-licence_issue_date` }] : undefined,
       editable: is_client ? true : undefined
     },
