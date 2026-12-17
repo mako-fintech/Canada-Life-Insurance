@@ -55,6 +55,7 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         "context.application_form": "17-8908"
       },
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-a8908_di_purposes" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-policy-a8908_di_purposes` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -79,6 +80,10 @@ export default ({ fragment_params, display_if }) => {
       display_if: {
         "context.application_form": "17-8908"
       },
+      eim: has_eim ? {
+        field_key: "policy-a8908_add_rider",
+        pipeline_association_label: "Policy"
+      } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-policy-a8908_add_rider` }] : undefined,
       editable: is_client ? true : undefined
     },

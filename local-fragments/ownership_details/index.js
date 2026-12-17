@@ -400,6 +400,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-a8908_notify_address_option" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-policy-a8908_notify_address_option` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -421,6 +422,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-a8908_notify_address" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-policy-a8908_notify_address` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -462,6 +464,7 @@ export default ({ fragment_params, display_if }) => {
         ]
       },
       max_length: 101,
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-a8908_notify_location" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-policy-a8908_notify_location` }] : undefined,
       editable: is_client ? true : undefined
     },

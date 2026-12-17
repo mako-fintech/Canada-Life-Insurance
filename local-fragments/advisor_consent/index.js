@@ -45,6 +45,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-investor_1_advisor_info_consent" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-advisor_info_consent` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -76,6 +77,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-investor_2_advisor_info_consent" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_2-advisor_info_consent` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -100,6 +102,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-minor_child_advisor_info_consent" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-policy-minor_child_advisor_info_consent` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -121,6 +124,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-advisor_is_witness" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-policy-advisor_is_witness` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -137,6 +141,7 @@ export default ({ fragment_params, display_if }) => {
         invalid_value: "Enter a valid value",
         field_required: "Required"
       },
+      eim: has_eim && !draft ? { pipeline_association_label: "Policy", field_key: "policy-witness_email" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-witness-email` }] : undefined,
       editable: is_client ? true : undefined
     },

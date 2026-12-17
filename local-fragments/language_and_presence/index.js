@@ -93,6 +93,7 @@ export default ({ fragment_params, display_if }) => {
       errors: {
         field_required: "Required"
       },
+      eim: has_eim && prefix === "investor_1" ? { pipeline_association_label: "Policy", field_key: "policy-investor_1_translator" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-translator` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -120,6 +121,7 @@ export default ({ fragment_params, display_if }) => {
         last_name_required: "Required",
         field_required: "Required"
       },
+      eim: has_eim && prefix === "investor_1" ? { pipeline_association_label: "Policy", field_key: "policy-investor_1_translator_name" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-translator_name` }] : undefined,
       editable: is_client ? true : undefined
     },
@@ -142,6 +144,7 @@ export default ({ fragment_params, display_if }) => {
         field_required: "Required"
       },
       max_length: 53,
+      eim: has_eim && prefix === "investor_1" ? { pipeline_association_label: "Policy", field_key: "policy-investor_1_translator_relationship" } : undefined,
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-${prefix}-translator_relationship` }] : undefined,
       editable: is_client ? true : undefined
     },

@@ -1,0 +1,30 @@
+[
+    {
+      "id": 717,
+      "object": "custom_entity_type",
+      "name": "Household",
+      "slug": "households",
+      "description": null,
+      "position": null,
+      "nav_display": true,
+      "settings": {
+        "plural_name": "Households"
+      },
+      "core_entity_identity_fields": null,
+      "custom_entity_relationships": null
+    },
+    {
+      "id": 716,
+      "object": "custom_entity_type",
+      "name": "Policy",
+      "slug": "policies",
+      "description": null,
+      "position": null,
+      "nav_display": true,
+      "settings": {
+        "plural_name": "Policies"
+      },
+      "core_entity_identity_fields": null,
+      "custom_entity_relationships": null
+    }
+  ]

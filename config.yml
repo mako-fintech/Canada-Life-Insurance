@@ -100,6 +100,7 @@ organization:
   - FEAT_EMPLOYEE_ACTIVATION_EMAIL # Existing employees in a new domain gets email invite instead of automatically added
   - FEAT_NAVIGATE_PAGE_WITHOUT_VALIDATION # allows page navigation without filling in required fields
   - FEAT_MERGE_RECORDS
+  - EXP_SIDEKIQ_REPORT_GENERATION
   entities:
     Investor:
       name: Investor
@@ -400,3 +401,152 @@ organization:
             ignore_validation: false
             min: 1
             send_if: {}
+    life_event_update:
+      name: Life Event Update
+      position: 2
+      advisor_only: false
+      form_pipeline_associations:
+        investor_1:
+          entity_type: Investor
+          label: Investor 1
+          required: false
+          optional: false
+          primary: true
+          upsertable: true
+          selectable: true
+          automatic: false
+          hidden: {}
+        spouse:
+          entity_type: Investor
+          label: Spouse
+          required: false
+          optional: true
+          primary: false
+          upsertable: true
+          selectable: true
+          automatic: false
+          hidden: {}
+        policy:
+          entity_type: CustomEntityInstance
+          custom_entity_type: Policy
+          label: Policy
+          required: false
+          optional: false
+          primary: false
+          upsertable: true
+          selectable: true
+          automatic: false
+          hidden: {}
+        advisor:
+          entity_type: Employee
+          label: Advisor
+          required: false
+          optional: false
+          primary: false
+          upsertable: false
+          selectable: true
+          automatic: false
+          hidden: {}
+      form_bundles:
+        life_event_update:
+          bundle_name: Canada Life Life Event Update (POC)
+          lang: en
+          bypass_advisor_approval: true
+          bypass_admin_approval: false
+          dynamic_language_support: false
+          state_schema: form_bundles/Life Event/Form Role 0 - State.json
+          fillable_pdf_mappings: mapping_layers/Life Event/life_event_mapping_layer.json
+          form_roles:
+          - role_name: Advisor Data Entry
+            signatory: advisor
+            display_name: Advisor (data entry)
+            entry_point: life_event_jump
+            form_schema: form_bundles/Life Event/Form Role 1 - Advisor Data Entry.json
+            default_email: '{context.advisor-employee_record.email}'
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if:
+              advisor_or_client_driven: advisor_led
+          - role_name: Investor 1
+            signatory: investor_1
+            display_name: Client
+            entry_point: investor_1_entry_jump
+            form_schema: form_bundles/Life Event/Form Role 2 - Investor 1.json
+            default_email: skip@example.com
+            email_editable: false
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if: {"$and": [{"investor_1-signer_email": {"$truthy": true}}, {"$or": [{"advisor_or_client_driven": "client_led"}, {"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
+            email_field_key: investor_1-signer_email
+          - role_name: Investor 2
+            signatory: investor_2
+            display_name: Second Insured
+            entry_point: investor_2_consent_page
+            form_schema: form_bundles/Life Event/Form Role 4 - Investor 2.json
+            default_email: skip@example.com
+            email_editable: false
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if: {"$and": [{"investor_2-email": {"$truthy": true}}, {"second_insured": "yes"}, {"$or": [{"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
+            email_field_key: investor_2-email
+          - role_name: Joint Owner
+            signatory: joint_owner
+            display_name: Joint Owner
+            entry_point: joint_owner_signature_page
+            form_schema: form_bundles/Life Event/Form Role 3 - Joint Owner.json
+            default_email: skip@example.com
+            email_editable: false
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if: {"$and": [{"joint_owner-email": {"$truthy": true}}, {"policy-joint_owner": "yes"}, {"$or": [{"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
+            email_field_key: joint_owner-email
+          - role_name: Witness
+            signatory: witness
+            display_name: Witness
+            entry_point: witness_details_page
+            form_schema: form_bundles/Life Event/Form Role 5 - Witness.json
+            default_email: skip@example.com
+            email_editable: false
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {}
+            dynamic_send_if: {"$and": [{"witness-email": {"$truthy": true}}, {"policy-advisor_is_witness": "no"}, {"$or": [{"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}]}
+            email_field_key: witness-email
+          - role_name: Advisor
+            signatory: advisor
+            display_name: Advisor
+            entry_point: advisor_signing_location_page
+            form_schema: form_bundles/Life Event/Form Role 6 - Advisor.json
+            default_email: '{context.advisor-employee_record.email}'
+            email_editable: true
+            require_pin: false
+            dynamic_language_support: false
+            claimable: false
+            disable_prefill: true
+            ignore_validation: false
+            min: 0
+            send_if: {"$or": [{"life_event.beneficiary_death": "beneficiary_death"}, {"life_event.beneficiary_change": "beneficiary_change"}]}
