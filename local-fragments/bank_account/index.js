@@ -17,9 +17,100 @@
 import { applyDisplayIf } from "fragment-utils/applyDisplayIf/index.js";
 import { hasEim } from "fragment-utils/hasEim/index.js";
 import { removeShouldCompile } from "fragment-utils/removeShouldCompile/index.js";
+import { convertToString } from "fragment-utils/convertToString/index.js";
+import bankingInstitutions from "./banking_institutions.js";
+
+// Account number lengths by institution number, as in form-fragments' banking_information_section (Wealth).
+// lengths: the allowed lengths; min/max: an allowed range. CIBC transit 30800 falls back to the default.
+const ACCOUNT_RULES = [
+  { key: "account_bmo", codes: ["001"], min: 7, max: 12, error: "BMO account numbers are 7 to 12 digits" },
+  { key: "account_scotiabank", codes: ["002"], lengths: [7, 12], error: "Scotiabank account numbers are 7 or 12 digits" },
+  { key: "account_td", codes: ["004"], lengths: [7, 11], error: "TD account numbers are 7 or 11 digits" },
+  { key: "account_seven", codes: ["003", "006", "010", "815"], lengths: [7], error: "Account numbers at this institution are 7 digits" },
+  { key: "account_hsbc", codes: ["016"], lengths: [9], error: "HSBC account numbers are 9 digits" },
+  { key: "account_tangerine", codes: ["614"], lengths: [10], error: "Tangerine account numbers are 10 digits" }
+];
+const DEFAULT_ACCOUNT_RULE = { key: "account_default", min: 5, max: 12, error: "Account numbers are 5 to 12 digits" };
+
+// Branch lookup data: every Canadian branch by routing number (0 + institution + transit).
+const BRANCH_CSV_URL = "https://mako-public.s3.ca-central-1.amazonaws.com/iframe_datasources/AllCanadianBranches.csv";
+const BRANCH_APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwnQG0ZcZ6dFCf7F2gtiRucFrt_byZ37YkQ9y4CfgYyq7_ZA1jsii55Tdo4RZTKT0cI/exec";
+
+// bank_info_auto iframe: splits "001 - Bank of Montreal" into its number and name.
+function bankInfoAuto(inputData) {
+  inputData = inputData || {};
+  var institution = inputData.institution;
+  if (!institution || institution === "Other") {
+    return {};
+  }
+  var parts = institution.split(" - ");
+  return { number: parts[0], name: parts.slice(1).join(" - ") };
+}
+
+// bank_check iframe: checks the institution, transit and account numbers.
+// rule is the key of the account rule that applies; account_ok says whether the account number passes it.
+function bankCheck(inputData, metaData) {
+  inputData = inputData || {};
+  var code = String(inputData.code || "");
+  var transit = String(inputData.transit || "");
+  var account = String(inputData.account || "");
+  var rule = metaData.defaultRule;
+  if (!(code === "010" && transit === "30800")) {
+    for (var i = 0; i < metaData.rules.length; i++) {
+      if (metaData.rules[i].codes.indexOf(code) !== -1) {
+        rule = metaData.rules[i];
+        break;
+      }
+    }
+  }
+  var ok = rule.lengths ? rule.lengths.indexOf(account.length) !== -1 : account.length >= rule.min && account.length <= rule.max;
+  return {
+    code_ok: /^[0-9]{3}$/.test(code),
+    transit_ok: /^[0-9]{5}$/.test(transit),
+    rule: rule.key,
+    account_ok: !account || ok
+  };
+}
+
+// branch_search iframe: finds the branch for the institution and transit numbers in the lookup results.
+function branchSearch(inputData) {
+  inputData = inputData || {};
+  var results = (inputData.results || []).filter(function (branch) {
+    return branch.transit_number === inputData.transit && branch.institution_number === inputData.institution;
+  });
+  if (!results.length) {
+    return { no_match: "no_match", full: "" };
+  }
+  var branch = results[0];
+  var full = branch.address_line_1 + ", " + branch.city + ", " + branch.province_code + " " + branch.postal_code;
+  return { no_match: "", full: full };
+}
 
 export default ({ fragment_params, display_if }) => {
   const { prefix, required, has_eim, draft = false, is_client = false, is_joint_insured = false, party = "investor", key = "" } = fragment_params;
+  const d = draft ? "draft-" : "";
+
+  // An institution other than "Other" was picked from the list: its name and number fill in and lock.
+  const bankAutoInfoCondition = {
+    $and: [
+      { [`${d}investor_1-bank_institution_list.value`]: { $truthy: true } },
+      { [`${d}investor_1-bank_institution_list.value`]: { $ne: "Other" } }
+    ]
+  };
+
+  // The institution and transit numbers are complete, so the branch can be looked up.
+  const branchSearchReady = {
+    $and: [{ [`${d}investor_1-bank_check.code_ok`]: true }, { [`${d}investor_1-bank_check.transit_ok`]: true }]
+  };
+
+  // A branch was found and the user didn't choose to type it: it fills in and locks.
+  const branchFoundCondition = {
+    $and: [
+      branchSearchReady,
+      { [`${d}investor_1-branch_search.no_match`]: "" },
+      { [`${d}investor_1-branch_address_manual.yes`]: { $ne: "yes" } }
+    ]
+  };
 
   let fields = [
     {
@@ -288,29 +379,54 @@ export default ({ fragment_params, display_if }) => {
       editable: is_client ? true : undefined
     },
     {
+      id: `${d}investor_1-bank_institution_list`,
+      type: "options_list",
+      label: "Financial institution",
+      options: [
+        ...bankingInstitutions.map(({ number, name }) => ({
+          value: `${number} - ${name}`,
+          label: `${number} - ${name}`
+        })),
+        {
+          value: "Other",
+          label: "Other (not listed)"
+        }
+      ],
+      required: required,
+      errors: {
+        field_required: "Required"
+      },
+      binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_institution_list` }] : undefined,
+      editable: is_client ? true : undefined
+    },
+    {
+      id: `${d}investor_1-bank_info_auto`,
+      type: "iframe_loader",
+      src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+      height: "0px",
+      input_mapping: {
+        institution: `${d}investor_1-bank_institution_list.value`
+      },
+      meta_data: {
+        onRegistered: convertToString(bankInfoAuto),
+        onUpdated: convertToString(bankInfoAuto)
+      }
+    },
+    {
       id: `${draft ? "draft-" : ""}investor_1-bank_institution_name`,
       type: "free_text_field",
       label: "Name of financial institution",
       required: required,
+      disabled: bankAutoInfoCondition,
       errors: {
         field_required: "Required"
       },
       max_length: 69,
       eim: hasEim("bank_institution_name", fragment_params),
-      binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_institution_name` }] : undefined,
-      editable: is_client ? true : undefined
-    },
-    {
-      id: `${draft ? "draft-" : ""}investor_1-bank_institution_address`,
-      type: "free_text_field",
-      label: "Address of financial institution",
-      required: required,
-      errors: {
-        field_required: "Required"
-      },
-      max_length: 69,
-      eim: hasEim("bank_institution_address", fragment_params),
-      binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_institution_address` }] : undefined,
+      binding: [
+        { condition: bankAutoInfoCondition, copy_value: `${d}investor_1-bank_info_auto.name` },
+        ...(is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_institution_name` }] : [])
+      ],
       editable: is_client ? true : undefined
     },
     {
@@ -333,23 +449,162 @@ export default ({ fragment_params, display_if }) => {
       label: "Bank code (3 digits)",
       mask: "###",
       required: required,
+      disabled: bankAutoInfoCondition,
       errors: {
         invalid_value: "Enter a valid value",
         field_required: "Required"
       },
       eim: hasEim("bank_code", fragment_params),
-      binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_code` }] : undefined,
+      binding: [
+        { condition: bankAutoInfoCondition, copy_value: `${d}investor_1-bank_info_auto.number` },
+        ...(is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_code` }] : [])
+      ],
+      editable: is_client ? true : undefined
+    },
+    {
+      id: `${d}investor_1-bank_check`,
+      type: "iframe_loader",
+      src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/v/1/general_function.html",
+      height: "0px",
+      input_mapping: {
+        code: `${d}investor_1-bank_code`,
+        transit: `${d}investor_1-bank_transit`,
+        account: `${d}investor_1-bank_account_number`
+      },
+      meta_data: {
+        onRegistered: convertToString(bankCheck),
+        onUpdated: convertToString(bankCheck),
+        rules: ACCOUNT_RULES.map(({ key, codes, lengths, min, max }) => ({ key, codes, lengths, min, max })),
+        defaultRule: { key: DEFAULT_ACCOUNT_RULE.key, min: DEFAULT_ACCOUNT_RULE.min, max: DEFAULT_ACCOUNT_RULE.max }
+      }
+    },
+    // Branch address lookup, as in form-fragments' banking_information_section:
+    // routing number -> branch_db_filtered_results (CSV query) -> branch_search (match).
+    {
+      id: `${d}investor_1-routing_no_for_branch_search`,
+      type: "iframe_loader",
+      src: "https://mako-public.s3.ca-central-1.amazonaws.com/general_function.min.html?v=2",
+      height: "0px",
+      input_mapping: {
+        transit: `${d}investor_1-bank_transit`,
+        institution: `${d}investor_1-bank_code`
+      },
+      meta_data: {
+        onUpdated: "return ('0' + (inputData.institution || '') + (inputData.transit || ''));"
+      }
+    },
+    {
+      id: `${d}investor_1-branch_db_filtered_results`,
+      type: "iframe_loader",
+      src: "https://mako-public.s3.ca-central-1.amazonaws.com/iframes/pull-option-list_v2.html",
+      height: "0px",
+      meta_data: {
+        url: BRANCH_CSV_URL,
+        appScriptUrl: BRANCH_APP_SCRIPT_URL
+      },
+      input_mapping: {
+        query: `${d}investor_1-routing_no_for_branch_search`
+      },
+      display_if: branchSearchReady
+    },
+    {
+      id: `${d}investor_1-branch_search`,
+      type: "iframe_loader",
+      src: "https://mako-public.s3.ca-central-1.amazonaws.com/general_function.min.html?v=2",
+      height: "0px",
+      input_mapping: {
+        results: `${d}investor_1-branch_db_filtered_results.filteredCsv`,
+        transit: `${d}investor_1-bank_transit`,
+        institution: `${d}investor_1-bank_code`
+      },
+      meta_data: {
+        onUpdated: convertToString(branchSearch)
+      },
+      display_if: branchSearchReady
+    },
+    {
+      id: `${d}investor_1-wait_for_branch_search`,
+      type: "iframe_loader",
+      src: "https://mako-public.s3.ca-central-1.amazonaws.com/general_function.min.html?v=2",
+      height: "0px",
+      input_mapping: {},
+      meta_data: {
+        onUpdated: "return false;"
+      },
+      required: true,
+      errors: {
+        field_required: "Wait a moment while we look up the branch address."
+      },
+      display_if: {
+        $and: [branchSearchReady, { [`${d}investor_1-branch_db_filtered_results.isLoading`]: true }]
+      }
+    },
+    {
+      id: `${d}investor_1-branch_no_match_note`,
+      type: "form_note",
+      value: "We couldn’t find a branch for this transit and bank code. Check the numbers, or enter the branch address below.",
+      display_if: {
+        $and: [
+          branchSearchReady,
+          { [`${d}investor_1-branch_db_filtered_results.isLoading`]: false },
+          { [`${d}investor_1-branch_search.no_match`]: "no_match" }
+        ]
+      }
+    },
+    {
+      id: `${d}investor_1-branch_address_manual`,
+      type: "checkbox_group",
+      options: [
+        {
+          value: "yes",
+          label: "Enter the branch address myself"
+        }
+      ],
+      display_if: {
+        $and: [branchSearchReady, { [`${d}investor_1-branch_search.no_match`]: "" }]
+      },
+      binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-branch_address_manual` }] : undefined,
+      editable: is_client ? true : undefined
+    },
+    {
+      id: `${draft ? "draft-" : ""}investor_1-bank_institution_address`,
+      type: "free_text_field",
+      label: "Address of financial institution",
+      required: required,
+      disabled: branchFoundCondition,
+      errors: {
+        field_required: "Required"
+      },
+      eim: hasEim("bank_institution_address", fragment_params),
+      binding: [
+        { condition: branchFoundCondition, copy_value: `${d}investor_1-branch_search.full` },
+        ...(is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_institution_address` }] : [])
+      ],
       editable: is_client ? true : undefined
     },
     {
       id: `${draft ? "draft-" : ""}investor_1-bank_account_number`,
       type: "free_text_field",
       label: "Bank account number",
+      mask: "#*",
       required: required,
+      custom_validations: Object.fromEntries(
+        [...ACCOUNT_RULES, DEFAULT_ACCOUNT_RULE].map(({ key }) => [
+          key,
+          {
+            $or: [
+              { [`${d}investor_1-bank_check.rule`]: { $ne: key } },
+              { [`${d}investor_1-bank_check.account_ok`]: true }
+            ]
+          }
+        ])
+      ),
       errors: {
-        field_required: "Required"
+        field_required: "Required",
+        invalid_value: "Enter digits only",
+        ...Object.fromEntries([...ACCOUNT_RULES, DEFAULT_ACCOUNT_RULE].map(({ key, error }) => [key, error]))
       },
-      max_length: 23,
+      max_length: 12,
       eim: hasEim("bank_account_number", fragment_params),
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_account_number` }] : undefined,
       editable: is_client ? true : undefined
@@ -359,6 +614,11 @@ export default ({ fragment_params, display_if }) => {
       type: "free_text_field",
       label: "Transit number (Scotiabank only): the additional transit number under the cheque amount line",
       max_length: 26,
+      display_if: {
+        [`${d}investor_1-bank_institution_list.value`]: {
+          $in: ["002 - Scotiabank (The Bank of Nova Scotia)", "Other"]
+        }
+      },
       eim: hasEim("bank_scotiabank_transit", fragment_params),
       binding: is_client ? [{ condition: { "context.advisor_or_client_driven": "advisor_first" }, copy_value: `context.draft-investor_1-bank_scotiabank_transit` }] : undefined,
       editable: is_client ? true : undefined
