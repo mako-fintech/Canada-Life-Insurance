@@ -101,6 +101,7 @@ organization:
   - FEAT_NAVIGATE_PAGE_WITHOUT_VALIDATION # allows page navigation without filling in required fields
   - FEAT_MERGE_RECORDS
   - EXP_SIDEKIQ_REPORT_GENERATION
+  - FEAT_FRG_DISCARD
   entities:
     Investor:
       name: Investor
