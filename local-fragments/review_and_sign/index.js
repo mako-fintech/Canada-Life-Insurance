@@ -58,6 +58,7 @@ export default ({ fragment_params }) => {
       sidebar_section: "Witness Review",
       sidebar_title: "Review and sign",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -101,6 +102,7 @@ export default ({ fragment_params }) => {
       subtitle: "Collateral Assignee Review",
       sidebar_section: "Collateral Assignee Review",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -144,6 +146,7 @@ export default ({ fragment_params }) => {
       subtitle: "Irrevocable Beneficiary Review",
       sidebar_section: "Irrevocable Beneficiary Review",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -187,6 +190,7 @@ export default ({ fragment_params }) => {
       subtitle: "Joint Bank Account Holder Review",
       sidebar_section: "Joint Bank Account Holder Review",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -321,6 +325,7 @@ export default ({ fragment_params }) => {
       sidebar_section: "Bank Account Holder Review",
       sidebar_title: "Review and sign",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -364,6 +369,7 @@ export default ({ fragment_params }) => {
       subtitle: "Waiver Payor Review",
       sidebar_section: "Waiver Payor Review",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -407,6 +413,7 @@ export default ({ fragment_params }) => {
       subtitle: "Parent or Legal Guardian Review",
       sidebar_section: "Parent or Legal Guardian Review",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -450,6 +457,7 @@ export default ({ fragment_params }) => {
       subtitle: "Joint Owner Review",
       sidebar_section: "Joint Owner Review",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -584,6 +592,7 @@ export default ({ fragment_params }) => {
       sidebar_section: "Owner Review",
       sidebar_title: "Review and sign",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -719,6 +728,7 @@ export default ({ fragment_params }) => {
       sidebar_section: "Advisor Review",
       sidebar_title: "Review and sign",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -924,6 +934,7 @@ export default ({ fragment_params }) => {
       sidebar_section: "Investor 2 Review",
       sidebar_title: "Review and sign",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -1058,6 +1069,7 @@ export default ({ fragment_params }) => {
       sidebar_section: "Investor 1 Review",
       sidebar_title: "Review and sign",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
@@ -1101,6 +1113,7 @@ export default ({ fragment_params }) => {
       subtitle: "Advisor Data Entry Review",
       sidebar_section: "Advisor Data Entry Review",
       fullsize: true,
+      navigation: false,
       fields: [
         {
           id: "review",
